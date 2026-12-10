@@ -15,6 +15,10 @@ from sklearn.preprocessing import StandardScaler
 FEATURES = ["distance_to_goal", "shot_angle"]
 
 
+def make_baseline():
+    return make_pipeline(StandardScaler(), LogisticRegression(C=1.0, solver="lbfgs", l1_ratio=0))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--shots", type=Path, required=True)
@@ -43,7 +47,7 @@ def main():
         raise ValueError("Fitting needs both outcomes. Use a larger training sample.")
 
     # lbfgs with l1_ratio=0 and finite C is L2-regularized.
-    model = make_pipeline(StandardScaler(), LogisticRegression(C=1.0, solver="lbfgs", l1_ratio=0))
+    model = make_baseline()
     model.fit(fit[FEATURES], fit["goal"])
     probabilities = model.predict_proba(dev[FEATURES])[:, 1]
     goal_rate = fit["goal"].mean()

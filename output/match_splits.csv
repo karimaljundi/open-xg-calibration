@@ -1,0 +1,3465 @@
+match_id,competition_id,season_id,competition,season,split
+7298,37,4,FA Women's Super League,2018/2019,train
+7430,49,3,NWSL,2018,train
+7443,49,3,NWSL,2018,train
+7444,49,3,NWSL,2018,train
+7445,49,3,NWSL,2018,train
+7451,49,3,NWSL,2018,train
+7456,49,3,NWSL,2018,train
+7457,49,3,NWSL,2018,train
+7471,49,3,NWSL,2018,train
+7472,49,3,NWSL,2018,train
+7473,49,3,NWSL,2018,train
+7474,49,3,NWSL,2018,train
+7475,49,3,NWSL,2018,train
+7476,49,3,NWSL,2018,train
+7477,49,3,NWSL,2018,train
+7478,49,3,NWSL,2018,train
+7479,49,3,NWSL,2018,calibration
+7480,49,3,NWSL,2018,train
+7482,49,3,NWSL,2018,train
+7483,49,3,NWSL,2018,train
+7484,49,3,NWSL,2018,train
+7485,49,3,NWSL,2018,train
+7486,49,3,NWSL,2018,train
+7487,49,3,NWSL,2018,train
+7490,49,3,NWSL,2018,train
+7492,49,3,NWSL,2018,train
+7493,49,3,NWSL,2018,train
+7494,49,3,NWSL,2018,train
+7496,49,3,NWSL,2018,calibration
+7497,49,3,NWSL,2018,train
+7500,49,3,NWSL,2018,train
+7519,49,3,NWSL,2018,calibration
+7520,49,3,NWSL,2018,train
+7521,49,3,NWSL,2018,train
+7522,49,3,NWSL,2018,train
+7523,49,3,NWSL,2018,train
+7524,49,3,NWSL,2018,train
+7525,43,3,FIFA World Cup,2018,train
+7529,43,3,FIFA World Cup,2018,train
+7530,43,3,FIFA World Cup,2018,train
+7531,43,3,FIFA World Cup,2018,train
+7532,43,3,FIFA World Cup,2018,train
+7533,43,3,FIFA World Cup,2018,train
+7534,43,3,FIFA World Cup,2018,calibration
+7535,43,3,FIFA World Cup,2018,train
+7536,43,3,FIFA World Cup,2018,train
+7537,43,3,FIFA World Cup,2018,train
+7538,43,3,FIFA World Cup,2018,train
+7539,43,3,FIFA World Cup,2018,train
+7540,43,3,FIFA World Cup,2018,train
+7541,43,3,FIFA World Cup,2018,train
+7542,43,3,FIFA World Cup,2018,train
+7543,43,3,FIFA World Cup,2018,train
+7544,43,3,FIFA World Cup,2018,train
+7545,43,3,FIFA World Cup,2018,train
+7546,43,3,FIFA World Cup,2018,train
+7547,43,3,FIFA World Cup,2018,train
+7548,43,3,FIFA World Cup,2018,train
+7549,43,3,FIFA World Cup,2018,train
+7550,43,3,FIFA World Cup,2018,train
+7551,43,3,FIFA World Cup,2018,train
+7552,43,3,FIFA World Cup,2018,train
+7553,43,3,FIFA World Cup,2018,train
+7554,43,3,FIFA World Cup,2018,calibration
+7555,43,3,FIFA World Cup,2018,train
+7556,43,3,FIFA World Cup,2018,train
+7557,43,3,FIFA World Cup,2018,train
+7558,43,3,FIFA World Cup,2018,train
+7559,43,3,FIFA World Cup,2018,train
+7560,43,3,FIFA World Cup,2018,train
+7561,43,3,FIFA World Cup,2018,calibration
+7562,43,3,FIFA World Cup,2018,train
+7563,43,3,FIFA World Cup,2018,train
+7564,43,3,FIFA World Cup,2018,calibration
+7565,43,3,FIFA World Cup,2018,calibration
+7566,43,3,FIFA World Cup,2018,train
+7567,43,3,FIFA World Cup,2018,train
+7568,43,3,FIFA World Cup,2018,train
+7569,43,3,FIFA World Cup,2018,calibration
+7570,43,3,FIFA World Cup,2018,train
+7571,43,3,FIFA World Cup,2018,train
+7572,43,3,FIFA World Cup,2018,train
+7576,43,3,FIFA World Cup,2018,calibration
+7577,43,3,FIFA World Cup,2018,train
+7578,43,3,FIFA World Cup,2018,train
+7579,43,3,FIFA World Cup,2018,train
+7580,43,3,FIFA World Cup,2018,train
+7581,43,3,FIFA World Cup,2018,train
+7582,43,3,FIFA World Cup,2018,train
+7583,43,3,FIFA World Cup,2018,train
+7584,43,3,FIFA World Cup,2018,train
+7585,43,3,FIFA World Cup,2018,train
+7586,43,3,FIFA World Cup,2018,train
+8649,43,3,FIFA World Cup,2018,train
+8650,43,3,FIFA World Cup,2018,calibration
+8651,43,3,FIFA World Cup,2018,calibration
+8652,43,3,FIFA World Cup,2018,calibration
+8655,43,3,FIFA World Cup,2018,train
+8656,43,3,FIFA World Cup,2018,train
+8657,43,3,FIFA World Cup,2018,train
+8658,43,3,FIFA World Cup,2018,train
+9575,11,1,La Liga,2017/2018,calibration
+9581,11,1,La Liga,2017/2018,train
+9592,11,1,La Liga,2017/2018,train
+9602,11,1,La Liga,2017/2018,train
+9609,11,1,La Liga,2017/2018,train
+9620,11,1,La Liga,2017/2018,train
+9636,11,1,La Liga,2017/2018,train
+9642,11,1,La Liga,2017/2018,train
+9650,11,1,La Liga,2017/2018,train
+9661,11,1,La Liga,2017/2018,train
+9673,11,1,La Liga,2017/2018,train
+9682,11,1,La Liga,2017/2018,train
+9695,11,1,La Liga,2017/2018,calibration
+9700,11,1,La Liga,2017/2018,train
+9717,11,1,La Liga,2017/2018,calibration
+9726,11,1,La Liga,2017/2018,train
+9736,11,1,La Liga,2017/2018,train
+9742,11,1,La Liga,2017/2018,train
+9754,11,1,La Liga,2017/2018,calibration
+9765,11,1,La Liga,2017/2018,train
+9774,11,1,La Liga,2017/2018,calibration
+9783,11,1,La Liga,2017/2018,train
+9794,11,1,La Liga,2017/2018,train
+9799,11,1,La Liga,2017/2018,calibration
+9811,11,1,La Liga,2017/2018,train
+9827,11,1,La Liga,2017/2018,train
+9837,11,1,La Liga,2017/2018,calibration
+9855,11,1,La Liga,2017/2018,train
+9860,11,1,La Liga,2017/2018,train
+9870,11,1,La Liga,2017/2018,train
+9880,11,1,La Liga,2017/2018,train
+9889,11,1,La Liga,2017/2018,train
+9912,11,1,La Liga,2017/2018,train
+9924,11,1,La Liga,2017/2018,train
+9928,11,1,La Liga,2017/2018,train
+9948,11,1,La Liga,2017/2018,train
+15946,11,4,La Liga,2018/2019,train
+15956,11,4,La Liga,2018/2019,train
+15973,11,4,La Liga,2018/2019,train
+15978,11,4,La Liga,2018/2019,calibration
+15986,11,4,La Liga,2018/2019,train
+15998,11,4,La Liga,2018/2019,train
+16010,11,4,La Liga,2018/2019,train
+16023,11,4,La Liga,2018/2019,train
+16029,11,4,La Liga,2018/2019,train
+16056,11,4,La Liga,2018/2019,train
+16073,11,4,La Liga,2018/2019,calibration
+16079,11,4,La Liga,2018/2019,calibration
+16086,11,4,La Liga,2018/2019,train
+16095,11,4,La Liga,2018/2019,calibration
+16109,11,4,La Liga,2018/2019,train
+16120,11,4,La Liga,2018/2019,train
+16131,11,4,La Liga,2018/2019,train
+16136,11,4,La Liga,2018/2019,train
+16149,11,4,La Liga,2018/2019,train
+16157,11,4,La Liga,2018/2019,train
+16173,11,4,La Liga,2018/2019,train
+16182,11,4,La Liga,2018/2019,train
+16190,11,4,La Liga,2018/2019,train
+16196,11,4,La Liga,2018/2019,train
+16205,11,4,La Liga,2018/2019,train
+16215,11,4,La Liga,2018/2019,calibration
+16231,11,4,La Liga,2018/2019,train
+16240,11,4,La Liga,2018/2019,train
+16248,11,4,La Liga,2018/2019,train
+16265,11,4,La Liga,2018/2019,train
+16275,11,4,La Liga,2018/2019,train
+16289,11,4,La Liga,2018/2019,train
+16306,11,4,La Liga,2018/2019,train
+16317,11,4,La Liga,2018/2019,train
+18235,16,21,Champions League,2009/2010,train
+18236,16,22,Champions League,2010/2011,train
+18237,16,23,Champions League,2011/2012,train
+18240,16,24,Champions League,2012/2013,train
+18241,16,25,Champions League,2013/2014,train
+18242,16,26,Champions League,2014/2015,train
+18243,16,27,Champions League,2015/2016,train
+18244,16,2,Champions League,2016/2017,train
+18245,16,1,Champions League,2017/2018,calibration
+19714,37,4,FA Women's Super League,2018/2019,train
+19715,37,4,FA Women's Super League,2018/2019,train
+19716,37,4,FA Women's Super League,2018/2019,train
+19717,37,4,FA Women's Super League,2018/2019,train
+19718,37,4,FA Women's Super League,2018/2019,calibration
+19719,37,4,FA Women's Super League,2018/2019,train
+19720,37,4,FA Women's Super League,2018/2019,train
+19722,37,4,FA Women's Super League,2018/2019,train
+19723,37,4,FA Women's Super League,2018/2019,calibration
+19724,37,4,FA Women's Super League,2018/2019,train
+19725,37,4,FA Women's Super League,2018/2019,calibration
+19726,37,4,FA Women's Super League,2018/2019,calibration
+19727,37,4,FA Women's Super League,2018/2019,train
+19728,37,4,FA Women's Super League,2018/2019,train
+19729,37,4,FA Women's Super League,2018/2019,train
+19730,37,4,FA Women's Super League,2018/2019,train
+19731,37,4,FA Women's Super League,2018/2019,train
+19732,37,4,FA Women's Super League,2018/2019,train
+19733,37,4,FA Women's Super League,2018/2019,calibration
+19734,37,4,FA Women's Super League,2018/2019,train
+19735,37,4,FA Women's Super League,2018/2019,calibration
+19736,37,4,FA Women's Super League,2018/2019,calibration
+19737,37,4,FA Women's Super League,2018/2019,train
+19738,37,4,FA Women's Super League,2018/2019,train
+19739,37,4,FA Women's Super League,2018/2019,calibration
+19740,37,4,FA Women's Super League,2018/2019,train
+19741,37,4,FA Women's Super League,2018/2019,train
+19742,37,4,FA Women's Super League,2018/2019,train
+19743,37,4,FA Women's Super League,2018/2019,train
+19744,37,4,FA Women's Super League,2018/2019,train
+19745,37,4,FA Women's Super League,2018/2019,train
+19746,37,4,FA Women's Super League,2018/2019,train
+19747,37,4,FA Women's Super League,2018/2019,train
+19748,37,4,FA Women's Super League,2018/2019,train
+19749,37,4,FA Women's Super League,2018/2019,train
+19750,37,4,FA Women's Super League,2018/2019,train
+19751,37,4,FA Women's Super League,2018/2019,train
+19752,37,4,FA Women's Super League,2018/2019,train
+19753,37,4,FA Women's Super League,2018/2019,train
+19754,37,4,FA Women's Super League,2018/2019,train
+19755,37,4,FA Women's Super League,2018/2019,train
+19756,37,4,FA Women's Super League,2018/2019,train
+19757,37,4,FA Women's Super League,2018/2019,train
+19758,37,4,FA Women's Super League,2018/2019,train
+19759,37,4,FA Women's Super League,2018/2019,train
+19760,37,4,FA Women's Super League,2018/2019,calibration
+19761,37,4,FA Women's Super League,2018/2019,train
+19762,37,4,FA Women's Super League,2018/2019,train
+19763,37,4,FA Women's Super League,2018/2019,train
+19764,37,4,FA Women's Super League,2018/2019,train
+19765,37,4,FA Women's Super League,2018/2019,train
+19766,37,4,FA Women's Super League,2018/2019,train
+19767,37,4,FA Women's Super League,2018/2019,train
+19768,37,4,FA Women's Super League,2018/2019,train
+19769,37,4,FA Women's Super League,2018/2019,train
+19770,37,4,FA Women's Super League,2018/2019,train
+19771,37,4,FA Women's Super League,2018/2019,calibration
+19772,37,4,FA Women's Super League,2018/2019,train
+19773,37,4,FA Women's Super League,2018/2019,train
+19774,37,4,FA Women's Super League,2018/2019,train
+19775,37,4,FA Women's Super League,2018/2019,calibration
+19776,37,4,FA Women's Super League,2018/2019,calibration
+19777,37,4,FA Women's Super League,2018/2019,train
+19778,37,4,FA Women's Super League,2018/2019,train
+19779,37,4,FA Women's Super League,2018/2019,train
+19780,37,4,FA Women's Super League,2018/2019,train
+19781,37,4,FA Women's Super League,2018/2019,calibration
+19782,37,4,FA Women's Super League,2018/2019,train
+19783,37,4,FA Women's Super League,2018/2019,calibration
+19784,37,4,FA Women's Super League,2018/2019,train
+19785,37,4,FA Women's Super League,2018/2019,train
+19786,37,4,FA Women's Super League,2018/2019,train
+19787,37,4,FA Women's Super League,2018/2019,train
+19788,37,4,FA Women's Super League,2018/2019,calibration
+19789,37,4,FA Women's Super League,2018/2019,train
+19790,37,4,FA Women's Super League,2018/2019,train
+19791,37,4,FA Women's Super League,2018/2019,calibration
+19792,37,4,FA Women's Super League,2018/2019,train
+19793,37,4,FA Women's Super League,2018/2019,train
+19794,37,4,FA Women's Super League,2018/2019,train
+19795,37,4,FA Women's Super League,2018/2019,calibration
+19796,37,4,FA Women's Super League,2018/2019,train
+19797,37,4,FA Women's Super League,2018/2019,train
+19798,37,4,FA Women's Super League,2018/2019,train
+19799,37,4,FA Women's Super League,2018/2019,train
+19800,37,4,FA Women's Super League,2018/2019,calibration
+19801,37,4,FA Women's Super League,2018/2019,train
+19802,37,4,FA Women's Super League,2018/2019,train
+19803,37,4,FA Women's Super League,2018/2019,calibration
+19804,37,4,FA Women's Super League,2018/2019,calibration
+19805,37,4,FA Women's Super League,2018/2019,train
+19806,37,4,FA Women's Super League,2018/2019,train
+19807,37,4,FA Women's Super League,2018/2019,train
+19808,37,4,FA Women's Super League,2018/2019,train
+19809,37,4,FA Women's Super League,2018/2019,train
+19810,37,4,FA Women's Super League,2018/2019,train
+19811,37,4,FA Women's Super League,2018/2019,calibration
+19813,37,4,FA Women's Super League,2018/2019,train
+19814,37,4,FA Women's Super League,2018/2019,train
+19815,37,4,FA Women's Super League,2018/2019,train
+19816,37,4,FA Women's Super League,2018/2019,train
+19817,37,4,FA Women's Super League,2018/2019,calibration
+19818,37,4,FA Women's Super League,2018/2019,train
+19819,37,4,FA Women's Super League,2018/2019,train
+19820,37,4,FA Women's Super League,2018/2019,train
+19821,37,4,FA Women's Super League,2018/2019,train
+19822,37,4,FA Women's Super League,2018/2019,train
+22912,16,4,Champions League,2018/2019,train
+22921,72,30,Women's World Cup,2019,train
+22924,72,30,Women's World Cup,2019,train
+22926,72,30,Women's World Cup,2019,train
+22930,72,30,Women's World Cup,2019,calibration
+22933,72,30,Women's World Cup,2019,train
+22934,72,30,Women's World Cup,2019,train
+22936,72,30,Women's World Cup,2019,train
+22939,72,30,Women's World Cup,2019,train
+22940,72,30,Women's World Cup,2019,train
+22942,72,30,Women's World Cup,2019,train
+22943,72,30,Women's World Cup,2019,train
+22944,72,30,Women's World Cup,2019,train
+22945,72,30,Women's World Cup,2019,train
+22948,72,30,Women's World Cup,2019,train
+22949,72,30,Women's World Cup,2019,train
+22955,72,30,Women's World Cup,2019,train
+22956,72,30,Women's World Cup,2019,train
+22961,72,30,Women's World Cup,2019,train
+22962,72,30,Women's World Cup,2019,train
+22963,72,30,Women's World Cup,2019,train
+22964,72,30,Women's World Cup,2019,train
+22966,72,30,Women's World Cup,2019,calibration
+22973,72,30,Women's World Cup,2019,train
+22974,72,30,Women's World Cup,2019,train
+22980,72,30,Women's World Cup,2019,train
+22981,72,30,Women's World Cup,2019,train
+22983,72,30,Women's World Cup,2019,train
+22984,72,30,Women's World Cup,2019,train
+68311,72,30,Women's World Cup,2019,train
+68312,72,30,Women's World Cup,2019,train
+68313,11,37,La Liga,2004/2005,train
+68314,11,37,La Liga,2004/2005,train
+68315,11,37,La Liga,2004/2005,calibration
+68316,11,37,La Liga,2004/2005,train
+68317,11,38,La Liga,2005/2006,train
+68318,11,38,La Liga,2005/2006,train
+68319,11,38,La Liga,2005/2006,train
+68320,11,38,La Liga,2005/2006,train
+68321,11,38,La Liga,2005/2006,train
+68322,11,38,La Liga,2005/2006,train
+68323,11,38,La Liga,2005/2006,train
+68324,11,38,La Liga,2005/2006,train
+68325,11,38,La Liga,2005/2006,train
+68326,11,39,La Liga,2006/2007,train
+68327,11,39,La Liga,2006/2007,calibration
+68328,11,39,La Liga,2006/2007,train
+68329,11,39,La Liga,2006/2007,train
+68330,11,39,La Liga,2006/2007,train
+68331,11,39,La Liga,2006/2007,train
+68332,11,39,La Liga,2006/2007,train
+68333,11,39,La Liga,2006/2007,train
+68334,11,39,La Liga,2006/2007,train
+68335,11,39,La Liga,2006/2007,train
+68336,11,39,La Liga,2006/2007,train
+68337,72,30,Women's World Cup,2019,calibration
+68338,72,30,Women's World Cup,2019,train
+68339,11,38,La Liga,2005/2006,train
+68340,11,39,La Liga,2006/2007,train
+68341,11,39,La Liga,2006/2007,train
+68342,11,38,La Liga,2005/2006,train
+68343,72,30,Women's World Cup,2019,train
+68344,72,30,Women's World Cup,2019,train
+68345,72,30,Women's World Cup,2019,train
+68346,72,30,Women's World Cup,2019,train
+68347,11,39,La Liga,2006/2007,train
+68348,11,38,La Liga,2005/2006,train
+68350,11,38,La Liga,2005/2006,train
+68351,11,38,La Liga,2005/2006,train
+68352,11,37,La Liga,2004/2005,train
+68353,11,37,La Liga,2004/2005,train
+68354,11,38,La Liga,2005/2006,train
+68355,72,30,Women's World Cup,2019,calibration
+68356,11,40,La Liga,2007/2008,train
+68357,72,30,Women's World Cup,2019,train
+68358,11,40,La Liga,2007/2008,train
+68359,11,40,La Liga,2007/2008,train
+68360,11,40,La Liga,2007/2008,train
+68361,11,40,La Liga,2007/2008,train
+68362,72,30,Women's World Cup,2019,train
+68363,11,40,La Liga,2007/2008,calibration
+68364,11,40,La Liga,2007/2008,train
+68365,11,40,La Liga,2007/2008,train
+68366,11,40,La Liga,2007/2008,train
+69137,72,30,Women's World Cup,2019,train
+69138,11,41,La Liga,2008/2009,train
+69139,11,41,La Liga,2008/2009,train
+69141,11,40,La Liga,2007/2008,calibration
+69142,11,41,La Liga,2008/2009,train
+69143,11,40,La Liga,2007/2008,calibration
+69144,11,40,La Liga,2007/2008,train
+69145,11,40,La Liga,2007/2008,train
+69146,11,40,La Liga,2007/2008,train
+69147,11,41,La Liga,2008/2009,train
+69148,11,40,La Liga,2007/2008,train
+69149,11,41,La Liga,2008/2009,train
+69151,11,40,La Liga,2007/2008,calibration
+69153,11,37,La Liga,2004/2005,train
+69154,11,39,La Liga,2006/2007,train
+69155,11,39,La Liga,2006/2007,calibration
+69156,11,39,La Liga,2006/2007,train
+69157,11,39,La Liga,2006/2007,train
+69158,11,40,La Liga,2007/2008,train
+69159,11,39,La Liga,2006/2007,train
+69160,11,39,La Liga,2006/2007,train
+69161,72,30,Women's World Cup,2019,calibration
+69162,11,39,La Liga,2006/2007,train
+69163,72,30,Women's World Cup,2019,calibration
+69164,11,38,La Liga,2005/2006,train
+69165,11,39,La Liga,2006/2007,train
+69166,11,40,La Liga,2007/2008,train
+69169,11,40,La Liga,2007/2008,train
+69170,11,40,La Liga,2007/2008,train
+69171,11,41,La Liga,2008/2009,train
+69172,11,38,La Liga,2005/2006,train
+69173,11,40,La Liga,2007/2008,train
+69174,11,39,La Liga,2006/2007,train
+69175,11,39,La Liga,2006/2007,train
+69176,11,39,La Liga,2006/2007,calibration
+69177,11,41,La Liga,2008/2009,train
+69178,11,40,La Liga,2007/2008,train
+69179,11,39,La Liga,2006/2007,train
+69180,11,40,La Liga,2007/2008,train
+69181,11,40,La Liga,2007/2008,train
+69182,11,40,La Liga,2007/2008,train
+69183,11,41,La Liga,2008/2009,calibration
+69184,11,40,La Liga,2007/2008,train
+69185,11,41,La Liga,2008/2009,train
+69186,11,40,La Liga,2007/2008,train
+69187,11,40,La Liga,2007/2008,train
+69188,72,30,Women's World Cup,2019,train
+69189,11,41,La Liga,2008/2009,train
+69191,72,30,Women's World Cup,2019,train
+69195,11,41,La Liga,2008/2009,calibration
+69199,72,30,Women's World Cup,2019,train
+69202,72,30,Women's World Cup,2019,train
+69205,72,30,Women's World Cup,2019,train
+69207,11,41,La Liga,2008/2009,train
+69208,72,30,Women's World Cup,2019,train
+69209,11,41,La Liga,2008/2009,train
+69210,11,21,La Liga,2009/2010,train
+69211,11,41,La Liga,2008/2009,train
+69212,11,41,La Liga,2008/2009,train
+69213,11,21,La Liga,2009/2010,train
+69214,11,21,La Liga,2009/2010,calibration
+69215,11,41,La Liga,2008/2009,calibration
+69216,11,41,La Liga,2008/2009,train
+69217,11,41,La Liga,2008/2009,train
+69218,11,21,La Liga,2009/2010,calibration
+69219,11,21,La Liga,2009/2010,train
+69220,11,21,La Liga,2009/2010,calibration
+69221,11,21,La Liga,2009/2010,train
+69222,11,41,La Liga,2008/2009,train
+69223,11,41,La Liga,2008/2009,calibration
+69224,11,21,La Liga,2009/2010,train
+69225,11,41,La Liga,2008/2009,train
+69226,11,21,La Liga,2009/2010,train
+69227,11,21,La Liga,2009/2010,calibration
+69228,11,41,La Liga,2008/2009,train
+69229,11,21,La Liga,2009/2010,train
+69230,11,41,La Liga,2008/2009,train
+69231,11,41,La Liga,2008/2009,train
+69232,11,41,La Liga,2008/2009,train
+69233,11,21,La Liga,2009/2010,train
+69234,11,22,La Liga,2010/2011,train
+69235,11,41,La Liga,2008/2009,calibration
+69236,11,22,La Liga,2010/2011,train
+69237,11,21,La Liga,2009/2010,train
+69238,11,21,La Liga,2009/2010,calibration
+69239,11,21,La Liga,2009/2010,train
+69240,11,21,La Liga,2009/2010,train
+69241,11,21,La Liga,2009/2010,train
+69242,11,21,La Liga,2009/2010,train
+69243,11,21,La Liga,2009/2010,train
+69244,11,21,La Liga,2009/2010,train
+69245,11,22,La Liga,2010/2011,train
+69246,11,22,La Liga,2010/2011,train
+69247,11,21,La Liga,2009/2010,calibration
+69248,11,22,La Liga,2010/2011,train
+69249,11,41,La Liga,2008/2009,train
+69250,11,21,La Liga,2009/2010,train
+69251,11,41,La Liga,2008/2009,train
+69252,11,21,La Liga,2009/2010,train
+69253,11,21,La Liga,2009/2010,train
+69254,11,21,La Liga,2009/2010,train
+69255,11,21,La Liga,2009/2010,train
+69256,11,21,La Liga,2009/2010,train
+69257,11,21,La Liga,2009/2010,train
+69258,72,30,Women's World Cup,2019,train
+69259,11,21,La Liga,2009/2010,train
+69260,11,22,La Liga,2010/2011,train
+69262,11,21,La Liga,2009/2010,train
+69263,11,22,La Liga,2010/2011,calibration
+69264,11,23,La Liga,2011/2012,train
+69265,11,23,La Liga,2011/2012,train
+69267,11,21,La Liga,2009/2010,train
+69268,11,23,La Liga,2011/2012,calibration
+69269,11,22,La Liga,2010/2011,train
+69270,11,22,La Liga,2010/2011,train
+69271,11,22,La Liga,2010/2011,train
+69272,11,22,La Liga,2010/2011,calibration
+69273,11,41,La Liga,2008/2009,train
+69274,11,22,La Liga,2010/2011,train
+69275,11,22,La Liga,2010/2011,train
+69276,11,22,La Liga,2010/2011,train
+69277,11,21,La Liga,2009/2010,train
+69278,11,22,La Liga,2010/2011,train
+69279,11,41,La Liga,2008/2009,train
+69280,11,22,La Liga,2010/2011,train
+69282,11,22,La Liga,2010/2011,train
+69283,11,22,La Liga,2010/2011,train
+69284,72,30,Women's World Cup,2019,train
+69285,11,41,La Liga,2008/2009,train
+69286,11,22,La Liga,2010/2011,train
+69287,11,22,La Liga,2010/2011,train
+69288,11,21,La Liga,2009/2010,calibration
+69289,11,22,La Liga,2010/2011,train
+69291,11,22,La Liga,2010/2011,train
+69292,11,21,La Liga,2009/2010,train
+69293,11,23,La Liga,2011/2012,train
+69295,11,22,La Liga,2010/2011,train
+69296,11,22,La Liga,2010/2011,train
+69297,11,23,La Liga,2011/2012,train
+69298,11,21,La Liga,2009/2010,calibration
+69299,11,22,La Liga,2010/2011,train
+69300,11,22,La Liga,2010/2011,train
+69301,72,30,Women's World Cup,2019,train
+69302,11,22,La Liga,2010/2011,train
+69303,11,22,La Liga,2010/2011,train
+69304,11,22,La Liga,2010/2011,train
+69305,11,22,La Liga,2010/2011,train
+69306,11,22,La Liga,2010/2011,train
+69307,11,22,La Liga,2010/2011,train
+69308,11,22,La Liga,2010/2011,train
+69312,11,23,La Liga,2011/2012,train
+69314,11,23,La Liga,2011/2012,train
+69315,11,23,La Liga,2011/2012,calibration
+69316,11,23,La Liga,2011/2012,train
+69318,11,23,La Liga,2011/2012,calibration
+69319,11,23,La Liga,2011/2012,calibration
+69320,11,23,La Liga,2011/2012,calibration
+69321,72,30,Women's World Cup,2019,train
+69322,11,23,La Liga,2011/2012,train
+69323,11,23,La Liga,2011/2012,train
+69324,11,23,La Liga,2011/2012,train
+69325,11,23,La Liga,2011/2012,train
+69326,11,23,La Liga,2011/2012,train
+69327,11,23,La Liga,2011/2012,train
+69328,11,23,La Liga,2011/2012,train
+69329,11,23,La Liga,2011/2012,train
+69330,11,23,La Liga,2011/2012,train
+69331,11,23,La Liga,2011/2012,train
+69332,11,23,La Liga,2011/2012,train
+69333,11,23,La Liga,2011/2012,train
+69334,11,23,La Liga,2011/2012,train
+69335,11,23,La Liga,2011/2012,train
+69336,11,23,La Liga,2011/2012,train
+69337,11,23,La Liga,2011/2012,train
+69338,11,23,La Liga,2011/2012,calibration
+69340,11,23,La Liga,2011/2012,train
+69343,11,23,La Liga,2011/2012,train
+70219,11,23,La Liga,2011/2012,train
+70220,11,23,La Liga,2011/2012,train
+70221,11,23,La Liga,2011/2012,calibration
+70223,11,23,La Liga,2011/2012,train
+70224,11,23,La Liga,2011/2012,calibration
+70225,11,23,La Liga,2011/2012,train
+70256,11,24,La Liga,2012/2013,calibration
+70259,11,24,La Liga,2012/2013,train
+70260,11,24,La Liga,2012/2013,train
+70262,11,24,La Liga,2012/2013,train
+70263,11,24,La Liga,2012/2013,train
+70264,11,26,La Liga,2014/2015,calibration
+70270,11,24,La Liga,2012/2013,train
+70271,11,24,La Liga,2012/2013,calibration
+70272,11,24,La Liga,2012/2013,train
+70273,11,26,La Liga,2014/2015,train
+70275,11,24,La Liga,2012/2013,train
+70276,11,24,La Liga,2012/2013,train
+70277,11,25,La Liga,2013/2014,train
+70280,11,24,La Liga,2012/2013,train
+70281,11,24,La Liga,2012/2013,train
+70282,11,24,La Liga,2012/2013,train
+70283,11,25,La Liga,2013/2014,train
+70284,11,24,La Liga,2012/2013,train
+70286,11,24,La Liga,2012/2013,train
+70287,11,24,La Liga,2012/2013,train
+70288,11,25,La Liga,2013/2014,calibration
+70289,11,25,La Liga,2013/2014,calibration
+70291,11,25,La Liga,2013/2014,train
+70292,11,24,La Liga,2012/2013,train
+70293,11,25,La Liga,2013/2014,train
+70294,11,24,La Liga,2012/2013,train
+70295,11,24,La Liga,2012/2013,train
+70296,11,24,La Liga,2012/2013,train
+70297,11,24,La Liga,2012/2013,train
+70298,11,25,La Liga,2013/2014,train
+70300,11,24,La Liga,2012/2013,train
+70301,11,25,La Liga,2013/2014,train
+70302,11,25,La Liga,2013/2014,train
+70303,11,26,La Liga,2014/2015,train
+70304,11,24,La Liga,2012/2013,train
+70305,11,24,La Liga,2012/2013,calibration
+70306,11,25,La Liga,2013/2014,train
+70307,11,24,La Liga,2012/2013,train
+70308,11,24,La Liga,2012/2013,train
+70309,11,24,La Liga,2012/2013,train
+265830,11,25,La Liga,2013/2014,train
+265835,11,26,La Liga,2014/2015,train
+265837,11,25,La Liga,2013/2014,calibration
+265839,11,27,La Liga,2015/2016,train
+265857,11,25,La Liga,2013/2014,train
+265866,11,26,La Liga,2014/2015,train
+265894,11,27,La Liga,2015/2016,calibration
+265896,11,26,La Liga,2014/2015,train
+265918,11,25,La Liga,2013/2014,train
+265944,11,27,La Liga,2015/2016,train
+265952,11,2,La Liga,2016/2017,calibration
+265958,11,27,La Liga,2015/2016,train
+265963,11,26,La Liga,2014/2015,train
+266015,11,24,La Liga,2012/2013,calibration
+266033,11,2,La Liga,2016/2017,train
+266045,11,26,La Liga,2014/2015,train
+266056,11,27,La Liga,2015/2016,calibration
+266066,11,25,La Liga,2013/2014,train
+266074,11,25,La Liga,2013/2014,train
+266106,11,27,La Liga,2015/2016,train
+266117,11,26,La Liga,2014/2015,train
+266142,11,26,La Liga,2014/2015,train
+266148,11,26,La Liga,2014/2015,train
+266149,11,27,La Liga,2015/2016,train
+266160,11,27,La Liga,2015/2016,train
+266166,11,27,La Liga,2015/2016,train
+266191,11,2,La Liga,2016/2017,train
+266201,11,25,La Liga,2013/2014,train
+266230,11,26,La Liga,2014/2015,train
+266236,11,27,La Liga,2015/2016,train
+266240,11,26,La Liga,2014/2015,train
+266254,11,27,La Liga,2015/2016,train
+266256,11,25,La Liga,2013/2014,train
+266273,11,2,La Liga,2016/2017,train
+266274,11,25,La Liga,2013/2014,train
+266280,11,2,La Liga,2016/2017,train
+266299,11,2,La Liga,2016/2017,train
+266310,11,27,La Liga,2015/2016,train
+266320,11,26,La Liga,2014/2015,train
+266357,11,2,La Liga,2016/2017,train
+266406,11,26,La Liga,2014/2015,train
+266420,11,25,La Liga,2013/2014,train
+266424,11,27,La Liga,2015/2016,calibration
+266433,11,24,La Liga,2012/2013,train
+266440,11,2,La Liga,2016/2017,train
+266462,11,25,La Liga,2013/2014,train
+266467,11,27,La Liga,2015/2016,train
+266477,11,2,La Liga,2016/2017,train
+266490,11,27,La Liga,2015/2016,train
+266491,11,25,La Liga,2013/2014,calibration
+266498,11,27,La Liga,2015/2016,train
+266516,11,2,La Liga,2016/2017,train
+266525,11,26,La Liga,2014/2015,train
+266528,11,2,La Liga,2016/2017,train
+266531,11,26,La Liga,2014/2015,train
+266557,11,27,La Liga,2015/2016,train
+266560,11,26,La Liga,2014/2015,train
+266603,11,25,La Liga,2013/2014,train
+266613,11,25,La Liga,2013/2014,train
+266620,11,27,La Liga,2015/2016,calibration
+266631,11,26,La Liga,2014/2015,train
+266653,11,27,La Liga,2015/2016,train
+266664,11,27,La Liga,2015/2016,train
+266669,11,2,La Liga,2016/2017,train
+266670,11,27,La Liga,2015/2016,train
+266724,11,24,La Liga,2012/2013,calibration
+266731,11,2,La Liga,2016/2017,train
+266741,11,26,La Liga,2014/2015,calibration
+266770,11,26,La Liga,2014/2015,train
+266794,11,26,La Liga,2014/2015,train
+266815,11,27,La Liga,2015/2016,calibration
+266827,11,24,La Liga,2012/2013,train
+266838,11,26,La Liga,2014/2015,train
+266846,11,26,La Liga,2014/2015,train
+266871,11,26,La Liga,2014/2015,calibration
+266874,11,2,La Liga,2016/2017,train
+266883,11,25,La Liga,2013/2014,train
+266885,11,27,La Liga,2015/2016,train
+266892,11,2,La Liga,2016/2017,calibration
+266916,11,26,La Liga,2014/2015,train
+266921,11,26,La Liga,2014/2015,train
+266929,11,26,La Liga,2014/2015,train
+266952,11,2,La Liga,2016/2017,train
+266961,11,27,La Liga,2015/2016,train
+266967,11,26,La Liga,2014/2015,train
+266986,11,27,La Liga,2015/2016,train
+266989,11,2,La Liga,2016/2017,train
+267039,11,2,La Liga,2016/2017,calibration
+267058,11,2,La Liga,2016/2017,train
+267076,11,2,La Liga,2016/2017,train
+267077,11,2,La Liga,2016/2017,train
+267085,11,26,La Liga,2014/2015,train
+267101,11,2,La Liga,2016/2017,train
+267138,11,25,La Liga,2013/2014,train
+267183,11,26,La Liga,2014/2015,train
+267192,11,25,La Liga,2013/2014,train
+267197,11,26,La Liga,2014/2015,calibration
+267212,11,2,La Liga,2016/2017,train
+267220,11,2,La Liga,2016/2017,train
+267273,11,27,La Liga,2015/2016,train
+267274,11,27,La Liga,2015/2016,calibration
+267301,11,26,La Liga,2014/2015,train
+267327,11,27,La Liga,2015/2016,train
+267343,11,26,La Liga,2014/2015,train
+267368,11,25,La Liga,2013/2014,train
+267373,11,2,La Liga,2016/2017,calibration
+267395,11,2,La Liga,2016/2017,calibration
+267400,11,26,La Liga,2014/2015,train
+267422,11,27,La Liga,2015/2016,calibration
+267432,11,2,La Liga,2016/2017,calibration
+267464,11,2,La Liga,2016/2017,train
+267492,11,2,La Liga,2016/2017,train
+267499,11,26,La Liga,2014/2015,calibration
+267502,11,24,La Liga,2012/2013,train
+267506,11,27,La Liga,2015/2016,train
+267520,11,25,La Liga,2013/2014,train
+267533,11,27,La Liga,2015/2016,train
+267561,11,26,La Liga,2014/2015,calibration
+267567,11,25,La Liga,2013/2014,train
+267569,11,2,La Liga,2016/2017,train
+267576,11,27,La Liga,2015/2016,train
+267590,11,2,La Liga,2016/2017,train
+267596,11,2,La Liga,2016/2017,train
+267597,11,26,La Liga,2014/2015,train
+267611,11,27,La Liga,2015/2016,train
+267660,11,2,La Liga,2016/2017,train
+267670,11,2,La Liga,2016/2017,calibration
+267675,11,25,La Liga,2013/2014,train
+303377,11,42,La Liga,2019/2020,train
+303400,11,42,La Liga,2019/2020,train
+303421,11,42,La Liga,2019/2020,train
+303430,11,42,La Liga,2019/2020,train
+303451,11,42,La Liga,2019/2020,train
+303470,11,42,La Liga,2019/2020,train
+303473,11,42,La Liga,2019/2020,train
+303479,11,42,La Liga,2019/2020,train
+303487,11,42,La Liga,2019/2020,train
+303493,11,42,La Liga,2019/2020,train
+303504,11,42,La Liga,2019/2020,train
+303516,11,42,La Liga,2019/2020,train
+303517,11,42,La Liga,2019/2020,train
+303524,11,42,La Liga,2019/2020,train
+303532,11,42,La Liga,2019/2020,train
+303548,11,42,La Liga,2019/2020,train
+303596,11,42,La Liga,2019/2020,train
+303600,11,42,La Liga,2019/2020,train
+303610,11,42,La Liga,2019/2020,train
+303615,11,42,La Liga,2019/2020,train
+303634,11,42,La Liga,2019/2020,calibration
+303652,11,42,La Liga,2019/2020,train
+303664,11,42,La Liga,2019/2020,train
+303666,11,42,La Liga,2019/2020,train
+303674,11,42,La Liga,2019/2020,train
+303680,11,42,La Liga,2019/2020,train
+303682,11,42,La Liga,2019/2020,train
+303696,11,42,La Liga,2019/2020,train
+303700,11,42,La Liga,2019/2020,train
+303707,11,42,La Liga,2019/2020,train
+303715,11,42,La Liga,2019/2020,train
+303725,11,42,La Liga,2019/2020,train
+303731,11,42,La Liga,2019/2020,train
+2275026,37,42,FA Women's Super League,2019/2020,train
+2275027,37,42,FA Women's Super League,2019/2020,train
+2275028,37,42,FA Women's Super League,2019/2020,train
+2275029,37,42,FA Women's Super League,2019/2020,calibration
+2275030,37,42,FA Women's Super League,2019/2020,train
+2275033,37,42,FA Women's Super League,2019/2020,train
+2275034,37,42,FA Women's Super League,2019/2020,train
+2275036,37,42,FA Women's Super League,2019/2020,train
+2275037,37,42,FA Women's Super League,2019/2020,train
+2275038,37,42,FA Women's Super League,2019/2020,train
+2275040,37,42,FA Women's Super League,2019/2020,calibration
+2275041,37,42,FA Women's Super League,2019/2020,train
+2275042,37,42,FA Women's Super League,2019/2020,calibration
+2275044,37,42,FA Women's Super League,2019/2020,train
+2275045,37,42,FA Women's Super League,2019/2020,calibration
+2275048,37,42,FA Women's Super League,2019/2020,train
+2275049,37,42,FA Women's Super League,2019/2020,train
+2275050,37,42,FA Women's Super League,2019/2020,train
+2275051,37,42,FA Women's Super League,2019/2020,train
+2275052,37,42,FA Women's Super League,2019/2020,calibration
+2275054,37,42,FA Women's Super League,2019/2020,train
+2275056,37,42,FA Women's Super League,2019/2020,train
+2275057,37,42,FA Women's Super League,2019/2020,train
+2275061,37,42,FA Women's Super League,2019/2020,train
+2275062,37,42,FA Women's Super League,2019/2020,train
+2275063,37,42,FA Women's Super League,2019/2020,train
+2275065,37,42,FA Women's Super League,2019/2020,train
+2275070,37,42,FA Women's Super League,2019/2020,train
+2275072,37,42,FA Women's Super League,2019/2020,train
+2275073,37,42,FA Women's Super League,2019/2020,calibration
+2275074,37,42,FA Women's Super League,2019/2020,calibration
+2275075,37,42,FA Women's Super League,2019/2020,train
+2275077,37,42,FA Women's Super League,2019/2020,train
+2275078,37,42,FA Women's Super League,2019/2020,train
+2275079,37,42,FA Women's Super League,2019/2020,train
+2275080,37,42,FA Women's Super League,2019/2020,train
+2275082,37,42,FA Women's Super League,2019/2020,train
+2275083,37,42,FA Women's Super League,2019/2020,calibration
+2275084,37,42,FA Women's Super League,2019/2020,train
+2275085,37,42,FA Women's Super League,2019/2020,calibration
+2275086,37,42,FA Women's Super League,2019/2020,train
+2275088,37,42,FA Women's Super League,2019/2020,train
+2275089,37,42,FA Women's Super League,2019/2020,train
+2275090,37,42,FA Women's Super League,2019/2020,calibration
+2275091,37,42,FA Women's Super League,2019/2020,train
+2275092,37,42,FA Women's Super League,2019/2020,train
+2275093,37,42,FA Women's Super League,2019/2020,train
+2275094,37,42,FA Women's Super League,2019/2020,train
+2275096,37,42,FA Women's Super League,2019/2020,train
+2275097,37,42,FA Women's Super League,2019/2020,train
+2275098,37,42,FA Women's Super League,2019/2020,train
+2275099,37,42,FA Women's Super League,2019/2020,train
+2275102,37,42,FA Women's Super League,2019/2020,train
+2275103,37,42,FA Women's Super League,2019/2020,train
+2275104,37,42,FA Women's Super League,2019/2020,calibration
+2275105,37,42,FA Women's Super League,2019/2020,train
+2275106,37,42,FA Women's Super League,2019/2020,train
+2275107,37,42,FA Women's Super League,2019/2020,calibration
+2275108,37,42,FA Women's Super League,2019/2020,train
+2275109,37,42,FA Women's Super League,2019/2020,train
+2275110,37,42,FA Women's Super League,2019/2020,train
+2275113,37,42,FA Women's Super League,2019/2020,train
+2275116,37,42,FA Women's Super League,2019/2020,train
+2275117,37,42,FA Women's Super League,2019/2020,train
+2275120,37,42,FA Women's Super League,2019/2020,calibration
+2275121,37,42,FA Women's Super League,2019/2020,calibration
+2275122,37,42,FA Women's Super League,2019/2020,train
+2275126,37,42,FA Women's Super League,2019/2020,train
+2275127,37,42,FA Women's Super League,2019/2020,train
+2275130,37,42,FA Women's Super League,2019/2020,train
+2275131,37,42,FA Women's Super League,2019/2020,train
+2275132,37,42,FA Women's Super League,2019/2020,train
+2275133,37,42,FA Women's Super League,2019/2020,train
+2275136,37,42,FA Women's Super League,2019/2020,calibration
+2275137,37,42,FA Women's Super League,2019/2020,train
+2275138,37,42,FA Women's Super League,2019/2020,calibration
+2275139,37,42,FA Women's Super League,2019/2020,calibration
+2275140,37,42,FA Women's Super League,2019/2020,train
+2275142,37,42,FA Women's Super League,2019/2020,train
+2275144,37,42,FA Women's Super League,2019/2020,train
+2275146,37,42,FA Women's Super League,2019/2020,train
+2275150,37,42,FA Women's Super League,2019/2020,train
+2275151,37,42,FA Women's Super League,2019/2020,train
+2275153,37,42,FA Women's Super League,2019/2020,train
+2275154,37,42,FA Women's Super League,2019/2020,train
+2275156,37,42,FA Women's Super League,2019/2020,train
+2275157,37,42,FA Women's Super League,2019/2020,train
+2302764,16,37,Champions League,2004/2005,train
+3749052,2,44,Premier League,2003/2004,calibration
+3749068,2,44,Premier League,2003/2004,train
+3749079,2,44,Premier League,2003/2004,train
+3749108,2,44,Premier League,2003/2004,train
+3749117,2,44,Premier League,2003/2004,train
+3749133,2,44,Premier League,2003/2004,train
+3749153,2,44,Premier League,2003/2004,train
+3749192,2,44,Premier League,2003/2004,train
+3749196,2,44,Premier League,2003/2004,train
+3749233,2,44,Premier League,2003/2004,train
+3749246,2,44,Premier League,2003/2004,train
+3749253,2,44,Premier League,2003/2004,calibration
+3749257,2,44,Premier League,2003/2004,train
+3749274,2,44,Premier League,2003/2004,train
+3749276,2,44,Premier League,2003/2004,train
+3749278,2,44,Premier League,2003/2004,train
+3749296,2,44,Premier League,2003/2004,train
+3749310,2,44,Premier League,2003/2004,train
+3749346,2,44,Premier League,2003/2004,train
+3749358,2,44,Premier League,2003/2004,train
+3749360,2,44,Premier League,2003/2004,train
+3749403,2,44,Premier League,2003/2004,train
+3749431,2,44,Premier League,2003/2004,train
+3749434,2,44,Premier League,2003/2004,train
+3749448,2,44,Premier League,2003/2004,train
+3749453,2,44,Premier League,2003/2004,train
+3749454,2,44,Premier League,2003/2004,train
+3749462,2,44,Premier League,2003/2004,train
+3749465,2,44,Premier League,2003/2004,train
+3749493,2,44,Premier League,2003/2004,train
+3749522,2,44,Premier League,2003/2004,train
+3749526,2,44,Premier League,2003/2004,train
+3749528,2,44,Premier League,2003/2004,train
+3749552,2,44,Premier League,2003/2004,train
+3749590,2,44,Premier League,2003/2004,train
+3749603,2,44,Premier League,2003/2004,train
+3749631,2,44,Premier League,2003/2004,train
+3749642,2,44,Premier League,2003/2004,train
+3750180,43,51,FIFA World Cup,1974,calibration
+3750191,43,54,FIFA World Cup,1986,calibration
+3750200,16,39,Champions League,2006/2007,train
+3750201,16,41,Champions League,2008/2009,train
+3750234,116,68,North American League,1977,calibration
+3750235,16,71,Champions League,1971/1972,train
+3750240,16,76,Champions League,1999/2000,calibration
+3750244,35,75,UEFA Europa League,1988/1989,train
+3750245,35,75,UEFA Europa League,1988/1989,train
+3750248,87,84,Copa del Rey,1983/1984,train
+3752619,16,44,Champions League,2003/2004,train
+3753972,2,27,Premier League,2015/2016,train
+3753973,2,27,Premier League,2015/2016,train
+3753974,2,27,Premier League,2015/2016,train
+3753975,2,27,Premier League,2015/2016,train
+3753976,2,27,Premier League,2015/2016,calibration
+3753977,2,27,Premier League,2015/2016,train
+3753978,2,27,Premier League,2015/2016,train
+3753979,2,27,Premier League,2015/2016,train
+3753980,2,27,Premier League,2015/2016,train
+3753981,2,27,Premier League,2015/2016,calibration
+3753982,2,27,Premier League,2015/2016,train
+3753983,2,27,Premier League,2015/2016,calibration
+3753984,2,27,Premier League,2015/2016,train
+3753985,2,27,Premier League,2015/2016,train
+3753986,2,27,Premier League,2015/2016,train
+3753987,2,27,Premier League,2015/2016,train
+3753988,2,27,Premier League,2015/2016,train
+3753989,2,27,Premier League,2015/2016,train
+3753990,2,27,Premier League,2015/2016,train
+3753991,2,27,Premier League,2015/2016,calibration
+3753992,2,27,Premier League,2015/2016,train
+3753993,2,27,Premier League,2015/2016,train
+3753994,2,27,Premier League,2015/2016,train
+3753995,2,27,Premier League,2015/2016,train
+3753996,2,27,Premier League,2015/2016,train
+3753997,2,27,Premier League,2015/2016,train
+3753998,2,27,Premier League,2015/2016,train
+3753999,2,27,Premier League,2015/2016,calibration
+3754000,2,27,Premier League,2015/2016,train
+3754001,2,27,Premier League,2015/2016,calibration
+3754002,2,27,Premier League,2015/2016,train
+3754003,2,27,Premier League,2015/2016,train
+3754004,2,27,Premier League,2015/2016,train
+3754005,2,27,Premier League,2015/2016,train
+3754006,2,27,Premier League,2015/2016,calibration
+3754007,2,27,Premier League,2015/2016,train
+3754008,2,27,Premier League,2015/2016,train
+3754009,2,27,Premier League,2015/2016,train
+3754010,2,27,Premier League,2015/2016,train
+3754011,2,27,Premier League,2015/2016,train
+3754012,2,27,Premier League,2015/2016,train
+3754013,2,27,Premier League,2015/2016,train
+3754014,2,27,Premier League,2015/2016,train
+3754015,2,27,Premier League,2015/2016,train
+3754016,2,27,Premier League,2015/2016,train
+3754017,2,27,Premier League,2015/2016,train
+3754018,2,27,Premier League,2015/2016,train
+3754019,2,27,Premier League,2015/2016,train
+3754020,2,27,Premier League,2015/2016,train
+3754021,2,27,Premier League,2015/2016,calibration
+3754022,2,27,Premier League,2015/2016,train
+3754023,2,27,Premier League,2015/2016,train
+3754024,2,27,Premier League,2015/2016,train
+3754025,2,27,Premier League,2015/2016,train
+3754026,2,27,Premier League,2015/2016,train
+3754027,2,27,Premier League,2015/2016,train
+3754028,2,27,Premier League,2015/2016,calibration
+3754029,2,27,Premier League,2015/2016,train
+3754030,2,27,Premier League,2015/2016,train
+3754031,2,27,Premier League,2015/2016,calibration
+3754032,2,27,Premier League,2015/2016,train
+3754033,2,27,Premier League,2015/2016,train
+3754034,2,27,Premier League,2015/2016,train
+3754035,2,27,Premier League,2015/2016,train
+3754036,2,27,Premier League,2015/2016,calibration
+3754037,2,27,Premier League,2015/2016,calibration
+3754038,2,27,Premier League,2015/2016,train
+3754039,2,27,Premier League,2015/2016,train
+3754040,2,27,Premier League,2015/2016,train
+3754041,2,27,Premier League,2015/2016,train
+3754042,2,27,Premier League,2015/2016,train
+3754043,2,27,Premier League,2015/2016,train
+3754044,2,27,Premier League,2015/2016,train
+3754045,2,27,Premier League,2015/2016,train
+3754046,2,27,Premier League,2015/2016,train
+3754047,2,27,Premier League,2015/2016,train
+3754048,2,27,Premier League,2015/2016,train
+3754049,2,27,Premier League,2015/2016,train
+3754050,2,27,Premier League,2015/2016,train
+3754051,2,27,Premier League,2015/2016,calibration
+3754052,2,27,Premier League,2015/2016,train
+3754053,2,27,Premier League,2015/2016,train
+3754054,2,27,Premier League,2015/2016,train
+3754055,2,27,Premier League,2015/2016,train
+3754056,2,27,Premier League,2015/2016,train
+3754057,2,27,Premier League,2015/2016,train
+3754058,2,27,Premier League,2015/2016,train
+3754059,2,27,Premier League,2015/2016,train
+3754060,2,27,Premier League,2015/2016,train
+3754061,2,27,Premier League,2015/2016,train
+3754062,2,27,Premier League,2015/2016,train
+3754063,2,27,Premier League,2015/2016,train
+3754064,2,27,Premier League,2015/2016,calibration
+3754065,2,27,Premier League,2015/2016,calibration
+3754066,2,27,Premier League,2015/2016,train
+3754067,2,27,Premier League,2015/2016,train
+3754068,2,27,Premier League,2015/2016,train
+3754069,2,27,Premier League,2015/2016,calibration
+3754070,2,27,Premier League,2015/2016,train
+3754071,2,27,Premier League,2015/2016,train
+3754072,2,27,Premier League,2015/2016,train
+3754073,2,27,Premier League,2015/2016,train
+3754074,2,27,Premier League,2015/2016,train
+3754075,2,27,Premier League,2015/2016,train
+3754076,2,27,Premier League,2015/2016,train
+3754077,2,27,Premier League,2015/2016,train
+3754078,2,27,Premier League,2015/2016,train
+3754079,2,27,Premier League,2015/2016,train
+3754080,2,27,Premier League,2015/2016,train
+3754081,2,27,Premier League,2015/2016,train
+3754082,2,27,Premier League,2015/2016,train
+3754083,2,27,Premier League,2015/2016,train
+3754084,2,27,Premier League,2015/2016,train
+3754085,2,27,Premier League,2015/2016,train
+3754086,2,27,Premier League,2015/2016,train
+3754087,2,27,Premier League,2015/2016,train
+3754088,2,27,Premier League,2015/2016,train
+3754089,2,27,Premier League,2015/2016,train
+3754090,2,27,Premier League,2015/2016,train
+3754091,2,27,Premier League,2015/2016,train
+3754092,2,27,Premier League,2015/2016,train
+3754093,2,27,Premier League,2015/2016,train
+3754094,2,27,Premier League,2015/2016,train
+3754095,2,27,Premier League,2015/2016,train
+3754096,2,27,Premier League,2015/2016,train
+3754097,2,27,Premier League,2015/2016,train
+3754098,2,27,Premier League,2015/2016,train
+3754099,2,27,Premier League,2015/2016,calibration
+3754100,2,27,Premier League,2015/2016,calibration
+3754101,2,27,Premier League,2015/2016,train
+3754102,2,27,Premier League,2015/2016,train
+3754103,2,27,Premier League,2015/2016,train
+3754104,2,27,Premier League,2015/2016,train
+3754105,2,27,Premier League,2015/2016,train
+3754106,2,27,Premier League,2015/2016,calibration
+3754107,2,27,Premier League,2015/2016,train
+3754108,2,27,Premier League,2015/2016,train
+3754109,2,27,Premier League,2015/2016,train
+3754110,2,27,Premier League,2015/2016,train
+3754111,2,27,Premier League,2015/2016,calibration
+3754112,2,27,Premier League,2015/2016,calibration
+3754113,2,27,Premier League,2015/2016,train
+3754114,2,27,Premier League,2015/2016,train
+3754115,2,27,Premier League,2015/2016,train
+3754116,2,27,Premier League,2015/2016,train
+3754117,2,27,Premier League,2015/2016,train
+3754118,2,27,Premier League,2015/2016,train
+3754119,2,27,Premier League,2015/2016,train
+3754120,2,27,Premier League,2015/2016,train
+3754121,2,27,Premier League,2015/2016,train
+3754122,2,27,Premier League,2015/2016,train
+3754123,2,27,Premier League,2015/2016,train
+3754124,2,27,Premier League,2015/2016,train
+3754125,2,27,Premier League,2015/2016,train
+3754126,2,27,Premier League,2015/2016,train
+3754127,2,27,Premier League,2015/2016,train
+3754128,2,27,Premier League,2015/2016,calibration
+3754129,2,27,Premier League,2015/2016,train
+3754130,2,27,Premier League,2015/2016,train
+3754131,2,27,Premier League,2015/2016,train
+3754132,2,27,Premier League,2015/2016,train
+3754133,2,27,Premier League,2015/2016,calibration
+3754134,2,27,Premier League,2015/2016,train
+3754135,2,27,Premier League,2015/2016,train
+3754136,2,27,Premier League,2015/2016,train
+3754137,2,27,Premier League,2015/2016,train
+3754138,2,27,Premier League,2015/2016,train
+3754139,2,27,Premier League,2015/2016,train
+3754140,2,27,Premier League,2015/2016,train
+3754141,2,27,Premier League,2015/2016,train
+3754142,2,27,Premier League,2015/2016,train
+3754143,2,27,Premier League,2015/2016,train
+3754144,2,27,Premier League,2015/2016,train
+3754145,2,27,Premier League,2015/2016,train
+3754146,2,27,Premier League,2015/2016,train
+3754147,2,27,Premier League,2015/2016,train
+3754148,2,27,Premier League,2015/2016,train
+3754149,2,27,Premier League,2015/2016,train
+3754150,2,27,Premier League,2015/2016,train
+3754151,2,27,Premier League,2015/2016,train
+3754152,2,27,Premier League,2015/2016,train
+3754153,2,27,Premier League,2015/2016,train
+3754154,2,27,Premier League,2015/2016,train
+3754155,2,27,Premier League,2015/2016,calibration
+3754156,2,27,Premier League,2015/2016,train
+3754157,2,27,Premier League,2015/2016,train
+3754158,2,27,Premier League,2015/2016,train
+3754159,2,27,Premier League,2015/2016,train
+3754160,2,27,Premier League,2015/2016,train
+3754161,2,27,Premier League,2015/2016,calibration
+3754162,2,27,Premier League,2015/2016,train
+3754163,2,27,Premier League,2015/2016,train
+3754164,2,27,Premier League,2015/2016,train
+3754165,2,27,Premier League,2015/2016,train
+3754166,2,27,Premier League,2015/2016,train
+3754167,2,27,Premier League,2015/2016,train
+3754168,2,27,Premier League,2015/2016,train
+3754169,2,27,Premier League,2015/2016,calibration
+3754170,2,27,Premier League,2015/2016,train
+3754171,2,27,Premier League,2015/2016,train
+3754172,2,27,Premier League,2015/2016,train
+3754173,2,27,Premier League,2015/2016,train
+3754174,2,27,Premier League,2015/2016,train
+3754175,2,27,Premier League,2015/2016,train
+3754176,2,27,Premier League,2015/2016,train
+3754177,2,27,Premier League,2015/2016,train
+3754178,2,27,Premier League,2015/2016,train
+3754179,2,27,Premier League,2015/2016,train
+3754180,2,27,Premier League,2015/2016,calibration
+3754181,2,27,Premier League,2015/2016,train
+3754182,2,27,Premier League,2015/2016,train
+3754183,2,27,Premier League,2015/2016,train
+3754184,2,27,Premier League,2015/2016,train
+3754185,2,27,Premier League,2015/2016,train
+3754186,2,27,Premier League,2015/2016,train
+3754187,2,27,Premier League,2015/2016,calibration
+3754188,2,27,Premier League,2015/2016,train
+3754189,2,27,Premier League,2015/2016,train
+3754190,2,27,Premier League,2015/2016,train
+3754191,2,27,Premier League,2015/2016,train
+3754192,2,27,Premier League,2015/2016,train
+3754193,2,27,Premier League,2015/2016,train
+3754194,2,27,Premier League,2015/2016,train
+3754195,2,27,Premier League,2015/2016,calibration
+3754196,2,27,Premier League,2015/2016,train
+3754197,2,27,Premier League,2015/2016,train
+3754198,2,27,Premier League,2015/2016,train
+3754199,2,27,Premier League,2015/2016,train
+3754200,2,27,Premier League,2015/2016,train
+3754201,2,27,Premier League,2015/2016,train
+3754202,2,27,Premier League,2015/2016,train
+3754203,2,27,Premier League,2015/2016,train
+3754204,2,27,Premier League,2015/2016,train
+3754205,2,27,Premier League,2015/2016,train
+3754206,2,27,Premier League,2015/2016,train
+3754207,2,27,Premier League,2015/2016,train
+3754208,2,27,Premier League,2015/2016,train
+3754209,2,27,Premier League,2015/2016,calibration
+3754210,2,27,Premier League,2015/2016,train
+3754211,2,27,Premier League,2015/2016,calibration
+3754212,2,27,Premier League,2015/2016,train
+3754213,2,27,Premier League,2015/2016,train
+3754214,2,27,Premier League,2015/2016,train
+3754215,2,27,Premier League,2015/2016,calibration
+3754216,2,27,Premier League,2015/2016,train
+3754217,2,27,Premier League,2015/2016,calibration
+3754218,2,27,Premier League,2015/2016,train
+3754219,2,27,Premier League,2015/2016,train
+3754220,2,27,Premier League,2015/2016,train
+3754221,2,27,Premier League,2015/2016,train
+3754222,2,27,Premier League,2015/2016,train
+3754223,2,27,Premier League,2015/2016,train
+3754224,2,27,Premier League,2015/2016,train
+3754225,2,27,Premier League,2015/2016,train
+3754226,2,27,Premier League,2015/2016,train
+3754227,2,27,Premier League,2015/2016,train
+3754228,2,27,Premier League,2015/2016,train
+3754229,2,27,Premier League,2015/2016,train
+3754230,2,27,Premier League,2015/2016,calibration
+3754231,2,27,Premier League,2015/2016,train
+3754232,2,27,Premier League,2015/2016,train
+3754233,2,27,Premier League,2015/2016,train
+3754234,2,27,Premier League,2015/2016,train
+3754235,2,27,Premier League,2015/2016,train
+3754236,2,27,Premier League,2015/2016,train
+3754237,2,27,Premier League,2015/2016,calibration
+3754238,2,27,Premier League,2015/2016,calibration
+3754239,2,27,Premier League,2015/2016,train
+3754240,2,27,Premier League,2015/2016,train
+3754241,2,27,Premier League,2015/2016,calibration
+3754242,2,27,Premier League,2015/2016,train
+3754243,2,27,Premier League,2015/2016,train
+3754244,2,27,Premier League,2015/2016,train
+3754245,2,27,Premier League,2015/2016,train
+3754246,2,27,Premier League,2015/2016,train
+3754247,2,27,Premier League,2015/2016,train
+3754248,2,27,Premier League,2015/2016,train
+3754249,2,27,Premier League,2015/2016,train
+3754250,2,27,Premier League,2015/2016,calibration
+3754251,2,27,Premier League,2015/2016,train
+3754252,2,27,Premier League,2015/2016,train
+3754253,2,27,Premier League,2015/2016,train
+3754254,2,27,Premier League,2015/2016,calibration
+3754255,2,27,Premier League,2015/2016,train
+3754256,2,27,Premier League,2015/2016,train
+3754257,2,27,Premier League,2015/2016,train
+3754258,2,27,Premier League,2015/2016,train
+3754259,2,27,Premier League,2015/2016,train
+3754260,2,27,Premier League,2015/2016,train
+3754261,2,27,Premier League,2015/2016,train
+3754262,2,27,Premier League,2015/2016,train
+3754263,2,27,Premier League,2015/2016,train
+3754264,2,27,Premier League,2015/2016,train
+3754265,2,27,Premier League,2015/2016,calibration
+3754266,2,27,Premier League,2015/2016,train
+3754267,2,27,Premier League,2015/2016,train
+3754268,2,27,Premier League,2015/2016,calibration
+3754269,2,27,Premier League,2015/2016,train
+3754270,2,27,Premier League,2015/2016,calibration
+3754271,2,27,Premier League,2015/2016,train
+3754272,2,27,Premier League,2015/2016,train
+3754273,2,27,Premier League,2015/2016,train
+3754274,2,27,Premier League,2015/2016,train
+3754275,2,27,Premier League,2015/2016,train
+3754276,2,27,Premier League,2015/2016,train
+3754277,2,27,Premier League,2015/2016,train
+3754278,2,27,Premier League,2015/2016,train
+3754279,2,27,Premier League,2015/2016,train
+3754280,2,27,Premier League,2015/2016,train
+3754281,2,27,Premier League,2015/2016,train
+3754282,2,27,Premier League,2015/2016,train
+3754283,2,27,Premier League,2015/2016,train
+3754284,2,27,Premier League,2015/2016,train
+3754285,2,27,Premier League,2015/2016,train
+3754286,2,27,Premier League,2015/2016,calibration
+3754287,2,27,Premier League,2015/2016,train
+3754288,2,27,Premier League,2015/2016,train
+3754289,2,27,Premier League,2015/2016,train
+3754290,2,27,Premier League,2015/2016,calibration
+3754291,2,27,Premier League,2015/2016,calibration
+3754292,2,27,Premier League,2015/2016,train
+3754293,2,27,Premier League,2015/2016,train
+3754294,2,27,Premier League,2015/2016,train
+3754295,2,27,Premier League,2015/2016,train
+3754296,2,27,Premier League,2015/2016,train
+3754297,2,27,Premier League,2015/2016,train
+3754298,2,27,Premier League,2015/2016,train
+3754299,2,27,Premier League,2015/2016,train
+3754300,2,27,Premier League,2015/2016,train
+3754301,2,27,Premier League,2015/2016,train
+3754302,2,27,Premier League,2015/2016,train
+3754303,2,27,Premier League,2015/2016,train
+3754304,2,27,Premier League,2015/2016,calibration
+3754305,2,27,Premier League,2015/2016,train
+3754306,2,27,Premier League,2015/2016,train
+3754307,2,27,Premier League,2015/2016,train
+3754308,2,27,Premier League,2015/2016,train
+3754309,2,27,Premier League,2015/2016,train
+3754310,2,27,Premier League,2015/2016,train
+3754311,2,27,Premier League,2015/2016,train
+3754312,2,27,Premier League,2015/2016,train
+3754313,2,27,Premier League,2015/2016,train
+3754314,2,27,Premier League,2015/2016,train
+3754315,2,27,Premier League,2015/2016,train
+3754316,2,27,Premier League,2015/2016,train
+3754317,2,27,Premier League,2015/2016,calibration
+3754318,2,27,Premier League,2015/2016,train
+3754319,2,27,Premier League,2015/2016,train
+3754320,2,27,Premier League,2015/2016,train
+3754321,2,27,Premier League,2015/2016,calibration
+3754322,2,27,Premier League,2015/2016,train
+3754323,2,27,Premier League,2015/2016,calibration
+3754324,2,27,Premier League,2015/2016,calibration
+3754325,2,27,Premier League,2015/2016,train
+3754326,2,27,Premier League,2015/2016,train
+3754327,2,27,Premier League,2015/2016,train
+3754328,2,27,Premier League,2015/2016,train
+3754329,2,27,Premier League,2015/2016,train
+3754330,2,27,Premier League,2015/2016,train
+3754331,2,27,Premier League,2015/2016,train
+3754332,2,27,Premier League,2015/2016,train
+3754333,2,27,Premier League,2015/2016,train
+3754334,2,27,Premier League,2015/2016,calibration
+3754335,2,27,Premier League,2015/2016,train
+3754336,2,27,Premier League,2015/2016,calibration
+3754337,2,27,Premier League,2015/2016,train
+3754338,2,27,Premier League,2015/2016,train
+3754339,2,27,Premier League,2015/2016,train
+3754340,2,27,Premier League,2015/2016,calibration
+3754341,2,27,Premier League,2015/2016,train
+3754342,2,27,Premier League,2015/2016,train
+3754343,2,27,Premier League,2015/2016,train
+3754344,2,27,Premier League,2015/2016,train
+3754345,2,27,Premier League,2015/2016,train
+3754346,2,27,Premier League,2015/2016,calibration
+3754347,2,27,Premier League,2015/2016,train
+3754348,2,27,Premier League,2015/2016,train
+3754349,2,27,Premier League,2015/2016,calibration
+3754350,2,27,Premier League,2015/2016,calibration
+3754351,2,27,Premier League,2015/2016,train
+3764230,37,90,FA Women's Super League,2020/2021,train
+3764231,37,90,FA Women's Super League,2020/2021,train
+3764232,37,90,FA Women's Super League,2020/2021,train
+3764233,37,90,FA Women's Super League,2020/2021,train
+3764234,37,90,FA Women's Super League,2020/2021,train
+3764235,37,90,FA Women's Super League,2020/2021,train
+3764236,37,90,FA Women's Super League,2020/2021,train
+3764237,37,90,FA Women's Super League,2020/2021,train
+3764238,37,90,FA Women's Super League,2020/2021,train
+3764239,37,90,FA Women's Super League,2020/2021,train
+3764240,37,90,FA Women's Super League,2020/2021,train
+3764241,37,90,FA Women's Super League,2020/2021,train
+3764440,11,90,La Liga,2020/2021,train
+3764661,11,90,La Liga,2020/2021,train
+3773369,11,90,La Liga,2020/2021,train
+3773372,11,90,La Liga,2020/2021,train
+3773377,11,90,La Liga,2020/2021,train
+3773386,11,90,La Liga,2020/2021,train
+3773387,11,90,La Liga,2020/2021,train
+3773403,11,90,La Liga,2020/2021,train
+3773415,11,90,La Liga,2020/2021,calibration
+3773428,11,90,La Liga,2020/2021,train
+3773457,11,90,La Liga,2020/2021,train
+3773466,11,90,La Liga,2020/2021,train
+3773474,11,90,La Liga,2020/2021,train
+3773477,11,90,La Liga,2020/2021,train
+3773497,11,90,La Liga,2020/2021,train
+3773523,11,90,La Liga,2020/2021,train
+3773526,11,90,La Liga,2020/2021,train
+3773547,11,90,La Liga,2020/2021,train
+3773552,11,90,La Liga,2020/2021,train
+3773565,11,90,La Liga,2020/2021,train
+3773571,11,90,La Liga,2020/2021,train
+3773585,11,90,La Liga,2020/2021,train
+3773586,11,90,La Liga,2020/2021,train
+3773587,11,90,La Liga,2020/2021,calibration
+3773593,11,90,La Liga,2020/2021,train
+3773597,11,90,La Liga,2020/2021,calibration
+3773625,11,90,La Liga,2020/2021,calibration
+3773631,11,90,La Liga,2020/2021,train
+3773656,11,90,La Liga,2020/2021,train
+3773660,11,90,La Liga,2020/2021,train
+3773661,11,90,La Liga,2020/2021,calibration
+3773665,11,90,La Liga,2020/2021,train
+3773672,11,90,La Liga,2020/2021,train
+3773689,11,90,La Liga,2020/2021,train
+3773695,11,90,La Liga,2020/2021,train
+3775540,37,90,FA Women's Super League,2020/2021,train
+3775541,37,90,FA Women's Super League,2020/2021,train
+3775542,37,90,FA Women's Super League,2020/2021,train
+3775543,37,90,FA Women's Super League,2020/2021,train
+3775544,37,90,FA Women's Super League,2020/2021,calibration
+3775545,37,90,FA Women's Super League,2020/2021,train
+3775546,37,90,FA Women's Super League,2020/2021,train
+3775547,37,90,FA Women's Super League,2020/2021,calibration
+3775548,37,90,FA Women's Super League,2020/2021,calibration
+3775549,37,90,FA Women's Super League,2020/2021,train
+3775550,37,90,FA Women's Super League,2020/2021,train
+3775551,37,90,FA Women's Super League,2020/2021,train
+3775552,37,90,FA Women's Super League,2020/2021,train
+3775553,37,90,FA Women's Super League,2020/2021,train
+3775554,37,90,FA Women's Super League,2020/2021,calibration
+3775555,37,90,FA Women's Super League,2020/2021,train
+3775556,37,90,FA Women's Super League,2020/2021,train
+3775557,37,90,FA Women's Super League,2020/2021,train
+3775558,37,90,FA Women's Super League,2020/2021,train
+3775559,37,90,FA Women's Super League,2020/2021,train
+3775560,37,90,FA Women's Super League,2020/2021,calibration
+3775561,37,90,FA Women's Super League,2020/2021,calibration
+3775562,37,90,FA Women's Super League,2020/2021,train
+3775563,37,90,FA Women's Super League,2020/2021,train
+3775564,37,90,FA Women's Super League,2020/2021,train
+3775565,37,90,FA Women's Super League,2020/2021,train
+3775566,37,90,FA Women's Super League,2020/2021,train
+3775567,37,90,FA Women's Super League,2020/2021,train
+3775568,37,90,FA Women's Super League,2020/2021,train
+3775569,37,90,FA Women's Super League,2020/2021,train
+3775570,37,90,FA Women's Super League,2020/2021,train
+3775571,37,90,FA Women's Super League,2020/2021,train
+3775572,37,90,FA Women's Super League,2020/2021,train
+3775573,37,90,FA Women's Super League,2020/2021,train
+3775574,37,90,FA Women's Super League,2020/2021,train
+3775575,37,90,FA Women's Super League,2020/2021,train
+3775576,37,90,FA Women's Super League,2020/2021,train
+3775577,37,90,FA Women's Super League,2020/2021,calibration
+3775578,37,90,FA Women's Super League,2020/2021,train
+3775579,37,90,FA Women's Super League,2020/2021,train
+3775580,37,90,FA Women's Super League,2020/2021,train
+3775581,37,90,FA Women's Super League,2020/2021,train
+3775582,37,90,FA Women's Super League,2020/2021,train
+3775583,37,90,FA Women's Super League,2020/2021,calibration
+3775584,37,90,FA Women's Super League,2020/2021,train
+3775585,37,90,FA Women's Super League,2020/2021,train
+3775586,37,90,FA Women's Super League,2020/2021,train
+3775587,37,90,FA Women's Super League,2020/2021,train
+3775588,37,90,FA Women's Super League,2020/2021,train
+3775589,37,90,FA Women's Super League,2020/2021,train
+3775590,37,90,FA Women's Super League,2020/2021,calibration
+3775591,37,90,FA Women's Super League,2020/2021,train
+3775592,37,90,FA Women's Super League,2020/2021,train
+3775593,37,90,FA Women's Super League,2020/2021,train
+3775594,37,90,FA Women's Super League,2020/2021,train
+3775595,37,90,FA Women's Super League,2020/2021,train
+3775596,37,90,FA Women's Super League,2020/2021,calibration
+3775597,37,90,FA Women's Super League,2020/2021,train
+3775598,37,90,FA Women's Super League,2020/2021,train
+3775599,37,90,FA Women's Super League,2020/2021,train
+3775600,37,90,FA Women's Super League,2020/2021,train
+3775601,37,90,FA Women's Super League,2020/2021,train
+3775602,37,90,FA Women's Super League,2020/2021,train
+3775603,37,90,FA Women's Super League,2020/2021,train
+3775604,37,90,FA Women's Super League,2020/2021,train
+3775605,37,90,FA Women's Super League,2020/2021,train
+3775606,37,90,FA Women's Super League,2020/2021,train
+3775607,37,90,FA Women's Super League,2020/2021,train
+3775608,37,90,FA Women's Super League,2020/2021,calibration
+3775609,37,90,FA Women's Super League,2020/2021,train
+3775610,37,90,FA Women's Super League,2020/2021,train
+3775611,37,90,FA Women's Super League,2020/2021,train
+3775612,37,90,FA Women's Super League,2020/2021,train
+3775613,37,90,FA Women's Super League,2020/2021,train
+3775614,37,90,FA Women's Super League,2020/2021,train
+3775615,37,90,FA Women's Super League,2020/2021,train
+3775616,37,90,FA Women's Super League,2020/2021,train
+3775617,37,90,FA Women's Super League,2020/2021,train
+3775618,37,90,FA Women's Super League,2020/2021,train
+3775619,37,90,FA Women's Super League,2020/2021,train
+3775620,37,90,FA Women's Super League,2020/2021,calibration
+3775621,37,90,FA Women's Super League,2020/2021,train
+3775622,37,90,FA Women's Super League,2020/2021,train
+3775623,37,90,FA Women's Super League,2020/2021,calibration
+3775624,37,90,FA Women's Super League,2020/2021,train
+3775625,37,90,FA Women's Super League,2020/2021,train
+3775626,37,90,FA Women's Super League,2020/2021,train
+3775627,37,90,FA Women's Super League,2020/2021,train
+3775628,37,90,FA Women's Super League,2020/2021,train
+3775629,37,90,FA Women's Super League,2020/2021,train
+3775630,37,90,FA Women's Super League,2020/2021,train
+3775631,37,90,FA Women's Super League,2020/2021,calibration
+3775632,37,90,FA Women's Super League,2020/2021,train
+3775633,37,90,FA Women's Super League,2020/2021,train
+3775634,37,90,FA Women's Super League,2020/2021,train
+3775635,37,90,FA Women's Super League,2020/2021,calibration
+3775636,37,90,FA Women's Super League,2020/2021,train
+3775637,37,90,FA Women's Super League,2020/2021,calibration
+3775638,37,90,FA Women's Super League,2020/2021,train
+3775639,37,90,FA Women's Super League,2020/2021,train
+3775640,37,90,FA Women's Super League,2020/2021,train
+3775641,37,90,FA Women's Super League,2020/2021,train
+3775642,37,90,FA Women's Super League,2020/2021,train
+3775643,37,90,FA Women's Super League,2020/2021,train
+3775644,37,90,FA Women's Super League,2020/2021,train
+3775645,37,90,FA Women's Super League,2020/2021,train
+3775646,37,90,FA Women's Super League,2020/2021,train
+3775647,37,90,FA Women's Super League,2020/2021,train
+3775648,37,90,FA Women's Super League,2020/2021,train
+3775649,37,90,FA Women's Super League,2020/2021,train
+3775650,37,90,FA Women's Super League,2020/2021,train
+3775651,37,90,FA Women's Super League,2020/2021,train
+3775652,37,90,FA Women's Super League,2020/2021,train
+3775653,37,90,FA Women's Super League,2020/2021,train
+3775654,37,90,FA Women's Super League,2020/2021,train
+3775655,37,90,FA Women's Super League,2020/2021,train
+3775657,37,90,FA Women's Super League,2020/2021,train
+3775658,37,90,FA Women's Super League,2020/2021,train
+3775659,37,90,FA Women's Super League,2020/2021,train
+3788741,55,43,UEFA Euro,2020,test
+3788742,55,43,UEFA Euro,2020,test
+3788743,55,43,UEFA Euro,2020,test
+3788744,55,43,UEFA Euro,2020,test
+3788745,55,43,UEFA Euro,2020,test
+3788746,55,43,UEFA Euro,2020,test
+3788747,55,43,UEFA Euro,2020,test
+3788748,55,43,UEFA Euro,2020,test
+3788749,55,43,UEFA Euro,2020,test
+3788750,55,43,UEFA Euro,2020,test
+3788751,55,43,UEFA Euro,2020,test
+3788752,55,43,UEFA Euro,2020,test
+3788753,55,43,UEFA Euro,2020,test
+3788754,55,43,UEFA Euro,2020,test
+3788755,55,43,UEFA Euro,2020,test
+3788756,55,43,UEFA Euro,2020,test
+3788757,55,43,UEFA Euro,2020,test
+3788758,55,43,UEFA Euro,2020,test
+3788759,55,43,UEFA Euro,2020,test
+3788760,55,43,UEFA Euro,2020,test
+3788761,55,43,UEFA Euro,2020,test
+3788762,55,43,UEFA Euro,2020,test
+3788763,55,43,UEFA Euro,2020,test
+3788764,55,43,UEFA Euro,2020,test
+3788765,55,43,UEFA Euro,2020,test
+3788766,55,43,UEFA Euro,2020,test
+3788767,55,43,UEFA Euro,2020,test
+3788768,55,43,UEFA Euro,2020,test
+3788769,55,43,UEFA Euro,2020,test
+3788770,55,43,UEFA Euro,2020,test
+3788771,55,43,UEFA Euro,2020,test
+3788772,55,43,UEFA Euro,2020,test
+3788773,55,43,UEFA Euro,2020,test
+3788774,55,43,UEFA Euro,2020,test
+3788775,55,43,UEFA Euro,2020,test
+3788776,55,43,UEFA Euro,2020,test
+3793185,43,55,FIFA World Cup,1990,train
+3794685,55,43,UEFA Euro,2020,test
+3794686,55,43,UEFA Euro,2020,test
+3794687,55,43,UEFA Euro,2020,test
+3794688,55,43,UEFA Euro,2020,test
+3794689,55,43,UEFA Euro,2020,test
+3794690,55,43,UEFA Euro,2020,test
+3794691,55,43,UEFA Euro,2020,test
+3794692,55,43,UEFA Euro,2020,test
+3795107,55,43,UEFA Euro,2020,test
+3795108,55,43,UEFA Euro,2020,test
+3795109,55,43,UEFA Euro,2020,test
+3795187,55,43,UEFA Euro,2020,test
+3795220,55,43,UEFA Euro,2020,test
+3795221,55,43,UEFA Euro,2020,test
+3795506,55,43,UEFA Euro,2020,test
+3802643,7,108,Ligue 1,2021/2022,train
+3802665,7,108,Ligue 1,2021/2022,train
+3802676,7,108,Ligue 1,2021/2022,train
+3802683,7,108,Ligue 1,2021/2022,calibration
+3802685,7,108,Ligue 1,2021/2022,train
+3802690,7,108,Ligue 1,2021/2022,train
+3802696,7,108,Ligue 1,2021/2022,train
+3802699,7,108,Ligue 1,2021/2022,calibration
+3802709,7,108,Ligue 1,2021/2022,train
+3802752,7,108,Ligue 1,2021/2022,train
+3802793,7,108,Ligue 1,2021/2022,train
+3802795,7,108,Ligue 1,2021/2022,train
+3802802,7,108,Ligue 1,2021/2022,train
+3802805,7,108,Ligue 1,2021/2022,train
+3802809,7,108,Ligue 1,2021/2022,calibration
+3802818,7,108,Ligue 1,2021/2022,train
+3802837,7,108,Ligue 1,2021/2022,train
+3802839,7,108,Ligue 1,2021/2022,train
+3802902,7,108,Ligue 1,2021/2022,train
+3802904,7,108,Ligue 1,2021/2022,train
+3802907,7,108,Ligue 1,2021/2022,calibration
+3802930,7,108,Ligue 1,2021/2022,train
+3802948,7,108,Ligue 1,2021/2022,train
+3802983,7,108,Ligue 1,2021/2022,train
+3802984,7,108,Ligue 1,2021/2022,train
+3803000,7,108,Ligue 1,2021/2022,calibration
+3813264,1238,108,Indian Super league,2021/2022,calibration
+3813265,1238,108,Indian Super league,2021/2022,train
+3813266,1238,108,Indian Super league,2021/2022,train
+3813267,1238,108,Indian Super league,2021/2022,train
+3813268,1238,108,Indian Super league,2021/2022,train
+3813269,1238,108,Indian Super league,2021/2022,train
+3813270,1238,108,Indian Super league,2021/2022,train
+3813271,1238,108,Indian Super league,2021/2022,train
+3813272,1238,108,Indian Super league,2021/2022,train
+3813273,1238,108,Indian Super league,2021/2022,train
+3813274,1238,108,Indian Super league,2021/2022,train
+3813275,1238,108,Indian Super league,2021/2022,train
+3813276,1238,108,Indian Super league,2021/2022,train
+3813277,1238,108,Indian Super league,2021/2022,train
+3813278,1238,108,Indian Super league,2021/2022,train
+3813279,1238,108,Indian Super league,2021/2022,train
+3813280,1238,108,Indian Super league,2021/2022,calibration
+3813281,1238,108,Indian Super league,2021/2022,train
+3813282,1238,108,Indian Super league,2021/2022,train
+3813283,1238,108,Indian Super league,2021/2022,train
+3813284,1238,108,Indian Super league,2021/2022,train
+3813285,1238,108,Indian Super league,2021/2022,train
+3813286,1238,108,Indian Super league,2021/2022,train
+3813287,1238,108,Indian Super league,2021/2022,calibration
+3813288,1238,108,Indian Super league,2021/2022,train
+3813289,1238,108,Indian Super league,2021/2022,train
+3813290,1238,108,Indian Super league,2021/2022,train
+3813291,1238,108,Indian Super league,2021/2022,train
+3813292,1238,108,Indian Super league,2021/2022,train
+3813293,1238,108,Indian Super league,2021/2022,train
+3813294,1238,108,Indian Super league,2021/2022,train
+3813295,1238,108,Indian Super league,2021/2022,train
+3813296,1238,108,Indian Super league,2021/2022,train
+3813297,1238,108,Indian Super league,2021/2022,calibration
+3813298,1238,108,Indian Super league,2021/2022,calibration
+3813299,1238,108,Indian Super league,2021/2022,train
+3813300,1238,108,Indian Super league,2021/2022,train
+3813301,1238,108,Indian Super league,2021/2022,train
+3813302,1238,108,Indian Super league,2021/2022,train
+3813303,1238,108,Indian Super league,2021/2022,train
+3813304,1238,108,Indian Super league,2021/2022,train
+3813305,1238,108,Indian Super league,2021/2022,train
+3813306,1238,108,Indian Super league,2021/2022,train
+3813307,1238,108,Indian Super league,2021/2022,train
+3813308,1238,108,Indian Super league,2021/2022,calibration
+3813309,1238,108,Indian Super league,2021/2022,train
+3813310,1238,108,Indian Super league,2021/2022,calibration
+3813311,1238,108,Indian Super league,2021/2022,calibration
+3813312,1238,108,Indian Super league,2021/2022,train
+3813313,1238,108,Indian Super league,2021/2022,train
+3813314,1238,108,Indian Super league,2021/2022,train
+3813315,1238,108,Indian Super league,2021/2022,train
+3813316,1238,108,Indian Super league,2021/2022,train
+3813317,1238,108,Indian Super league,2021/2022,train
+3813318,1238,108,Indian Super league,2021/2022,train
+3817848,1238,108,Indian Super league,2021/2022,train
+3817849,1238,108,Indian Super league,2021/2022,train
+3817850,1238,108,Indian Super league,2021/2022,train
+3817851,1238,108,Indian Super league,2021/2022,train
+3817852,1238,108,Indian Super league,2021/2022,train
+3817853,1238,108,Indian Super league,2021/2022,train
+3817854,1238,108,Indian Super league,2021/2022,train
+3817855,1238,108,Indian Super league,2021/2022,train
+3817856,1238,108,Indian Super league,2021/2022,train
+3817857,1238,108,Indian Super league,2021/2022,train
+3817858,1238,108,Indian Super league,2021/2022,train
+3817859,1238,108,Indian Super league,2021/2022,calibration
+3817860,1238,108,Indian Super league,2021/2022,train
+3817861,1238,108,Indian Super league,2021/2022,train
+3817862,1238,108,Indian Super league,2021/2022,train
+3817863,1238,108,Indian Super league,2021/2022,train
+3817864,1238,108,Indian Super league,2021/2022,train
+3817865,1238,108,Indian Super league,2021/2022,train
+3817866,1238,108,Indian Super league,2021/2022,train
+3817867,1238,108,Indian Super league,2021/2022,train
+3817868,1238,108,Indian Super league,2021/2022,train
+3817869,1238,108,Indian Super league,2021/2022,calibration
+3817870,1238,108,Indian Super league,2021/2022,calibration
+3817871,1238,108,Indian Super league,2021/2022,train
+3817872,1238,108,Indian Super league,2021/2022,train
+3817873,1238,108,Indian Super league,2021/2022,train
+3817874,1238,108,Indian Super league,2021/2022,train
+3817875,1238,108,Indian Super league,2021/2022,train
+3817876,1238,108,Indian Super league,2021/2022,train
+3817877,1238,108,Indian Super league,2021/2022,train
+3817878,1238,108,Indian Super league,2021/2022,calibration
+3817879,1238,108,Indian Super league,2021/2022,train
+3817880,1238,108,Indian Super league,2021/2022,train
+3817881,1238,108,Indian Super league,2021/2022,train
+3817882,1238,108,Indian Super league,2021/2022,train
+3817883,1238,108,Indian Super league,2021/2022,train
+3817884,1238,108,Indian Super league,2021/2022,train
+3817885,1238,108,Indian Super league,2021/2022,calibration
+3817886,1238,108,Indian Super league,2021/2022,train
+3817887,1238,108,Indian Super league,2021/2022,train
+3817888,1238,108,Indian Super league,2021/2022,train
+3817889,1238,108,Indian Super league,2021/2022,train
+3817890,1238,108,Indian Super league,2021/2022,train
+3817891,1238,108,Indian Super league,2021/2022,train
+3817892,1238,108,Indian Super league,2021/2022,train
+3817893,1238,108,Indian Super league,2021/2022,train
+3817894,1238,108,Indian Super league,2021/2022,calibration
+3817895,1238,108,Indian Super league,2021/2022,train
+3817896,1238,108,Indian Super league,2021/2022,calibration
+3817897,1238,108,Indian Super league,2021/2022,calibration
+3817898,1238,108,Indian Super league,2021/2022,calibration
+3817899,1238,108,Indian Super league,2021/2022,train
+3817900,1238,108,Indian Super league,2021/2022,calibration
+3817901,1238,108,Indian Super league,2021/2022,train
+3817902,1238,108,Indian Super league,2021/2022,train
+3825562,11,27,La Liga,2015/2016,train
+3825563,11,27,La Liga,2015/2016,train
+3825564,11,27,La Liga,2015/2016,train
+3825565,11,27,La Liga,2015/2016,calibration
+3825566,11,27,La Liga,2015/2016,train
+3825567,11,27,La Liga,2015/2016,train
+3825568,11,27,La Liga,2015/2016,train
+3825569,11,27,La Liga,2015/2016,train
+3825570,11,27,La Liga,2015/2016,calibration
+3825571,11,27,La Liga,2015/2016,train
+3825572,11,27,La Liga,2015/2016,train
+3825573,11,27,La Liga,2015/2016,train
+3825574,11,27,La Liga,2015/2016,train
+3825575,11,27,La Liga,2015/2016,train
+3825576,11,27,La Liga,2015/2016,calibration
+3825577,11,27,La Liga,2015/2016,train
+3825578,11,27,La Liga,2015/2016,train
+3825579,11,27,La Liga,2015/2016,train
+3825580,11,27,La Liga,2015/2016,train
+3825581,11,27,La Liga,2015/2016,train
+3825582,11,27,La Liga,2015/2016,train
+3825583,11,27,La Liga,2015/2016,train
+3825584,11,27,La Liga,2015/2016,train
+3825585,11,27,La Liga,2015/2016,train
+3825586,11,27,La Liga,2015/2016,train
+3825587,11,27,La Liga,2015/2016,train
+3825588,11,27,La Liga,2015/2016,train
+3825589,11,27,La Liga,2015/2016,train
+3825590,11,27,La Liga,2015/2016,calibration
+3825591,11,27,La Liga,2015/2016,train
+3825592,11,27,La Liga,2015/2016,train
+3825593,11,27,La Liga,2015/2016,train
+3825594,11,27,La Liga,2015/2016,train
+3825595,11,27,La Liga,2015/2016,train
+3825596,11,27,La Liga,2015/2016,calibration
+3825597,11,27,La Liga,2015/2016,train
+3825598,11,27,La Liga,2015/2016,train
+3825599,11,27,La Liga,2015/2016,train
+3825600,11,27,La Liga,2015/2016,train
+3825601,11,27,La Liga,2015/2016,train
+3825602,11,27,La Liga,2015/2016,train
+3825603,11,27,La Liga,2015/2016,train
+3825604,11,27,La Liga,2015/2016,train
+3825605,11,27,La Liga,2015/2016,train
+3825606,11,27,La Liga,2015/2016,calibration
+3825607,11,27,La Liga,2015/2016,train
+3825608,11,27,La Liga,2015/2016,train
+3825609,11,27,La Liga,2015/2016,calibration
+3825610,11,27,La Liga,2015/2016,train
+3825611,11,27,La Liga,2015/2016,train
+3825612,11,27,La Liga,2015/2016,calibration
+3825613,11,27,La Liga,2015/2016,train
+3825614,11,27,La Liga,2015/2016,train
+3825615,11,27,La Liga,2015/2016,train
+3825616,11,27,La Liga,2015/2016,train
+3825617,11,27,La Liga,2015/2016,train
+3825618,11,27,La Liga,2015/2016,train
+3825619,11,27,La Liga,2015/2016,train
+3825620,11,27,La Liga,2015/2016,train
+3825621,11,27,La Liga,2015/2016,calibration
+3825622,11,27,La Liga,2015/2016,calibration
+3825623,11,27,La Liga,2015/2016,calibration
+3825624,11,27,La Liga,2015/2016,train
+3825625,11,27,La Liga,2015/2016,train
+3825626,11,27,La Liga,2015/2016,train
+3825627,11,27,La Liga,2015/2016,train
+3825628,11,27,La Liga,2015/2016,train
+3825629,11,27,La Liga,2015/2016,train
+3825630,11,27,La Liga,2015/2016,train
+3825631,11,27,La Liga,2015/2016,train
+3825632,11,27,La Liga,2015/2016,train
+3825633,11,27,La Liga,2015/2016,train
+3825634,11,27,La Liga,2015/2016,train
+3825635,11,27,La Liga,2015/2016,train
+3825636,11,27,La Liga,2015/2016,train
+3825637,11,27,La Liga,2015/2016,train
+3825638,11,27,La Liga,2015/2016,train
+3825639,11,27,La Liga,2015/2016,train
+3825640,11,27,La Liga,2015/2016,train
+3825641,11,27,La Liga,2015/2016,train
+3825642,11,27,La Liga,2015/2016,calibration
+3825643,11,27,La Liga,2015/2016,train
+3825644,11,27,La Liga,2015/2016,train
+3825645,11,27,La Liga,2015/2016,train
+3825646,11,27,La Liga,2015/2016,train
+3825647,11,27,La Liga,2015/2016,train
+3825648,11,27,La Liga,2015/2016,calibration
+3825649,11,27,La Liga,2015/2016,train
+3825650,11,27,La Liga,2015/2016,train
+3825651,11,27,La Liga,2015/2016,train
+3825652,11,27,La Liga,2015/2016,train
+3825653,11,27,La Liga,2015/2016,train
+3825654,11,27,La Liga,2015/2016,train
+3825655,11,27,La Liga,2015/2016,train
+3825656,11,27,La Liga,2015/2016,train
+3825657,11,27,La Liga,2015/2016,calibration
+3825658,11,27,La Liga,2015/2016,calibration
+3825659,11,27,La Liga,2015/2016,train
+3825660,11,27,La Liga,2015/2016,train
+3825661,11,27,La Liga,2015/2016,train
+3825662,11,27,La Liga,2015/2016,train
+3825663,11,27,La Liga,2015/2016,train
+3825664,11,27,La Liga,2015/2016,calibration
+3825665,11,27,La Liga,2015/2016,train
+3825666,11,27,La Liga,2015/2016,train
+3825667,11,27,La Liga,2015/2016,train
+3825668,11,27,La Liga,2015/2016,calibration
+3825669,11,27,La Liga,2015/2016,train
+3825670,11,27,La Liga,2015/2016,train
+3825671,11,27,La Liga,2015/2016,train
+3825672,11,27,La Liga,2015/2016,calibration
+3825673,11,27,La Liga,2015/2016,calibration
+3825674,11,27,La Liga,2015/2016,train
+3825675,11,27,La Liga,2015/2016,train
+3825676,11,27,La Liga,2015/2016,calibration
+3825677,11,27,La Liga,2015/2016,train
+3825678,11,27,La Liga,2015/2016,train
+3825679,11,27,La Liga,2015/2016,train
+3825680,11,27,La Liga,2015/2016,train
+3825681,11,27,La Liga,2015/2016,train
+3825682,11,27,La Liga,2015/2016,calibration
+3825683,11,27,La Liga,2015/2016,train
+3825684,11,27,La Liga,2015/2016,train
+3825685,11,27,La Liga,2015/2016,train
+3825686,11,27,La Liga,2015/2016,train
+3825687,11,27,La Liga,2015/2016,calibration
+3825688,11,27,La Liga,2015/2016,calibration
+3825689,11,27,La Liga,2015/2016,calibration
+3825690,11,27,La Liga,2015/2016,train
+3825691,11,27,La Liga,2015/2016,calibration
+3825692,11,27,La Liga,2015/2016,calibration
+3825693,11,27,La Liga,2015/2016,train
+3825694,11,27,La Liga,2015/2016,train
+3825695,11,27,La Liga,2015/2016,train
+3825696,11,27,La Liga,2015/2016,train
+3825697,11,27,La Liga,2015/2016,train
+3825698,11,27,La Liga,2015/2016,train
+3825699,11,27,La Liga,2015/2016,train
+3825700,11,27,La Liga,2015/2016,train
+3825701,11,27,La Liga,2015/2016,train
+3825702,11,27,La Liga,2015/2016,train
+3825703,11,27,La Liga,2015/2016,train
+3825704,11,27,La Liga,2015/2016,train
+3825705,11,27,La Liga,2015/2016,train
+3825706,11,27,La Liga,2015/2016,train
+3825707,11,27,La Liga,2015/2016,train
+3825708,11,27,La Liga,2015/2016,train
+3825709,11,27,La Liga,2015/2016,train
+3825710,11,27,La Liga,2015/2016,train
+3825711,11,27,La Liga,2015/2016,train
+3825712,11,27,La Liga,2015/2016,train
+3825713,11,27,La Liga,2015/2016,train
+3825714,11,27,La Liga,2015/2016,train
+3825715,11,27,La Liga,2015/2016,train
+3825716,11,27,La Liga,2015/2016,train
+3825717,11,27,La Liga,2015/2016,train
+3825718,11,27,La Liga,2015/2016,train
+3825719,11,27,La Liga,2015/2016,train
+3825720,11,27,La Liga,2015/2016,train
+3825721,11,27,La Liga,2015/2016,train
+3825722,11,27,La Liga,2015/2016,train
+3825723,11,27,La Liga,2015/2016,train
+3825724,11,27,La Liga,2015/2016,train
+3825725,11,27,La Liga,2015/2016,train
+3825726,11,27,La Liga,2015/2016,train
+3825727,11,27,La Liga,2015/2016,train
+3825728,11,27,La Liga,2015/2016,train
+3825729,11,27,La Liga,2015/2016,train
+3825730,11,27,La Liga,2015/2016,train
+3825731,11,27,La Liga,2015/2016,train
+3825732,11,27,La Liga,2015/2016,train
+3825733,11,27,La Liga,2015/2016,train
+3825734,11,27,La Liga,2015/2016,train
+3825735,11,27,La Liga,2015/2016,train
+3825736,11,27,La Liga,2015/2016,calibration
+3825737,11,27,La Liga,2015/2016,train
+3825738,11,27,La Liga,2015/2016,train
+3825739,11,27,La Liga,2015/2016,train
+3825740,11,27,La Liga,2015/2016,calibration
+3825741,11,27,La Liga,2015/2016,train
+3825742,11,27,La Liga,2015/2016,train
+3825743,11,27,La Liga,2015/2016,calibration
+3825744,11,27,La Liga,2015/2016,train
+3825745,11,27,La Liga,2015/2016,train
+3825746,11,27,La Liga,2015/2016,calibration
+3825747,11,27,La Liga,2015/2016,train
+3825748,11,27,La Liga,2015/2016,train
+3825749,11,27,La Liga,2015/2016,calibration
+3825750,11,27,La Liga,2015/2016,train
+3825751,11,27,La Liga,2015/2016,train
+3825752,11,27,La Liga,2015/2016,train
+3825753,11,27,La Liga,2015/2016,train
+3825754,11,27,La Liga,2015/2016,calibration
+3825755,11,27,La Liga,2015/2016,train
+3825756,11,27,La Liga,2015/2016,train
+3825757,11,27,La Liga,2015/2016,train
+3825758,11,27,La Liga,2015/2016,calibration
+3825759,11,27,La Liga,2015/2016,train
+3825760,11,27,La Liga,2015/2016,train
+3825761,11,27,La Liga,2015/2016,calibration
+3825762,11,27,La Liga,2015/2016,train
+3825763,11,27,La Liga,2015/2016,train
+3825764,11,27,La Liga,2015/2016,calibration
+3825765,11,27,La Liga,2015/2016,train
+3825766,11,27,La Liga,2015/2016,train
+3825767,11,27,La Liga,2015/2016,train
+3825768,11,27,La Liga,2015/2016,train
+3825769,11,27,La Liga,2015/2016,train
+3825770,11,27,La Liga,2015/2016,train
+3825771,11,27,La Liga,2015/2016,train
+3825772,11,27,La Liga,2015/2016,train
+3825773,11,27,La Liga,2015/2016,calibration
+3825774,11,27,La Liga,2015/2016,train
+3825775,11,27,La Liga,2015/2016,train
+3825776,11,27,La Liga,2015/2016,calibration
+3825777,11,27,La Liga,2015/2016,calibration
+3825778,11,27,La Liga,2015/2016,train
+3825779,11,27,La Liga,2015/2016,calibration
+3825780,11,27,La Liga,2015/2016,calibration
+3825781,11,27,La Liga,2015/2016,train
+3825782,11,27,La Liga,2015/2016,train
+3825783,11,27,La Liga,2015/2016,calibration
+3825784,11,27,La Liga,2015/2016,train
+3825785,11,27,La Liga,2015/2016,train
+3825786,11,27,La Liga,2015/2016,train
+3825787,11,27,La Liga,2015/2016,calibration
+3825788,11,27,La Liga,2015/2016,train
+3825789,11,27,La Liga,2015/2016,calibration
+3825790,11,27,La Liga,2015/2016,train
+3825791,11,27,La Liga,2015/2016,train
+3825792,11,27,La Liga,2015/2016,train
+3825793,11,27,La Liga,2015/2016,train
+3825794,11,27,La Liga,2015/2016,calibration
+3825795,11,27,La Liga,2015/2016,train
+3825796,11,27,La Liga,2015/2016,train
+3825797,11,27,La Liga,2015/2016,calibration
+3825798,11,27,La Liga,2015/2016,train
+3825799,11,27,La Liga,2015/2016,train
+3825800,11,27,La Liga,2015/2016,train
+3825801,11,27,La Liga,2015/2016,train
+3825802,11,27,La Liga,2015/2016,train
+3825803,11,27,La Liga,2015/2016,calibration
+3825804,11,27,La Liga,2015/2016,train
+3825805,11,27,La Liga,2015/2016,train
+3825806,11,27,La Liga,2015/2016,train
+3825807,11,27,La Liga,2015/2016,train
+3825808,11,27,La Liga,2015/2016,train
+3825809,11,27,La Liga,2015/2016,train
+3825810,11,27,La Liga,2015/2016,train
+3825811,11,27,La Liga,2015/2016,calibration
+3825812,11,27,La Liga,2015/2016,train
+3825813,11,27,La Liga,2015/2016,calibration
+3825814,11,27,La Liga,2015/2016,calibration
+3825815,11,27,La Liga,2015/2016,train
+3825816,11,27,La Liga,2015/2016,train
+3825817,11,27,La Liga,2015/2016,train
+3825818,11,27,La Liga,2015/2016,train
+3825819,11,27,La Liga,2015/2016,train
+3825820,11,27,La Liga,2015/2016,train
+3825821,11,27,La Liga,2015/2016,train
+3825822,11,27,La Liga,2015/2016,train
+3825823,11,27,La Liga,2015/2016,calibration
+3825824,11,27,La Liga,2015/2016,train
+3825825,11,27,La Liga,2015/2016,train
+3825826,11,27,La Liga,2015/2016,train
+3825827,11,27,La Liga,2015/2016,train
+3825828,11,27,La Liga,2015/2016,train
+3825829,11,27,La Liga,2015/2016,train
+3825830,11,27,La Liga,2015/2016,train
+3825831,11,27,La Liga,2015/2016,train
+3825832,11,27,La Liga,2015/2016,train
+3825833,11,27,La Liga,2015/2016,train
+3825834,11,27,La Liga,2015/2016,train
+3825835,11,27,La Liga,2015/2016,train
+3825836,11,27,La Liga,2015/2016,train
+3825837,11,27,La Liga,2015/2016,train
+3825838,11,27,La Liga,2015/2016,train
+3825839,11,27,La Liga,2015/2016,train
+3825840,11,27,La Liga,2015/2016,train
+3825841,11,27,La Liga,2015/2016,train
+3825842,11,27,La Liga,2015/2016,train
+3825843,11,27,La Liga,2015/2016,train
+3825844,11,27,La Liga,2015/2016,train
+3825845,11,27,La Liga,2015/2016,calibration
+3825846,11,27,La Liga,2015/2016,train
+3825847,11,27,La Liga,2015/2016,train
+3825848,11,27,La Liga,2015/2016,train
+3825849,11,27,La Liga,2015/2016,train
+3825850,11,27,La Liga,2015/2016,calibration
+3825851,11,27,La Liga,2015/2016,train
+3825852,11,27,La Liga,2015/2016,train
+3825853,11,27,La Liga,2015/2016,calibration
+3825854,11,27,La Liga,2015/2016,train
+3825855,11,27,La Liga,2015/2016,train
+3825856,11,27,La Liga,2015/2016,train
+3825857,11,27,La Liga,2015/2016,train
+3825858,11,27,La Liga,2015/2016,train
+3825859,11,27,La Liga,2015/2016,train
+3825860,11,27,La Liga,2015/2016,train
+3825861,11,27,La Liga,2015/2016,calibration
+3825862,11,27,La Liga,2015/2016,train
+3825863,11,27,La Liga,2015/2016,train
+3825864,11,27,La Liga,2015/2016,train
+3825865,11,27,La Liga,2015/2016,train
+3825866,11,27,La Liga,2015/2016,calibration
+3825867,11,27,La Liga,2015/2016,train
+3825868,11,27,La Liga,2015/2016,train
+3825869,11,27,La Liga,2015/2016,train
+3825870,11,27,La Liga,2015/2016,train
+3825871,11,27,La Liga,2015/2016,calibration
+3825872,11,27,La Liga,2015/2016,train
+3825873,11,27,La Liga,2015/2016,train
+3825874,11,27,La Liga,2015/2016,train
+3825875,11,27,La Liga,2015/2016,train
+3825876,11,27,La Liga,2015/2016,train
+3825877,11,27,La Liga,2015/2016,train
+3825878,11,27,La Liga,2015/2016,train
+3825879,11,27,La Liga,2015/2016,train
+3825880,11,27,La Liga,2015/2016,calibration
+3825881,11,27,La Liga,2015/2016,calibration
+3825882,11,27,La Liga,2015/2016,train
+3825883,11,27,La Liga,2015/2016,calibration
+3825884,11,27,La Liga,2015/2016,train
+3825885,11,27,La Liga,2015/2016,train
+3825886,11,27,La Liga,2015/2016,train
+3825887,11,27,La Liga,2015/2016,train
+3825888,11,27,La Liga,2015/2016,train
+3825889,11,27,La Liga,2015/2016,train
+3825890,11,27,La Liga,2015/2016,train
+3825891,11,27,La Liga,2015/2016,train
+3825892,11,27,La Liga,2015/2016,train
+3825893,11,27,La Liga,2015/2016,train
+3825894,11,27,La Liga,2015/2016,train
+3825895,11,27,La Liga,2015/2016,train
+3825896,11,27,La Liga,2015/2016,train
+3825897,11,27,La Liga,2015/2016,calibration
+3825898,11,27,La Liga,2015/2016,train
+3825899,11,27,La Liga,2015/2016,calibration
+3825900,11,27,La Liga,2015/2016,train
+3825901,11,27,La Liga,2015/2016,train
+3825902,11,27,La Liga,2015/2016,train
+3825903,11,27,La Liga,2015/2016,train
+3825904,11,27,La Liga,2015/2016,train
+3825905,11,27,La Liga,2015/2016,train
+3825906,11,27,La Liga,2015/2016,train
+3825907,11,27,La Liga,2015/2016,train
+3825908,11,27,La Liga,2015/2016,train
+3827335,1238,108,Indian Super league,2021/2022,train
+3827336,1238,108,Indian Super league,2021/2022,train
+3827337,1238,108,Indian Super league,2021/2022,train
+3827338,1238,108,Indian Super league,2021/2022,calibration
+3827767,1238,108,Indian Super league,2021/2022,train
+3829413,7,27,Ligue 1,2015/2016,train
+3829414,7,27,Ligue 1,2015/2016,train
+3829415,7,27,Ligue 1,2015/2016,train
+3829416,7,27,Ligue 1,2015/2016,calibration
+3829417,7,27,Ligue 1,2015/2016,train
+3829418,7,27,Ligue 1,2015/2016,calibration
+3829419,7,27,Ligue 1,2015/2016,calibration
+3829420,7,27,Ligue 1,2015/2016,train
+3829421,7,27,Ligue 1,2015/2016,calibration
+3829422,7,27,Ligue 1,2015/2016,train
+3829423,7,27,Ligue 1,2015/2016,train
+3829424,7,27,Ligue 1,2015/2016,train
+3829425,7,27,Ligue 1,2015/2016,calibration
+3829426,7,27,Ligue 1,2015/2016,train
+3829427,7,27,Ligue 1,2015/2016,train
+3829428,7,27,Ligue 1,2015/2016,train
+3829429,7,27,Ligue 1,2015/2016,train
+3829430,7,27,Ligue 1,2015/2016,train
+3829431,7,27,Ligue 1,2015/2016,train
+3829432,7,27,Ligue 1,2015/2016,calibration
+3829433,7,27,Ligue 1,2015/2016,train
+3829434,7,27,Ligue 1,2015/2016,train
+3829435,7,27,Ligue 1,2015/2016,train
+3829436,7,27,Ligue 1,2015/2016,train
+3829437,7,27,Ligue 1,2015/2016,train
+3829438,7,27,Ligue 1,2015/2016,train
+3829439,7,27,Ligue 1,2015/2016,train
+3829440,7,27,Ligue 1,2015/2016,train
+3829441,7,27,Ligue 1,2015/2016,train
+3829442,7,27,Ligue 1,2015/2016,train
+3829443,7,27,Ligue 1,2015/2016,train
+3829444,7,27,Ligue 1,2015/2016,train
+3829445,7,27,Ligue 1,2015/2016,train
+3829446,7,27,Ligue 1,2015/2016,train
+3829447,7,27,Ligue 1,2015/2016,train
+3829448,7,27,Ligue 1,2015/2016,train
+3829449,7,27,Ligue 1,2015/2016,train
+3829450,7,27,Ligue 1,2015/2016,calibration
+3829451,7,27,Ligue 1,2015/2016,calibration
+3829452,7,27,Ligue 1,2015/2016,train
+3829453,7,27,Ligue 1,2015/2016,train
+3829454,7,27,Ligue 1,2015/2016,train
+3829455,7,27,Ligue 1,2015/2016,train
+3829456,7,27,Ligue 1,2015/2016,train
+3829457,7,27,Ligue 1,2015/2016,train
+3829458,7,27,Ligue 1,2015/2016,calibration
+3829459,7,27,Ligue 1,2015/2016,train
+3829460,7,27,Ligue 1,2015/2016,train
+3829461,7,27,Ligue 1,2015/2016,train
+3829462,7,27,Ligue 1,2015/2016,calibration
+3829463,7,27,Ligue 1,2015/2016,train
+3829464,7,27,Ligue 1,2015/2016,calibration
+3829465,7,27,Ligue 1,2015/2016,train
+3829466,7,27,Ligue 1,2015/2016,train
+3829467,7,27,Ligue 1,2015/2016,train
+3829468,7,27,Ligue 1,2015/2016,train
+3829469,7,27,Ligue 1,2015/2016,train
+3829470,7,27,Ligue 1,2015/2016,train
+3829471,7,27,Ligue 1,2015/2016,calibration
+3829472,7,27,Ligue 1,2015/2016,train
+3829473,7,27,Ligue 1,2015/2016,calibration
+3829474,7,27,Ligue 1,2015/2016,train
+3829475,7,27,Ligue 1,2015/2016,train
+3829476,7,27,Ligue 1,2015/2016,train
+3829477,7,27,Ligue 1,2015/2016,train
+3829478,7,27,Ligue 1,2015/2016,calibration
+3829479,7,27,Ligue 1,2015/2016,train
+3829480,7,27,Ligue 1,2015/2016,train
+3829481,7,27,Ligue 1,2015/2016,train
+3829482,7,27,Ligue 1,2015/2016,calibration
+3829483,7,27,Ligue 1,2015/2016,train
+3829484,7,27,Ligue 1,2015/2016,calibration
+3829485,7,27,Ligue 1,2015/2016,train
+3829486,7,27,Ligue 1,2015/2016,train
+3829487,7,27,Ligue 1,2015/2016,train
+3829488,7,27,Ligue 1,2015/2016,train
+3829489,7,27,Ligue 1,2015/2016,train
+3829490,7,27,Ligue 1,2015/2016,train
+3829491,7,27,Ligue 1,2015/2016,calibration
+3829492,7,27,Ligue 1,2015/2016,train
+3829493,7,27,Ligue 1,2015/2016,train
+3829494,7,27,Ligue 1,2015/2016,train
+3829495,7,27,Ligue 1,2015/2016,calibration
+3829496,7,27,Ligue 1,2015/2016,train
+3829497,7,27,Ligue 1,2015/2016,train
+3829498,7,27,Ligue 1,2015/2016,train
+3829499,7,27,Ligue 1,2015/2016,train
+3829500,7,27,Ligue 1,2015/2016,train
+3829501,7,27,Ligue 1,2015/2016,train
+3829502,7,27,Ligue 1,2015/2016,calibration
+3829503,7,27,Ligue 1,2015/2016,calibration
+3829504,7,27,Ligue 1,2015/2016,train
+3829505,7,27,Ligue 1,2015/2016,train
+3829506,7,27,Ligue 1,2015/2016,train
+3829507,7,27,Ligue 1,2015/2016,train
+3829508,7,27,Ligue 1,2015/2016,train
+3829509,7,27,Ligue 1,2015/2016,train
+3829510,7,27,Ligue 1,2015/2016,calibration
+3829511,7,27,Ligue 1,2015/2016,train
+3829512,7,27,Ligue 1,2015/2016,calibration
+3829513,7,27,Ligue 1,2015/2016,train
+3829514,7,27,Ligue 1,2015/2016,calibration
+3829515,7,27,Ligue 1,2015/2016,train
+3829516,7,27,Ligue 1,2015/2016,train
+3829517,7,27,Ligue 1,2015/2016,train
+3829518,7,27,Ligue 1,2015/2016,train
+3829519,7,27,Ligue 1,2015/2016,calibration
+3829520,7,27,Ligue 1,2015/2016,train
+3829521,7,27,Ligue 1,2015/2016,train
+3829522,7,27,Ligue 1,2015/2016,calibration
+3835319,53,106,UEFA Women's Euro,2022,test
+3835320,53,106,UEFA Women's Euro,2022,test
+3835321,53,106,UEFA Women's Euro,2022,test
+3835322,53,106,UEFA Women's Euro,2022,test
+3835323,53,106,UEFA Women's Euro,2022,test
+3835324,53,106,UEFA Women's Euro,2022,test
+3835325,53,106,UEFA Women's Euro,2022,test
+3835326,53,106,UEFA Women's Euro,2022,test
+3835327,53,106,UEFA Women's Euro,2022,test
+3835328,53,106,UEFA Women's Euro,2022,test
+3835329,53,106,UEFA Women's Euro,2022,test
+3835330,53,106,UEFA Women's Euro,2022,test
+3835331,53,106,UEFA Women's Euro,2022,test
+3835332,53,106,UEFA Women's Euro,2022,test
+3835333,53,106,UEFA Women's Euro,2022,test
+3835334,53,106,UEFA Women's Euro,2022,test
+3835335,53,106,UEFA Women's Euro,2022,test
+3835336,53,106,UEFA Women's Euro,2022,test
+3835337,53,106,UEFA Women's Euro,2022,test
+3835338,53,106,UEFA Women's Euro,2022,test
+3835339,53,106,UEFA Women's Euro,2022,test
+3835340,53,106,UEFA Women's Euro,2022,test
+3835341,53,106,UEFA Women's Euro,2022,test
+3835342,53,106,UEFA Women's Euro,2022,test
+3837650,7,235,Ligue 1,2022/2023,train
+3837659,7,235,Ligue 1,2022/2023,train
+3837662,7,235,Ligue 1,2022/2023,train
+3837680,7,235,Ligue 1,2022/2023,train
+3837683,7,235,Ligue 1,2022/2023,calibration
+3837695,7,235,Ligue 1,2022/2023,train
+3837706,7,235,Ligue 1,2022/2023,calibration
+3837717,7,235,Ligue 1,2022/2023,calibration
+3837727,7,235,Ligue 1,2022/2023,train
+3837747,7,235,Ligue 1,2022/2023,train
+3837752,7,235,Ligue 1,2022/2023,calibration
+3837771,7,235,Ligue 1,2022/2023,train
+3837785,7,235,Ligue 1,2022/2023,train
+3837818,7,235,Ligue 1,2022/2023,train
+3837827,7,235,Ligue 1,2022/2023,train
+3837839,7,235,Ligue 1,2022/2023,calibration
+3837844,7,235,Ligue 1,2022/2023,train
+3837859,7,235,Ligue 1,2022/2023,train
+3837876,7,235,Ligue 1,2022/2023,train
+3837885,7,235,Ligue 1,2022/2023,train
+3837896,7,235,Ligue 1,2022/2023,train
+3837902,7,235,Ligue 1,2022/2023,train
+3837918,7,235,Ligue 1,2022/2023,train
+3837928,7,235,Ligue 1,2022/2023,train
+3837938,7,235,Ligue 1,2022/2023,calibration
+3837947,7,235,Ligue 1,2022/2023,train
+3837954,7,235,Ligue 1,2022/2023,train
+3837963,7,235,Ligue 1,2022/2023,train
+3837987,7,235,Ligue 1,2022/2023,train
+3837998,7,235,Ligue 1,2022/2023,train
+3838004,7,235,Ligue 1,2022/2023,calibration
+3838017,7,235,Ligue 1,2022/2023,train
+3844384,53,106,UEFA Women's Euro,2022,test
+3844385,53,106,UEFA Women's Euro,2022,test
+3844386,53,106,UEFA Women's Euro,2022,test
+3844387,53,106,UEFA Women's Euro,2022,test
+3845506,53,106,UEFA Women's Euro,2022,test
+3845507,53,106,UEFA Women's Euro,2022,test
+3847567,53,106,UEFA Women's Euro,2022,test
+3857254,43,106,FIFA World Cup,2022,train
+3857255,43,106,FIFA World Cup,2022,train
+3857256,43,106,FIFA World Cup,2022,train
+3857257,43,106,FIFA World Cup,2022,train
+3857258,43,106,FIFA World Cup,2022,train
+3857259,43,106,FIFA World Cup,2022,calibration
+3857260,43,106,FIFA World Cup,2022,train
+3857261,43,106,FIFA World Cup,2022,train
+3857262,43,106,FIFA World Cup,2022,calibration
+3857263,43,106,FIFA World Cup,2022,train
+3857264,43,106,FIFA World Cup,2022,train
+3857265,43,106,FIFA World Cup,2022,calibration
+3857266,43,106,FIFA World Cup,2022,train
+3857267,43,106,FIFA World Cup,2022,train
+3857268,43,106,FIFA World Cup,2022,train
+3857269,43,106,FIFA World Cup,2022,train
+3857270,43,106,FIFA World Cup,2022,train
+3857271,43,106,FIFA World Cup,2022,train
+3857272,43,106,FIFA World Cup,2022,train
+3857273,43,106,FIFA World Cup,2022,train
+3857274,43,106,FIFA World Cup,2022,calibration
+3857275,43,106,FIFA World Cup,2022,train
+3857276,43,106,FIFA World Cup,2022,train
+3857277,43,106,FIFA World Cup,2022,calibration
+3857278,43,106,FIFA World Cup,2022,train
+3857279,43,106,FIFA World Cup,2022,train
+3857280,43,106,FIFA World Cup,2022,train
+3857281,43,106,FIFA World Cup,2022,calibration
+3857282,43,106,FIFA World Cup,2022,train
+3857283,43,106,FIFA World Cup,2022,train
+3857284,43,106,FIFA World Cup,2022,train
+3857285,43,106,FIFA World Cup,2022,train
+3857286,43,106,FIFA World Cup,2022,train
+3857287,43,106,FIFA World Cup,2022,train
+3857288,43,106,FIFA World Cup,2022,train
+3857289,43,106,FIFA World Cup,2022,train
+3857290,43,106,FIFA World Cup,2022,train
+3857291,43,106,FIFA World Cup,2022,calibration
+3857292,43,106,FIFA World Cup,2022,train
+3857293,43,106,FIFA World Cup,2022,train
+3857294,43,106,FIFA World Cup,2022,train
+3857295,43,106,FIFA World Cup,2022,train
+3857296,43,106,FIFA World Cup,2022,train
+3857297,43,106,FIFA World Cup,2022,train
+3857298,43,106,FIFA World Cup,2022,train
+3857299,43,106,FIFA World Cup,2022,train
+3857300,43,106,FIFA World Cup,2022,train
+3857301,43,106,FIFA World Cup,2022,calibration
+3869117,43,106,FIFA World Cup,2022,train
+3869118,43,106,FIFA World Cup,2022,calibration
+3869151,43,106,FIFA World Cup,2022,train
+3869152,43,106,FIFA World Cup,2022,train
+3869219,43,106,FIFA World Cup,2022,train
+3869220,43,106,FIFA World Cup,2022,train
+3869253,43,106,FIFA World Cup,2022,train
+3869254,43,106,FIFA World Cup,2022,train
+3869321,43,106,FIFA World Cup,2022,calibration
+3869354,43,106,FIFA World Cup,2022,calibration
+3869420,43,106,FIFA World Cup,2022,train
+3869486,43,106,FIFA World Cup,2022,train
+3869519,43,106,FIFA World Cup,2022,train
+3869552,43,106,FIFA World Cup,2022,calibration
+3869684,43,106,FIFA World Cup,2022,train
+3869685,43,106,FIFA World Cup,2022,train
+3877060,44,107,Major League Soccer,2023,train
+3877072,44,107,Major League Soccer,2023,train
+3877090,44,107,Major League Soccer,2023,train
+3877115,44,107,Major League Soccer,2023,train
+3877170,44,107,Major League Soccer,2023,train
+3877194,44,107,Major League Soccer,2023,train
+3878540,12,27,Serie A,2015/2016,train
+3878541,12,27,Serie A,2015/2016,calibration
+3878542,12,27,Serie A,2015/2016,train
+3878543,12,27,Serie A,2015/2016,train
+3878544,12,27,Serie A,2015/2016,train
+3878545,12,27,Serie A,2015/2016,train
+3878546,12,27,Serie A,2015/2016,train
+3878547,12,27,Serie A,2015/2016,train
+3878548,12,27,Serie A,2015/2016,train
+3878549,12,27,Serie A,2015/2016,train
+3878550,12,27,Serie A,2015/2016,train
+3878551,12,27,Serie A,2015/2016,train
+3878552,12,27,Serie A,2015/2016,train
+3878553,12,27,Serie A,2015/2016,train
+3878554,12,27,Serie A,2015/2016,train
+3878555,12,27,Serie A,2015/2016,train
+3878556,12,27,Serie A,2015/2016,train
+3878557,12,27,Serie A,2015/2016,train
+3878558,12,27,Serie A,2015/2016,train
+3878559,12,27,Serie A,2015/2016,train
+3878592,12,27,Serie A,2015/2016,calibration
+3878593,12,27,Serie A,2015/2016,train
+3878594,12,27,Serie A,2015/2016,train
+3878595,12,27,Serie A,2015/2016,train
+3878596,12,27,Serie A,2015/2016,train
+3878597,12,27,Serie A,2015/2016,train
+3878598,12,27,Serie A,2015/2016,train
+3878599,12,27,Serie A,2015/2016,train
+3878600,12,27,Serie A,2015/2016,train
+3878601,12,27,Serie A,2015/2016,train
+3878602,12,27,Serie A,2015/2016,train
+3878603,12,27,Serie A,2015/2016,train
+3878604,12,27,Serie A,2015/2016,train
+3878605,12,27,Serie A,2015/2016,train
+3878606,12,27,Serie A,2015/2016,train
+3878607,12,27,Serie A,2015/2016,train
+3878608,12,27,Serie A,2015/2016,calibration
+3878609,12,27,Serie A,2015/2016,train
+3878610,12,27,Serie A,2015/2016,train
+3878611,12,27,Serie A,2015/2016,train
+3879537,12,27,Serie A,2015/2016,train
+3879538,12,27,Serie A,2015/2016,train
+3879539,12,27,Serie A,2015/2016,train
+3879540,12,27,Serie A,2015/2016,train
+3879541,12,27,Serie A,2015/2016,train
+3879542,12,27,Serie A,2015/2016,train
+3879543,12,27,Serie A,2015/2016,train
+3879544,12,27,Serie A,2015/2016,train
+3879545,12,27,Serie A,2015/2016,train
+3879546,12,27,Serie A,2015/2016,train
+3879547,12,27,Serie A,2015/2016,train
+3879548,12,27,Serie A,2015/2016,calibration
+3879549,12,27,Serie A,2015/2016,train
+3879550,12,27,Serie A,2015/2016,train
+3879551,12,27,Serie A,2015/2016,calibration
+3879552,12,27,Serie A,2015/2016,train
+3879553,12,27,Serie A,2015/2016,train
+3879554,12,27,Serie A,2015/2016,calibration
+3879555,12,27,Serie A,2015/2016,train
+3879556,12,27,Serie A,2015/2016,calibration
+3879557,12,27,Serie A,2015/2016,train
+3879558,12,27,Serie A,2015/2016,calibration
+3879559,12,27,Serie A,2015/2016,train
+3879560,12,27,Serie A,2015/2016,train
+3879561,12,27,Serie A,2015/2016,calibration
+3879562,12,27,Serie A,2015/2016,train
+3879563,12,27,Serie A,2015/2016,train
+3879564,12,27,Serie A,2015/2016,train
+3879565,12,27,Serie A,2015/2016,train
+3879566,12,27,Serie A,2015/2016,train
+3879567,12,27,Serie A,2015/2016,train
+3879568,12,27,Serie A,2015/2016,train
+3879569,12,27,Serie A,2015/2016,calibration
+3879570,12,27,Serie A,2015/2016,train
+3879571,12,27,Serie A,2015/2016,train
+3879572,12,27,Serie A,2015/2016,train
+3879573,12,27,Serie A,2015/2016,train
+3879574,12,27,Serie A,2015/2016,train
+3879575,12,27,Serie A,2015/2016,calibration
+3879576,12,27,Serie A,2015/2016,train
+3879577,12,27,Serie A,2015/2016,train
+3879578,12,27,Serie A,2015/2016,train
+3879579,12,27,Serie A,2015/2016,train
+3879580,12,27,Serie A,2015/2016,train
+3879581,12,27,Serie A,2015/2016,train
+3879582,12,27,Serie A,2015/2016,train
+3879583,12,27,Serie A,2015/2016,train
+3879584,12,27,Serie A,2015/2016,train
+3879585,12,27,Serie A,2015/2016,train
+3879586,12,27,Serie A,2015/2016,train
+3879587,12,27,Serie A,2015/2016,calibration
+3879588,12,27,Serie A,2015/2016,train
+3879589,12,27,Serie A,2015/2016,train
+3879590,12,27,Serie A,2015/2016,train
+3879591,12,27,Serie A,2015/2016,train
+3879592,12,27,Serie A,2015/2016,train
+3879593,12,27,Serie A,2015/2016,train
+3879594,12,27,Serie A,2015/2016,train
+3879595,12,27,Serie A,2015/2016,train
+3879596,12,27,Serie A,2015/2016,train
+3879597,12,27,Serie A,2015/2016,train
+3879598,12,27,Serie A,2015/2016,train
+3879599,12,27,Serie A,2015/2016,train
+3879600,12,27,Serie A,2015/2016,train
+3879601,12,27,Serie A,2015/2016,train
+3879602,12,27,Serie A,2015/2016,calibration
+3879603,12,27,Serie A,2015/2016,train
+3879604,12,27,Serie A,2015/2016,train
+3879605,12,27,Serie A,2015/2016,train
+3879606,12,27,Serie A,2015/2016,train
+3879607,12,27,Serie A,2015/2016,train
+3879608,12,27,Serie A,2015/2016,calibration
+3879609,12,27,Serie A,2015/2016,train
+3879610,12,27,Serie A,2015/2016,train
+3879611,12,27,Serie A,2015/2016,train
+3879612,12,27,Serie A,2015/2016,train
+3879613,12,27,Serie A,2015/2016,train
+3879614,12,27,Serie A,2015/2016,train
+3879615,12,27,Serie A,2015/2016,train
+3879616,12,27,Serie A,2015/2016,train
+3879617,12,27,Serie A,2015/2016,train
+3879618,12,27,Serie A,2015/2016,train
+3879619,12,27,Serie A,2015/2016,train
+3879620,12,27,Serie A,2015/2016,train
+3879621,12,27,Serie A,2015/2016,train
+3879622,12,27,Serie A,2015/2016,train
+3879623,12,27,Serie A,2015/2016,train
+3879624,12,27,Serie A,2015/2016,train
+3879625,12,27,Serie A,2015/2016,train
+3879626,12,27,Serie A,2015/2016,train
+3879627,12,27,Serie A,2015/2016,train
+3879628,12,27,Serie A,2015/2016,train
+3879629,12,27,Serie A,2015/2016,train
+3879630,12,27,Serie A,2015/2016,calibration
+3879631,12,27,Serie A,2015/2016,train
+3879632,12,27,Serie A,2015/2016,calibration
+3879633,12,27,Serie A,2015/2016,train
+3879634,12,27,Serie A,2015/2016,train
+3879635,12,27,Serie A,2015/2016,train
+3879636,12,27,Serie A,2015/2016,train
+3879637,12,27,Serie A,2015/2016,train
+3879638,12,27,Serie A,2015/2016,train
+3879639,12,27,Serie A,2015/2016,train
+3879640,12,27,Serie A,2015/2016,train
+3879641,12,27,Serie A,2015/2016,train
+3879642,12,27,Serie A,2015/2016,train
+3879643,12,27,Serie A,2015/2016,calibration
+3879644,12,27,Serie A,2015/2016,calibration
+3879645,12,27,Serie A,2015/2016,train
+3879646,12,27,Serie A,2015/2016,calibration
+3879647,12,27,Serie A,2015/2016,train
+3879648,12,27,Serie A,2015/2016,calibration
+3879649,12,27,Serie A,2015/2016,calibration
+3879650,12,27,Serie A,2015/2016,train
+3879651,12,27,Serie A,2015/2016,train
+3879652,12,27,Serie A,2015/2016,train
+3879653,12,27,Serie A,2015/2016,train
+3879654,12,27,Serie A,2015/2016,train
+3879655,12,27,Serie A,2015/2016,train
+3879656,12,27,Serie A,2015/2016,train
+3879657,12,27,Serie A,2015/2016,train
+3879658,12,27,Serie A,2015/2016,train
+3879659,12,27,Serie A,2015/2016,train
+3879660,12,27,Serie A,2015/2016,train
+3879661,12,27,Serie A,2015/2016,calibration
+3879662,12,27,Serie A,2015/2016,train
+3879663,12,27,Serie A,2015/2016,train
+3879664,12,27,Serie A,2015/2016,train
+3879665,12,27,Serie A,2015/2016,train
+3879666,12,27,Serie A,2015/2016,train
+3879667,12,27,Serie A,2015/2016,train
+3879668,12,27,Serie A,2015/2016,train
+3879669,12,27,Serie A,2015/2016,train
+3879670,12,27,Serie A,2015/2016,train
+3879671,12,27,Serie A,2015/2016,train
+3879672,12,27,Serie A,2015/2016,train
+3879673,12,27,Serie A,2015/2016,train
+3879674,12,27,Serie A,2015/2016,train
+3879675,12,27,Serie A,2015/2016,train
+3879676,12,27,Serie A,2015/2016,train
+3879677,12,27,Serie A,2015/2016,train
+3879678,12,27,Serie A,2015/2016,train
+3879679,12,27,Serie A,2015/2016,train
+3879680,12,27,Serie A,2015/2016,train
+3879681,12,27,Serie A,2015/2016,train
+3879682,12,27,Serie A,2015/2016,train
+3879683,12,27,Serie A,2015/2016,train
+3879684,12,27,Serie A,2015/2016,train
+3879685,12,27,Serie A,2015/2016,calibration
+3879686,12,27,Serie A,2015/2016,train
+3879687,12,27,Serie A,2015/2016,train
+3879688,12,27,Serie A,2015/2016,train
+3879689,12,27,Serie A,2015/2016,train
+3879690,12,27,Serie A,2015/2016,train
+3879691,12,27,Serie A,2015/2016,calibration
+3879692,12,27,Serie A,2015/2016,train
+3879693,12,27,Serie A,2015/2016,train
+3879694,12,27,Serie A,2015/2016,train
+3879695,12,27,Serie A,2015/2016,calibration
+3879696,12,27,Serie A,2015/2016,calibration
+3879697,12,27,Serie A,2015/2016,train
+3879698,12,27,Serie A,2015/2016,train
+3879699,12,27,Serie A,2015/2016,train
+3879700,12,27,Serie A,2015/2016,train
+3879701,12,27,Serie A,2015/2016,train
+3879702,12,27,Serie A,2015/2016,train
+3879703,12,27,Serie A,2015/2016,calibration
+3879704,12,27,Serie A,2015/2016,train
+3879705,12,27,Serie A,2015/2016,calibration
+3879706,12,27,Serie A,2015/2016,train
+3879707,12,27,Serie A,2015/2016,train
+3879708,12,27,Serie A,2015/2016,train
+3879709,12,27,Serie A,2015/2016,calibration
+3879710,12,27,Serie A,2015/2016,train
+3879711,12,27,Serie A,2015/2016,train
+3879712,12,27,Serie A,2015/2016,train
+3879713,12,27,Serie A,2015/2016,calibration
+3879714,12,27,Serie A,2015/2016,train
+3879715,12,27,Serie A,2015/2016,train
+3879716,12,27,Serie A,2015/2016,train
+3879717,12,27,Serie A,2015/2016,calibration
+3879718,12,27,Serie A,2015/2016,train
+3879719,12,27,Serie A,2015/2016,train
+3879720,12,27,Serie A,2015/2016,train
+3879721,12,27,Serie A,2015/2016,train
+3879722,12,27,Serie A,2015/2016,train
+3879723,12,27,Serie A,2015/2016,train
+3879724,12,27,Serie A,2015/2016,train
+3879725,12,27,Serie A,2015/2016,calibration
+3879726,12,27,Serie A,2015/2016,train
+3879727,12,27,Serie A,2015/2016,train
+3879728,12,27,Serie A,2015/2016,train
+3879729,12,27,Serie A,2015/2016,train
+3879730,12,27,Serie A,2015/2016,train
+3879731,12,27,Serie A,2015/2016,train
+3879732,12,27,Serie A,2015/2016,train
+3879733,12,27,Serie A,2015/2016,train
+3879734,12,27,Serie A,2015/2016,train
+3879735,12,27,Serie A,2015/2016,train
+3879736,12,27,Serie A,2015/2016,train
+3879737,12,27,Serie A,2015/2016,calibration
+3879738,12,27,Serie A,2015/2016,train
+3879739,12,27,Serie A,2015/2016,train
+3879740,12,27,Serie A,2015/2016,train
+3879741,12,27,Serie A,2015/2016,train
+3879742,12,27,Serie A,2015/2016,calibration
+3879743,12,27,Serie A,2015/2016,train
+3879744,12,27,Serie A,2015/2016,train
+3879745,12,27,Serie A,2015/2016,calibration
+3879746,12,27,Serie A,2015/2016,train
+3879747,12,27,Serie A,2015/2016,train
+3879748,12,27,Serie A,2015/2016,calibration
+3879749,12,27,Serie A,2015/2016,train
+3879750,12,27,Serie A,2015/2016,train
+3879751,12,27,Serie A,2015/2016,train
+3879752,12,27,Serie A,2015/2016,train
+3879753,12,27,Serie A,2015/2016,train
+3879754,12,27,Serie A,2015/2016,train
+3879755,12,27,Serie A,2015/2016,train
+3879756,12,27,Serie A,2015/2016,train
+3879757,12,27,Serie A,2015/2016,train
+3879758,12,27,Serie A,2015/2016,train
+3879759,12,27,Serie A,2015/2016,train
+3879760,12,27,Serie A,2015/2016,calibration
+3879761,12,27,Serie A,2015/2016,train
+3879762,12,27,Serie A,2015/2016,train
+3879763,12,27,Serie A,2015/2016,train
+3879764,12,27,Serie A,2015/2016,train
+3879765,12,27,Serie A,2015/2016,train
+3879766,12,27,Serie A,2015/2016,train
+3879767,12,27,Serie A,2015/2016,train
+3879768,12,27,Serie A,2015/2016,train
+3879769,12,27,Serie A,2015/2016,train
+3879770,12,27,Serie A,2015/2016,train
+3879771,12,27,Serie A,2015/2016,train
+3879772,12,27,Serie A,2015/2016,train
+3879773,12,27,Serie A,2015/2016,calibration
+3879774,12,27,Serie A,2015/2016,train
+3879775,12,27,Serie A,2015/2016,train
+3879776,12,27,Serie A,2015/2016,train
+3879777,12,27,Serie A,2015/2016,train
+3879778,12,27,Serie A,2015/2016,train
+3879779,12,27,Serie A,2015/2016,train
+3879780,12,27,Serie A,2015/2016,train
+3879781,12,27,Serie A,2015/2016,calibration
+3879782,12,27,Serie A,2015/2016,train
+3879783,12,27,Serie A,2015/2016,calibration
+3879784,12,27,Serie A,2015/2016,train
+3879785,12,27,Serie A,2015/2016,train
+3879786,12,27,Serie A,2015/2016,train
+3879787,12,27,Serie A,2015/2016,train
+3879788,12,27,Serie A,2015/2016,train
+3879789,12,27,Serie A,2015/2016,train
+3879790,12,27,Serie A,2015/2016,train
+3879791,12,27,Serie A,2015/2016,train
+3879792,12,27,Serie A,2015/2016,train
+3879793,12,27,Serie A,2015/2016,train
+3879794,12,27,Serie A,2015/2016,train
+3879795,12,27,Serie A,2015/2016,calibration
+3879796,12,27,Serie A,2015/2016,train
+3879797,12,27,Serie A,2015/2016,train
+3879798,12,27,Serie A,2015/2016,train
+3879799,12,27,Serie A,2015/2016,train
+3879800,12,27,Serie A,2015/2016,train
+3879801,12,27,Serie A,2015/2016,train
+3879802,12,27,Serie A,2015/2016,train
+3879803,12,27,Serie A,2015/2016,calibration
+3879804,12,27,Serie A,2015/2016,train
+3879805,12,27,Serie A,2015/2016,train
+3879806,12,27,Serie A,2015/2016,train
+3879807,12,27,Serie A,2015/2016,train
+3879808,12,27,Serie A,2015/2016,train
+3879809,12,27,Serie A,2015/2016,train
+3879810,12,27,Serie A,2015/2016,train
+3879811,12,27,Serie A,2015/2016,train
+3879812,12,27,Serie A,2015/2016,train
+3879813,12,27,Serie A,2015/2016,train
+3879814,12,27,Serie A,2015/2016,train
+3879815,12,27,Serie A,2015/2016,train
+3879816,12,27,Serie A,2015/2016,train
+3879817,12,27,Serie A,2015/2016,train
+3879818,12,27,Serie A,2015/2016,train
+3879819,12,27,Serie A,2015/2016,train
+3879820,12,27,Serie A,2015/2016,train
+3879821,12,27,Serie A,2015/2016,train
+3879822,12,27,Serie A,2015/2016,train
+3879823,12,27,Serie A,2015/2016,train
+3879824,12,27,Serie A,2015/2016,calibration
+3879825,12,27,Serie A,2015/2016,train
+3879826,12,27,Serie A,2015/2016,train
+3879827,12,27,Serie A,2015/2016,train
+3879828,12,27,Serie A,2015/2016,train
+3879829,12,27,Serie A,2015/2016,train
+3879830,12,27,Serie A,2015/2016,calibration
+3879831,12,27,Serie A,2015/2016,train
+3879832,12,27,Serie A,2015/2016,train
+3879833,12,27,Serie A,2015/2016,train
+3879834,12,27,Serie A,2015/2016,train
+3879835,12,27,Serie A,2015/2016,train
+3879836,12,27,Serie A,2015/2016,train
+3879837,12,27,Serie A,2015/2016,train
+3879838,12,27,Serie A,2015/2016,train
+3879839,12,27,Serie A,2015/2016,train
+3879840,12,27,Serie A,2015/2016,train
+3879841,12,27,Serie A,2015/2016,train
+3879842,12,27,Serie A,2015/2016,train
+3879843,12,27,Serie A,2015/2016,train
+3879844,12,27,Serie A,2015/2016,train
+3879845,12,27,Serie A,2015/2016,calibration
+3879846,12,27,Serie A,2015/2016,train
+3879847,12,27,Serie A,2015/2016,train
+3879848,12,27,Serie A,2015/2016,train
+3879849,12,27,Serie A,2015/2016,train
+3879850,12,27,Serie A,2015/2016,train
+3879851,12,27,Serie A,2015/2016,calibration
+3879852,12,27,Serie A,2015/2016,calibration
+3879853,12,27,Serie A,2015/2016,train
+3879854,12,27,Serie A,2015/2016,train
+3879855,12,27,Serie A,2015/2016,calibration
+3879856,12,27,Serie A,2015/2016,train
+3879857,12,27,Serie A,2015/2016,train
+3879858,12,27,Serie A,2015/2016,train
+3879859,12,27,Serie A,2015/2016,train
+3879860,12,27,Serie A,2015/2016,train
+3879861,12,27,Serie A,2015/2016,calibration
+3879862,12,27,Serie A,2015/2016,train
+3879863,12,27,Serie A,2015/2016,train
+3879864,12,27,Serie A,2015/2016,train
+3879865,12,27,Serie A,2015/2016,train
+3879866,12,27,Serie A,2015/2016,train
+3879867,12,27,Serie A,2015/2016,train
+3879868,12,27,Serie A,2015/2016,calibration
+3879869,12,27,Serie A,2015/2016,train
+3879870,12,27,Serie A,2015/2016,train
+3879871,12,27,Serie A,2015/2016,train
+3879872,12,27,Serie A,2015/2016,train
+3879873,12,27,Serie A,2015/2016,train
+3879874,12,27,Serie A,2015/2016,train
+3879875,12,27,Serie A,2015/2016,calibration
+3879876,12,27,Serie A,2015/2016,train
+3887188,35,75,UEFA Europa League,1988/1989,train
+3888699,43,272,FIFA World Cup,1970,train
+3888700,43,272,FIFA World Cup,1970,train
+3888701,43,272,FIFA World Cup,1970,train
+3888702,43,272,FIFA World Cup,1970,train
+3888704,43,269,FIFA World Cup,1958,train
+3888705,43,269,FIFA World Cup,1958,calibration
+3888706,16,277,Champions League,1972/1973,train
+3888711,16,276,Champions League,1970/1971,train
+3888713,11,278,La Liga,1973/1974,train
+3888716,43,51,FIFA World Cup,1974,train
+3888717,43,51,FIFA World Cup,1974,train
+3888718,43,51,FIFA World Cup,1974,train
+3888719,43,51,FIFA World Cup,1974,train
+3888720,43,51,FIFA World Cup,1974,train
+3888721,87,268,Copa del Rey,1982/1983,train
+3888754,87,279,Copa del Rey,1977/1978,train
+3888787,1470,274,FIFA U20 World Cup,1979,calibration
+3888854,43,270,FIFA World Cup,1962,calibration
+3889082,81,275,Liga Profesional,1981,calibration
+3889115,81,48,Liga Profesional,1997/1998,train
+3889148,43,54,FIFA World Cup,1986,train
+3889149,43,54,FIFA World Cup,1986,train
+3889182,12,86,Serie A,1986/1987,train
+3889217,43,272,FIFA World Cup,1970,train
+3889218,43,272,FIFA World Cup,1970,train
+3890259,9,27,1. Bundesliga,2015/2016,train
+3890260,9,27,1. Bundesliga,2015/2016,train
+3890261,9,27,1. Bundesliga,2015/2016,train
+3890262,9,27,1. Bundesliga,2015/2016,train
+3890263,9,27,1. Bundesliga,2015/2016,train
+3890264,9,27,1. Bundesliga,2015/2016,calibration
+3890265,9,27,1. Bundesliga,2015/2016,train
+3890266,9,27,1. Bundesliga,2015/2016,train
+3890267,9,27,1. Bundesliga,2015/2016,train
+3890268,9,27,1. Bundesliga,2015/2016,train
+3890269,9,27,1. Bundesliga,2015/2016,train
+3890270,9,27,1. Bundesliga,2015/2016,train
+3890271,9,27,1. Bundesliga,2015/2016,calibration
+3890272,9,27,1. Bundesliga,2015/2016,train
+3890273,9,27,1. Bundesliga,2015/2016,train
+3890274,9,27,1. Bundesliga,2015/2016,train
+3890275,9,27,1. Bundesliga,2015/2016,train
+3890276,9,27,1. Bundesliga,2015/2016,train
+3890277,9,27,1. Bundesliga,2015/2016,train
+3890278,9,27,1. Bundesliga,2015/2016,train
+3890279,9,27,1. Bundesliga,2015/2016,calibration
+3890280,9,27,1. Bundesliga,2015/2016,train
+3890281,9,27,1. Bundesliga,2015/2016,train
+3890282,9,27,1. Bundesliga,2015/2016,train
+3890283,9,27,1. Bundesliga,2015/2016,train
+3890284,9,27,1. Bundesliga,2015/2016,train
+3890285,9,27,1. Bundesliga,2015/2016,train
+3890286,9,27,1. Bundesliga,2015/2016,train
+3890287,9,27,1. Bundesliga,2015/2016,train
+3890288,9,27,1. Bundesliga,2015/2016,train
+3890289,9,27,1. Bundesliga,2015/2016,train
+3890290,9,27,1. Bundesliga,2015/2016,train
+3890291,9,27,1. Bundesliga,2015/2016,calibration
+3890292,9,27,1. Bundesliga,2015/2016,train
+3890293,9,27,1. Bundesliga,2015/2016,train
+3890294,9,27,1. Bundesliga,2015/2016,train
+3890295,9,27,1. Bundesliga,2015/2016,train
+3890296,9,27,1. Bundesliga,2015/2016,train
+3890297,9,27,1. Bundesliga,2015/2016,train
+3890298,9,27,1. Bundesliga,2015/2016,train
+3890299,9,27,1. Bundesliga,2015/2016,train
+3890300,9,27,1. Bundesliga,2015/2016,train
+3890301,9,27,1. Bundesliga,2015/2016,train
+3890302,9,27,1. Bundesliga,2015/2016,calibration
+3890303,9,27,1. Bundesliga,2015/2016,train
+3890304,9,27,1. Bundesliga,2015/2016,train
+3890305,9,27,1. Bundesliga,2015/2016,train
+3890306,9,27,1. Bundesliga,2015/2016,train
+3890307,9,27,1. Bundesliga,2015/2016,train
+3890308,9,27,1. Bundesliga,2015/2016,train
+3890309,9,27,1. Bundesliga,2015/2016,train
+3890310,9,27,1. Bundesliga,2015/2016,train
+3890311,9,27,1. Bundesliga,2015/2016,train
+3890312,9,27,1. Bundesliga,2015/2016,train
+3890313,9,27,1. Bundesliga,2015/2016,train
+3890314,9,27,1. Bundesliga,2015/2016,train
+3890315,9,27,1. Bundesliga,2015/2016,train
+3890316,9,27,1. Bundesliga,2015/2016,train
+3890317,9,27,1. Bundesliga,2015/2016,calibration
+3890318,9,27,1. Bundesliga,2015/2016,train
+3890319,9,27,1. Bundesliga,2015/2016,train
+3890320,9,27,1. Bundesliga,2015/2016,train
+3890321,9,27,1. Bundesliga,2015/2016,calibration
+3890322,9,27,1. Bundesliga,2015/2016,train
+3890323,9,27,1. Bundesliga,2015/2016,train
+3890324,9,27,1. Bundesliga,2015/2016,train
+3890325,9,27,1. Bundesliga,2015/2016,train
+3890326,9,27,1. Bundesliga,2015/2016,train
+3890327,9,27,1. Bundesliga,2015/2016,train
+3890328,9,27,1. Bundesliga,2015/2016,train
+3890329,9,27,1. Bundesliga,2015/2016,train
+3890330,9,27,1. Bundesliga,2015/2016,calibration
+3890331,9,27,1. Bundesliga,2015/2016,train
+3890332,9,27,1. Bundesliga,2015/2016,train
+3890333,9,27,1. Bundesliga,2015/2016,train
+3890334,9,27,1. Bundesliga,2015/2016,train
+3890335,9,27,1. Bundesliga,2015/2016,train
+3890336,9,27,1. Bundesliga,2015/2016,train
+3890337,9,27,1. Bundesliga,2015/2016,train
+3890338,9,27,1. Bundesliga,2015/2016,train
+3890339,9,27,1. Bundesliga,2015/2016,train
+3890340,9,27,1. Bundesliga,2015/2016,train
+3890341,9,27,1. Bundesliga,2015/2016,train
+3890342,9,27,1. Bundesliga,2015/2016,train
+3890343,9,27,1. Bundesliga,2015/2016,train
+3890344,9,27,1. Bundesliga,2015/2016,train
+3890345,9,27,1. Bundesliga,2015/2016,train
+3890346,9,27,1. Bundesliga,2015/2016,train
+3890347,9,27,1. Bundesliga,2015/2016,calibration
+3890348,9,27,1. Bundesliga,2015/2016,calibration
+3890349,9,27,1. Bundesliga,2015/2016,calibration
+3890350,9,27,1. Bundesliga,2015/2016,train
+3890351,9,27,1. Bundesliga,2015/2016,train
+3890352,9,27,1. Bundesliga,2015/2016,calibration
+3890353,9,27,1. Bundesliga,2015/2016,train
+3890354,9,27,1. Bundesliga,2015/2016,train
+3890355,9,27,1. Bundesliga,2015/2016,train
+3890356,9,27,1. Bundesliga,2015/2016,train
+3890357,9,27,1. Bundesliga,2015/2016,train
+3890358,9,27,1. Bundesliga,2015/2016,train
+3890359,9,27,1. Bundesliga,2015/2016,train
+3890360,9,27,1. Bundesliga,2015/2016,train
+3890361,9,27,1. Bundesliga,2015/2016,train
+3890362,9,27,1. Bundesliga,2015/2016,train
+3890363,9,27,1. Bundesliga,2015/2016,train
+3890364,9,27,1. Bundesliga,2015/2016,train
+3890365,9,27,1. Bundesliga,2015/2016,train
+3890366,9,27,1. Bundesliga,2015/2016,train
+3890367,9,27,1. Bundesliga,2015/2016,train
+3890368,9,27,1. Bundesliga,2015/2016,train
+3890369,9,27,1. Bundesliga,2015/2016,train
+3890370,9,27,1. Bundesliga,2015/2016,train
+3890371,9,27,1. Bundesliga,2015/2016,train
+3890372,9,27,1. Bundesliga,2015/2016,calibration
+3890373,9,27,1. Bundesliga,2015/2016,calibration
+3890374,9,27,1. Bundesliga,2015/2016,calibration
+3890375,9,27,1. Bundesliga,2015/2016,train
+3890376,9,27,1. Bundesliga,2015/2016,calibration
+3890377,9,27,1. Bundesliga,2015/2016,train
+3890378,9,27,1. Bundesliga,2015/2016,train
+3890379,9,27,1. Bundesliga,2015/2016,train
+3890380,9,27,1. Bundesliga,2015/2016,train
+3890381,9,27,1. Bundesliga,2015/2016,train
+3890382,9,27,1. Bundesliga,2015/2016,train
+3890383,9,27,1. Bundesliga,2015/2016,train
+3890384,9,27,1. Bundesliga,2015/2016,train
+3890385,9,27,1. Bundesliga,2015/2016,train
+3890386,9,27,1. Bundesliga,2015/2016,train
+3890387,9,27,1. Bundesliga,2015/2016,calibration
+3890388,9,27,1. Bundesliga,2015/2016,train
+3890389,9,27,1. Bundesliga,2015/2016,calibration
+3890390,9,27,1. Bundesliga,2015/2016,calibration
+3890391,9,27,1. Bundesliga,2015/2016,train
+3890392,9,27,1. Bundesliga,2015/2016,train
+3890393,9,27,1. Bundesliga,2015/2016,train
+3890394,9,27,1. Bundesliga,2015/2016,train
+3890395,9,27,1. Bundesliga,2015/2016,train
+3890396,9,27,1. Bundesliga,2015/2016,train
+3890397,9,27,1. Bundesliga,2015/2016,train
+3890398,9,27,1. Bundesliga,2015/2016,calibration
+3890399,9,27,1. Bundesliga,2015/2016,train
+3890400,9,27,1. Bundesliga,2015/2016,train
+3890401,9,27,1. Bundesliga,2015/2016,train
+3890402,9,27,1. Bundesliga,2015/2016,train
+3890403,9,27,1. Bundesliga,2015/2016,train
+3890404,9,27,1. Bundesliga,2015/2016,calibration
+3890405,9,27,1. Bundesliga,2015/2016,train
+3890406,9,27,1. Bundesliga,2015/2016,train
+3890407,9,27,1. Bundesliga,2015/2016,calibration
+3890408,9,27,1. Bundesliga,2015/2016,calibration
+3890409,9,27,1. Bundesliga,2015/2016,train
+3890410,9,27,1. Bundesliga,2015/2016,train
+3890411,9,27,1. Bundesliga,2015/2016,train
+3890412,9,27,1. Bundesliga,2015/2016,train
+3890413,9,27,1. Bundesliga,2015/2016,train
+3890414,9,27,1. Bundesliga,2015/2016,train
+3890415,9,27,1. Bundesliga,2015/2016,train
+3890416,9,27,1. Bundesliga,2015/2016,train
+3890417,9,27,1. Bundesliga,2015/2016,train
+3890418,9,27,1. Bundesliga,2015/2016,train
+3890419,9,27,1. Bundesliga,2015/2016,calibration
+3890420,9,27,1. Bundesliga,2015/2016,train
+3890421,9,27,1. Bundesliga,2015/2016,train
+3890422,9,27,1. Bundesliga,2015/2016,train
+3890423,9,27,1. Bundesliga,2015/2016,train
+3890424,9,27,1. Bundesliga,2015/2016,train
+3890425,9,27,1. Bundesliga,2015/2016,calibration
+3890426,9,27,1. Bundesliga,2015/2016,train
+3890427,9,27,1. Bundesliga,2015/2016,train
+3890428,9,27,1. Bundesliga,2015/2016,train
+3890429,9,27,1. Bundesliga,2015/2016,train
+3890430,9,27,1. Bundesliga,2015/2016,train
+3890431,9,27,1. Bundesliga,2015/2016,calibration
+3890432,9,27,1. Bundesliga,2015/2016,train
+3890433,9,27,1. Bundesliga,2015/2016,train
+3890434,9,27,1. Bundesliga,2015/2016,train
+3890435,9,27,1. Bundesliga,2015/2016,train
+3890436,9,27,1. Bundesliga,2015/2016,train
+3890437,9,27,1. Bundesliga,2015/2016,train
+3890438,9,27,1. Bundesliga,2015/2016,train
+3890439,9,27,1. Bundesliga,2015/2016,train
+3890440,9,27,1. Bundesliga,2015/2016,train
+3890441,9,27,1. Bundesliga,2015/2016,calibration
+3890442,9,27,1. Bundesliga,2015/2016,train
+3890443,9,27,1. Bundesliga,2015/2016,train
+3890444,9,27,1. Bundesliga,2015/2016,train
+3890445,9,27,1. Bundesliga,2015/2016,train
+3890446,9,27,1. Bundesliga,2015/2016,train
+3890447,9,27,1. Bundesliga,2015/2016,train
+3890448,9,27,1. Bundesliga,2015/2016,train
+3890449,9,27,1. Bundesliga,2015/2016,train
+3890450,9,27,1. Bundesliga,2015/2016,train
+3890451,9,27,1. Bundesliga,2015/2016,train
+3890452,9,27,1. Bundesliga,2015/2016,train
+3890453,9,27,1. Bundesliga,2015/2016,train
+3890454,9,27,1. Bundesliga,2015/2016,train
+3890455,9,27,1. Bundesliga,2015/2016,calibration
+3890456,9,27,1. Bundesliga,2015/2016,train
+3890457,9,27,1. Bundesliga,2015/2016,train
+3890458,9,27,1. Bundesliga,2015/2016,train
+3890459,9,27,1. Bundesliga,2015/2016,train
+3890460,9,27,1. Bundesliga,2015/2016,train
+3890461,9,27,1. Bundesliga,2015/2016,train
+3890462,9,27,1. Bundesliga,2015/2016,train
+3890463,9,27,1. Bundesliga,2015/2016,train
+3890464,9,27,1. Bundesliga,2015/2016,train
+3890465,9,27,1. Bundesliga,2015/2016,train
+3890466,9,27,1. Bundesliga,2015/2016,train
+3890467,9,27,1. Bundesliga,2015/2016,train
+3890468,9,27,1. Bundesliga,2015/2016,train
+3890469,9,27,1. Bundesliga,2015/2016,train
+3890470,9,27,1. Bundesliga,2015/2016,train
+3890471,9,27,1. Bundesliga,2015/2016,train
+3890472,9,27,1. Bundesliga,2015/2016,train
+3890473,9,27,1. Bundesliga,2015/2016,train
+3890474,9,27,1. Bundesliga,2015/2016,train
+3890475,9,27,1. Bundesliga,2015/2016,calibration
+3890476,9,27,1. Bundesliga,2015/2016,train
+3890477,9,27,1. Bundesliga,2015/2016,train
+3890478,9,27,1. Bundesliga,2015/2016,calibration
+3890479,9,27,1. Bundesliga,2015/2016,train
+3890480,9,27,1. Bundesliga,2015/2016,calibration
+3890481,9,27,1. Bundesliga,2015/2016,train
+3890482,9,27,1. Bundesliga,2015/2016,train
+3890483,9,27,1. Bundesliga,2015/2016,train
+3890484,9,27,1. Bundesliga,2015/2016,train
+3890485,9,27,1. Bundesliga,2015/2016,train
+3890486,9,27,1. Bundesliga,2015/2016,train
+3890487,9,27,1. Bundesliga,2015/2016,train
+3890488,9,27,1. Bundesliga,2015/2016,train
+3890489,9,27,1. Bundesliga,2015/2016,calibration
+3890490,9,27,1. Bundesliga,2015/2016,calibration
+3890491,9,27,1. Bundesliga,2015/2016,train
+3890492,9,27,1. Bundesliga,2015/2016,train
+3890493,9,27,1. Bundesliga,2015/2016,train
+3890494,9,27,1. Bundesliga,2015/2016,train
+3890495,9,27,1. Bundesliga,2015/2016,train
+3890496,9,27,1. Bundesliga,2015/2016,train
+3890497,9,27,1. Bundesliga,2015/2016,train
+3890498,9,27,1. Bundesliga,2015/2016,train
+3890499,9,27,1. Bundesliga,2015/2016,train
+3890500,9,27,1. Bundesliga,2015/2016,train
+3890501,9,27,1. Bundesliga,2015/2016,train
+3890502,9,27,1. Bundesliga,2015/2016,train
+3890503,9,27,1. Bundesliga,2015/2016,train
+3890504,9,27,1. Bundesliga,2015/2016,train
+3890505,9,27,1. Bundesliga,2015/2016,train
+3890506,9,27,1. Bundesliga,2015/2016,train
+3890507,9,27,1. Bundesliga,2015/2016,train
+3890508,9,27,1. Bundesliga,2015/2016,train
+3890509,9,27,1. Bundesliga,2015/2016,train
+3890510,9,27,1. Bundesliga,2015/2016,train
+3890511,9,27,1. Bundesliga,2015/2016,calibration
+3890512,9,27,1. Bundesliga,2015/2016,train
+3890513,9,27,1. Bundesliga,2015/2016,train
+3890514,9,27,1. Bundesliga,2015/2016,train
+3890515,9,27,1. Bundesliga,2015/2016,train
+3890516,9,27,1. Bundesliga,2015/2016,train
+3890517,9,27,1. Bundesliga,2015/2016,train
+3890518,9,27,1. Bundesliga,2015/2016,train
+3890519,9,27,1. Bundesliga,2015/2016,train
+3890520,9,27,1. Bundesliga,2015/2016,train
+3890521,9,27,1. Bundesliga,2015/2016,train
+3890522,9,27,1. Bundesliga,2015/2016,calibration
+3890523,9,27,1. Bundesliga,2015/2016,train
+3890524,9,27,1. Bundesliga,2015/2016,train
+3890525,9,27,1. Bundesliga,2015/2016,train
+3890526,9,27,1. Bundesliga,2015/2016,train
+3890527,9,27,1. Bundesliga,2015/2016,train
+3890528,9,27,1. Bundesliga,2015/2016,train
+3890529,9,27,1. Bundesliga,2015/2016,train
+3890530,9,27,1. Bundesliga,2015/2016,calibration
+3890531,9,27,1. Bundesliga,2015/2016,train
+3890532,9,27,1. Bundesliga,2015/2016,train
+3890533,9,27,1. Bundesliga,2015/2016,calibration
+3890534,9,27,1. Bundesliga,2015/2016,train
+3890535,9,27,1. Bundesliga,2015/2016,train
+3890536,9,27,1. Bundesliga,2015/2016,train
+3890537,9,27,1. Bundesliga,2015/2016,train
+3890538,9,27,1. Bundesliga,2015/2016,train
+3890539,9,27,1. Bundesliga,2015/2016,calibration
+3890540,9,27,1. Bundesliga,2015/2016,train
+3890541,9,27,1. Bundesliga,2015/2016,train
+3890542,9,27,1. Bundesliga,2015/2016,calibration
+3890543,9,27,1. Bundesliga,2015/2016,train
+3890544,9,27,1. Bundesliga,2015/2016,train
+3890545,9,27,1. Bundesliga,2015/2016,calibration
+3890546,9,27,1. Bundesliga,2015/2016,train
+3890547,9,27,1. Bundesliga,2015/2016,train
+3890548,9,27,1. Bundesliga,2015/2016,train
+3890549,9,27,1. Bundesliga,2015/2016,train
+3890550,9,27,1. Bundesliga,2015/2016,train
+3890551,9,27,1. Bundesliga,2015/2016,train
+3890552,9,27,1. Bundesliga,2015/2016,train
+3890553,9,27,1. Bundesliga,2015/2016,train
+3890554,9,27,1. Bundesliga,2015/2016,train
+3890555,9,27,1. Bundesliga,2015/2016,calibration
+3890556,9,27,1. Bundesliga,2015/2016,train
+3890557,9,27,1. Bundesliga,2015/2016,train
+3890558,9,27,1. Bundesliga,2015/2016,train
+3890559,9,27,1. Bundesliga,2015/2016,train
+3890560,9,27,1. Bundesliga,2015/2016,train
+3890561,9,27,1. Bundesliga,2015/2016,train
+3890562,9,27,1. Bundesliga,2015/2016,train
+3890563,9,27,1. Bundesliga,2015/2016,train
+3890564,9,27,1. Bundesliga,2015/2016,train
+3893787,72,107,Women's World Cup,2023,train
+3893788,72,107,Women's World Cup,2023,train
+3893789,72,107,Women's World Cup,2023,train
+3893790,72,107,Women's World Cup,2023,train
+3893791,72,107,Women's World Cup,2023,train
+3893792,72,107,Women's World Cup,2023,train
+3893793,72,107,Women's World Cup,2023,train
+3893794,72,107,Women's World Cup,2023,calibration
+3893795,72,107,Women's World Cup,2023,calibration
+3893796,72,107,Women's World Cup,2023,train
+3893797,72,107,Women's World Cup,2023,train
+3893798,72,107,Women's World Cup,2023,train
+3893799,72,107,Women's World Cup,2023,train
+3893800,72,107,Women's World Cup,2023,train
+3893801,72,107,Women's World Cup,2023,train
+3893802,72,107,Women's World Cup,2023,train
+3893803,72,107,Women's World Cup,2023,train
+3893804,72,107,Women's World Cup,2023,calibration
+3893805,72,107,Women's World Cup,2023,train
+3893806,72,107,Women's World Cup,2023,train
+3893807,72,107,Women's World Cup,2023,train
+3893808,72,107,Women's World Cup,2023,train
+3893809,72,107,Women's World Cup,2023,train
+3893810,72,107,Women's World Cup,2023,calibration
+3893811,72,107,Women's World Cup,2023,train
+3893812,72,107,Women's World Cup,2023,train
+3893813,72,107,Women's World Cup,2023,train
+3893814,72,107,Women's World Cup,2023,calibration
+3893815,72,107,Women's World Cup,2023,train
+3893816,72,107,Women's World Cup,2023,train
+3893817,72,107,Women's World Cup,2023,train
+3893818,72,107,Women's World Cup,2023,calibration
+3893819,72,107,Women's World Cup,2023,train
+3893820,72,107,Women's World Cup,2023,train
+3893821,72,107,Women's World Cup,2023,train
+3893822,72,107,Women's World Cup,2023,train
+3893823,72,107,Women's World Cup,2023,train
+3893824,72,107,Women's World Cup,2023,train
+3893825,72,107,Women's World Cup,2023,calibration
+3893826,72,107,Women's World Cup,2023,calibration
+3893827,72,107,Women's World Cup,2023,train
+3893828,72,107,Women's World Cup,2023,calibration
+3893829,72,107,Women's World Cup,2023,train
+3893830,72,107,Women's World Cup,2023,train
+3893831,72,107,Women's World Cup,2023,train
+3893832,72,107,Women's World Cup,2023,train
+3893833,72,107,Women's World Cup,2023,train
+3893834,72,107,Women's World Cup,2023,train
+3895052,9,281,1. Bundesliga,2023/2024,train
+3895060,9,281,1. Bundesliga,2023/2024,train
+3895067,9,281,1. Bundesliga,2023/2024,train
+3895074,9,281,1. Bundesliga,2023/2024,calibration
+3895086,9,281,1. Bundesliga,2023/2024,train
+3895095,9,281,1. Bundesliga,2023/2024,train
+3895107,9,281,1. Bundesliga,2023/2024,train
+3895113,9,281,1. Bundesliga,2023/2024,train
+3895121,9,281,1. Bundesliga,2023/2024,train
+3895134,9,281,1. Bundesliga,2023/2024,train
+3895139,9,281,1. Bundesliga,2023/2024,train
+3895153,9,281,1. Bundesliga,2023/2024,train
+3895158,9,281,1. Bundesliga,2023/2024,train
+3895167,9,281,1. Bundesliga,2023/2024,train
+3895180,9,281,1. Bundesliga,2023/2024,calibration
+3895182,9,281,1. Bundesliga,2023/2024,train
+3895194,9,281,1. Bundesliga,2023/2024,train
+3895202,9,281,1. Bundesliga,2023/2024,train
+3895210,9,281,1. Bundesliga,2023/2024,train
+3895220,9,281,1. Bundesliga,2023/2024,train
+3895232,9,281,1. Bundesliga,2023/2024,train
+3895244,9,281,1. Bundesliga,2023/2024,train
+3895250,9,281,1. Bundesliga,2023/2024,train
+3895258,9,281,1. Bundesliga,2023/2024,calibration
+3895266,9,281,1. Bundesliga,2023/2024,train
+3895275,9,281,1. Bundesliga,2023/2024,train
+3895286,9,281,1. Bundesliga,2023/2024,train
+3895292,9,281,1. Bundesliga,2023/2024,train
+3895302,9,281,1. Bundesliga,2023/2024,train
+3895309,9,281,1. Bundesliga,2023/2024,train
+3895320,9,281,1. Bundesliga,2023/2024,train
+3895333,9,281,1. Bundesliga,2023/2024,train
+3895340,9,281,1. Bundesliga,2023/2024,calibration
+3895348,9,281,1. Bundesliga,2023/2024,train
+3900490,7,27,Ligue 1,2015/2016,train
+3900491,7,27,Ligue 1,2015/2016,train
+3900492,7,27,Ligue 1,2015/2016,train
+3900493,7,27,Ligue 1,2015/2016,train
+3900494,7,27,Ligue 1,2015/2016,calibration
+3900495,7,27,Ligue 1,2015/2016,calibration
+3900496,7,27,Ligue 1,2015/2016,calibration
+3900497,7,27,Ligue 1,2015/2016,train
+3900498,7,27,Ligue 1,2015/2016,train
+3900499,7,27,Ligue 1,2015/2016,train
+3900500,7,27,Ligue 1,2015/2016,train
+3900501,7,27,Ligue 1,2015/2016,calibration
+3900502,7,27,Ligue 1,2015/2016,train
+3900503,7,27,Ligue 1,2015/2016,train
+3900504,7,27,Ligue 1,2015/2016,train
+3900505,7,27,Ligue 1,2015/2016,calibration
+3900506,7,27,Ligue 1,2015/2016,calibration
+3900507,7,27,Ligue 1,2015/2016,train
+3900508,7,27,Ligue 1,2015/2016,train
+3900509,7,27,Ligue 1,2015/2016,train
+3900510,7,27,Ligue 1,2015/2016,calibration
+3900511,7,27,Ligue 1,2015/2016,train
+3900512,7,27,Ligue 1,2015/2016,train
+3900513,7,27,Ligue 1,2015/2016,train
+3900514,7,27,Ligue 1,2015/2016,train
+3900515,7,27,Ligue 1,2015/2016,train
+3900516,7,27,Ligue 1,2015/2016,train
+3900518,7,27,Ligue 1,2015/2016,train
+3900519,7,27,Ligue 1,2015/2016,train
+3900520,7,27,Ligue 1,2015/2016,train
+3900521,7,27,Ligue 1,2015/2016,train
+3900522,7,27,Ligue 1,2015/2016,train
+3900523,7,27,Ligue 1,2015/2016,train
+3900524,7,27,Ligue 1,2015/2016,train
+3900525,7,27,Ligue 1,2015/2016,train
+3900526,7,27,Ligue 1,2015/2016,train
+3900527,7,27,Ligue 1,2015/2016,train
+3900528,7,27,Ligue 1,2015/2016,train
+3900529,7,27,Ligue 1,2015/2016,train
+3900530,7,27,Ligue 1,2015/2016,train
+3900531,7,27,Ligue 1,2015/2016,train
+3900532,7,27,Ligue 1,2015/2016,train
+3900533,7,27,Ligue 1,2015/2016,train
+3900534,7,27,Ligue 1,2015/2016,train
+3900535,7,27,Ligue 1,2015/2016,train
+3900536,7,27,Ligue 1,2015/2016,train
+3900537,7,27,Ligue 1,2015/2016,train
+3900538,7,27,Ligue 1,2015/2016,calibration
+3900539,7,27,Ligue 1,2015/2016,train
+3900540,7,27,Ligue 1,2015/2016,calibration
+3900541,7,27,Ligue 1,2015/2016,train
+3900542,7,27,Ligue 1,2015/2016,train
+3900543,7,27,Ligue 1,2015/2016,train
+3900544,7,27,Ligue 1,2015/2016,train
+3900545,7,27,Ligue 1,2015/2016,train
+3900546,7,27,Ligue 1,2015/2016,train
+3900547,7,27,Ligue 1,2015/2016,train
+3900548,7,27,Ligue 1,2015/2016,train
+3900549,7,27,Ligue 1,2015/2016,calibration
+3900550,7,27,Ligue 1,2015/2016,train
+3900551,7,27,Ligue 1,2015/2016,train
+3900552,7,27,Ligue 1,2015/2016,train
+3900553,7,27,Ligue 1,2015/2016,train
+3900554,7,27,Ligue 1,2015/2016,train
+3900555,7,27,Ligue 1,2015/2016,train
+3900556,7,27,Ligue 1,2015/2016,train
+3900557,7,27,Ligue 1,2015/2016,train
+3900558,7,27,Ligue 1,2015/2016,train
+3900559,7,27,Ligue 1,2015/2016,train
+3900560,7,27,Ligue 1,2015/2016,train
+3900561,7,27,Ligue 1,2015/2016,train
+3900562,7,27,Ligue 1,2015/2016,train
+3900563,7,27,Ligue 1,2015/2016,train
+3900564,7,27,Ligue 1,2015/2016,train
+3900565,7,27,Ligue 1,2015/2016,train
+3900566,7,27,Ligue 1,2015/2016,train
+3900567,7,27,Ligue 1,2015/2016,train
+3900568,7,27,Ligue 1,2015/2016,train
+3900569,7,27,Ligue 1,2015/2016,train
+3900570,7,27,Ligue 1,2015/2016,calibration
+3900571,7,27,Ligue 1,2015/2016,train
+3900572,7,27,Ligue 1,2015/2016,train
+3900573,7,27,Ligue 1,2015/2016,train
+3900574,7,27,Ligue 1,2015/2016,train
+3900575,7,27,Ligue 1,2015/2016,train
+3900576,7,27,Ligue 1,2015/2016,train
+3900577,7,27,Ligue 1,2015/2016,train
+3900578,7,27,Ligue 1,2015/2016,train
+3900579,7,27,Ligue 1,2015/2016,train
+3900580,7,27,Ligue 1,2015/2016,train
+3900581,7,27,Ligue 1,2015/2016,train
+3900582,7,27,Ligue 1,2015/2016,train
+3900583,7,27,Ligue 1,2015/2016,train
+3900584,7,27,Ligue 1,2015/2016,train
+3900585,7,27,Ligue 1,2015/2016,train
+3900586,7,27,Ligue 1,2015/2016,train
+3900587,7,27,Ligue 1,2015/2016,train
+3900588,7,27,Ligue 1,2015/2016,train
+3900589,7,27,Ligue 1,2015/2016,train
+3900590,7,27,Ligue 1,2015/2016,train
+3900591,7,27,Ligue 1,2015/2016,train
+3900592,7,27,Ligue 1,2015/2016,train
+3900593,7,27,Ligue 1,2015/2016,train
+3900594,7,27,Ligue 1,2015/2016,train
+3900595,7,27,Ligue 1,2015/2016,train
+3900596,7,27,Ligue 1,2015/2016,train
+3900597,7,27,Ligue 1,2015/2016,train
+3900598,7,27,Ligue 1,2015/2016,train
+3900599,7,27,Ligue 1,2015/2016,train
+3900600,7,27,Ligue 1,2015/2016,train
+3900601,7,27,Ligue 1,2015/2016,train
+3900602,7,27,Ligue 1,2015/2016,train
+3900603,7,27,Ligue 1,2015/2016,calibration
+3900604,7,27,Ligue 1,2015/2016,train
+3900605,7,27,Ligue 1,2015/2016,train
+3900606,7,27,Ligue 1,2015/2016,calibration
+3900608,7,27,Ligue 1,2015/2016,calibration
+3900609,7,27,Ligue 1,2015/2016,train
+3900610,7,27,Ligue 1,2015/2016,train
+3900611,7,27,Ligue 1,2015/2016,train
+3900612,7,27,Ligue 1,2015/2016,train
+3900613,7,27,Ligue 1,2015/2016,calibration
+3900614,7,27,Ligue 1,2015/2016,train
+3900615,7,27,Ligue 1,2015/2016,train
+3900616,7,27,Ligue 1,2015/2016,train
+3900617,7,27,Ligue 1,2015/2016,calibration
+3900618,7,27,Ligue 1,2015/2016,train
+3900619,7,27,Ligue 1,2015/2016,train
+3900620,7,27,Ligue 1,2015/2016,train
+3900621,7,27,Ligue 1,2015/2016,train
+3900622,7,27,Ligue 1,2015/2016,train
+3900623,7,27,Ligue 1,2015/2016,train
+3900624,7,27,Ligue 1,2015/2016,train
+3900625,7,27,Ligue 1,2015/2016,train
+3900626,7,27,Ligue 1,2015/2016,train
+3900627,7,27,Ligue 1,2015/2016,train
+3900628,7,27,Ligue 1,2015/2016,calibration
+3900629,7,27,Ligue 1,2015/2016,calibration
+3900630,7,27,Ligue 1,2015/2016,train
+3900631,7,27,Ligue 1,2015/2016,train
+3900632,7,27,Ligue 1,2015/2016,train
+3900633,7,27,Ligue 1,2015/2016,train
+3900634,7,27,Ligue 1,2015/2016,calibration
+3900635,7,27,Ligue 1,2015/2016,train
+3900636,7,27,Ligue 1,2015/2016,train
+3900637,7,27,Ligue 1,2015/2016,train
+3900638,7,27,Ligue 1,2015/2016,train
+3900639,7,27,Ligue 1,2015/2016,train
+3901144,7,27,Ligue 1,2015/2016,train
+3901145,7,27,Ligue 1,2015/2016,train
+3901146,7,27,Ligue 1,2015/2016,train
+3901147,7,27,Ligue 1,2015/2016,train
+3901148,7,27,Ligue 1,2015/2016,train
+3901149,7,27,Ligue 1,2015/2016,train
+3901150,7,27,Ligue 1,2015/2016,train
+3901151,7,27,Ligue 1,2015/2016,train
+3901152,7,27,Ligue 1,2015/2016,train
+3901153,7,27,Ligue 1,2015/2016,train
+3901154,7,27,Ligue 1,2015/2016,train
+3901155,7,27,Ligue 1,2015/2016,train
+3901156,7,27,Ligue 1,2015/2016,train
+3901157,7,27,Ligue 1,2015/2016,train
+3901158,7,27,Ligue 1,2015/2016,train
+3901159,7,27,Ligue 1,2015/2016,train
+3901160,7,27,Ligue 1,2015/2016,train
+3901161,7,27,Ligue 1,2015/2016,train
+3901162,7,27,Ligue 1,2015/2016,train
+3901163,7,27,Ligue 1,2015/2016,train
+3901164,7,27,Ligue 1,2015/2016,train
+3901165,7,27,Ligue 1,2015/2016,train
+3901166,7,27,Ligue 1,2015/2016,train
+3901167,7,27,Ligue 1,2015/2016,train
+3901168,7,27,Ligue 1,2015/2016,train
+3901169,7,27,Ligue 1,2015/2016,train
+3901170,7,27,Ligue 1,2015/2016,train
+3901171,7,27,Ligue 1,2015/2016,train
+3901172,7,27,Ligue 1,2015/2016,train
+3901173,7,27,Ligue 1,2015/2016,train
+3901174,7,27,Ligue 1,2015/2016,train
+3901175,7,27,Ligue 1,2015/2016,train
+3901176,7,27,Ligue 1,2015/2016,train
+3901177,7,27,Ligue 1,2015/2016,train
+3901178,7,27,Ligue 1,2015/2016,train
+3901179,7,27,Ligue 1,2015/2016,train
+3901180,7,27,Ligue 1,2015/2016,train
+3901181,7,27,Ligue 1,2015/2016,train
+3901182,7,27,Ligue 1,2015/2016,train
+3901183,7,27,Ligue 1,2015/2016,train
+3901184,7,27,Ligue 1,2015/2016,train
+3901185,7,27,Ligue 1,2015/2016,train
+3901186,7,27,Ligue 1,2015/2016,train
+3901187,7,27,Ligue 1,2015/2016,train
+3901188,7,27,Ligue 1,2015/2016,train
+3901189,7,27,Ligue 1,2015/2016,train
+3901190,7,27,Ligue 1,2015/2016,train
+3901191,7,27,Ligue 1,2015/2016,train
+3901192,7,27,Ligue 1,2015/2016,train
+3901193,7,27,Ligue 1,2015/2016,train
+3901194,7,27,Ligue 1,2015/2016,train
+3901195,7,27,Ligue 1,2015/2016,train
+3901196,7,27,Ligue 1,2015/2016,train
+3901197,7,27,Ligue 1,2015/2016,train
+3901198,7,27,Ligue 1,2015/2016,train
+3901199,7,27,Ligue 1,2015/2016,train
+3901200,7,27,Ligue 1,2015/2016,train
+3901201,7,27,Ligue 1,2015/2016,train
+3901202,7,27,Ligue 1,2015/2016,train
+3901203,7,27,Ligue 1,2015/2016,train
+3901204,7,27,Ligue 1,2015/2016,calibration
+3901205,7,27,Ligue 1,2015/2016,train
+3901206,7,27,Ligue 1,2015/2016,train
+3901207,7,27,Ligue 1,2015/2016,train
+3901208,7,27,Ligue 1,2015/2016,train
+3901209,7,27,Ligue 1,2015/2016,train
+3901210,7,27,Ligue 1,2015/2016,train
+3901211,7,27,Ligue 1,2015/2016,train
+3901212,7,27,Ligue 1,2015/2016,train
+3901213,7,27,Ligue 1,2015/2016,calibration
+3901214,7,27,Ligue 1,2015/2016,train
+3901215,7,27,Ligue 1,2015/2016,train
+3901216,7,27,Ligue 1,2015/2016,train
+3901217,7,27,Ligue 1,2015/2016,train
+3901218,7,27,Ligue 1,2015/2016,train
+3901219,7,27,Ligue 1,2015/2016,train
+3901220,7,27,Ligue 1,2015/2016,calibration
+3901221,7,27,Ligue 1,2015/2016,train
+3901222,7,27,Ligue 1,2015/2016,train
+3901223,7,27,Ligue 1,2015/2016,train
+3901224,7,27,Ligue 1,2015/2016,calibration
+3901225,7,27,Ligue 1,2015/2016,train
+3901226,7,27,Ligue 1,2015/2016,train
+3901227,7,27,Ligue 1,2015/2016,train
+3901228,7,27,Ligue 1,2015/2016,train
+3901229,7,27,Ligue 1,2015/2016,calibration
+3901230,7,27,Ligue 1,2015/2016,train
+3901231,7,27,Ligue 1,2015/2016,train
+3901232,7,27,Ligue 1,2015/2016,train
+3901233,7,27,Ligue 1,2015/2016,train
+3901234,7,27,Ligue 1,2015/2016,train
+3901235,7,27,Ligue 1,2015/2016,train
+3901236,7,27,Ligue 1,2015/2016,train
+3901237,7,27,Ligue 1,2015/2016,calibration
+3901238,7,27,Ligue 1,2015/2016,train
+3901240,7,27,Ligue 1,2015/2016,train
+3901241,7,27,Ligue 1,2015/2016,train
+3901242,7,27,Ligue 1,2015/2016,train
+3901243,7,27,Ligue 1,2015/2016,train
+3901244,7,27,Ligue 1,2015/2016,calibration
+3901245,7,27,Ligue 1,2015/2016,train
+3901246,7,27,Ligue 1,2015/2016,train
+3901247,7,27,Ligue 1,2015/2016,train
+3901248,7,27,Ligue 1,2015/2016,calibration
+3901249,7,27,Ligue 1,2015/2016,train
+3901250,7,27,Ligue 1,2015/2016,train
+3901251,7,27,Ligue 1,2015/2016,train
+3901252,7,27,Ligue 1,2015/2016,calibration
+3901253,7,27,Ligue 1,2015/2016,train
+3901254,7,27,Ligue 1,2015/2016,train
+3901255,7,27,Ligue 1,2015/2016,train
+3901256,7,27,Ligue 1,2015/2016,calibration
+3901257,7,27,Ligue 1,2015/2016,train
+3901258,7,27,Ligue 1,2015/2016,train
+3901259,7,27,Ligue 1,2015/2016,train
+3901260,7,27,Ligue 1,2015/2016,calibration
+3901261,7,27,Ligue 1,2015/2016,train
+3901262,7,27,Ligue 1,2015/2016,train
+3901263,7,27,Ligue 1,2015/2016,train
+3901733,72,107,Women's World Cup,2023,train
+3901734,72,107,Women's World Cup,2023,train
+3901735,72,107,Women's World Cup,2023,train
+3901736,72,107,Women's World Cup,2023,train
+3901796,72,107,Women's World Cup,2023,calibration
+3901797,72,107,Women's World Cup,2023,train
+3901832,72,107,Women's World Cup,2023,train
+3901833,72,107,Women's World Cup,2023,train
+3902239,72,107,Women's World Cup,2023,train
+3902240,72,107,Women's World Cup,2023,train
+3902967,72,107,Women's World Cup,2023,train
+3902968,72,107,Women's World Cup,2023,train
+3904628,72,107,Women's World Cup,2023,train
+3904629,72,107,Women's World Cup,2023,calibration
+3906389,72,107,Women's World Cup,2023,train
+3906390,72,107,Women's World Cup,2023,calibration
+3920384,1267,107,African Cup of Nations,2023,train
+3920385,1267,107,African Cup of Nations,2023,train
+3920386,1267,107,African Cup of Nations,2023,train
+3920387,1267,107,African Cup of Nations,2023,train
+3920388,1267,107,African Cup of Nations,2023,calibration
+3920389,1267,107,African Cup of Nations,2023,calibration
+3920390,1267,107,African Cup of Nations,2023,train
+3920391,1267,107,African Cup of Nations,2023,calibration
+3920392,1267,107,African Cup of Nations,2023,train
+3920393,1267,107,African Cup of Nations,2023,train
+3920394,1267,107,African Cup of Nations,2023,train
+3920395,1267,107,African Cup of Nations,2023,train
+3920396,1267,107,African Cup of Nations,2023,calibration
+3920397,1267,107,African Cup of Nations,2023,train
+3920398,1267,107,African Cup of Nations,2023,train
+3920399,1267,107,African Cup of Nations,2023,train
+3920400,1267,107,African Cup of Nations,2023,train
+3920401,1267,107,African Cup of Nations,2023,train
+3920402,1267,107,African Cup of Nations,2023,train
+3920403,1267,107,African Cup of Nations,2023,train
+3920404,1267,107,African Cup of Nations,2023,train
+3920405,1267,107,African Cup of Nations,2023,train
+3920406,1267,107,African Cup of Nations,2023,train
+3920407,1267,107,African Cup of Nations,2023,train
+3920408,1267,107,African Cup of Nations,2023,train
+3920409,1267,107,African Cup of Nations,2023,train
+3920410,1267,107,African Cup of Nations,2023,train
+3920411,1267,107,African Cup of Nations,2023,train
+3920412,1267,107,African Cup of Nations,2023,train
+3920413,1267,107,African Cup of Nations,2023,train
+3920414,1267,107,African Cup of Nations,2023,calibration
+3920415,1267,107,African Cup of Nations,2023,train
+3920416,1267,107,African Cup of Nations,2023,train
+3920417,1267,107,African Cup of Nations,2023,train
+3920418,1267,107,African Cup of Nations,2023,train
+3920419,1267,107,African Cup of Nations,2023,train
+3922237,1267,107,African Cup of Nations,2023,train
+3922238,1267,107,African Cup of Nations,2023,train
+3922239,1267,107,African Cup of Nations,2023,train
+3922240,1267,107,African Cup of Nations,2023,train
+3922241,1267,107,African Cup of Nations,2023,train
+3922242,1267,107,African Cup of Nations,2023,train
+3922243,1267,107,African Cup of Nations,2023,calibration
+3922244,1267,107,African Cup of Nations,2023,train
+3922321,1267,107,African Cup of Nations,2023,train
+3922356,1267,107,African Cup of Nations,2023,train
+3922658,1267,107,African Cup of Nations,2023,train
+3922659,1267,107,African Cup of Nations,2023,train
+3922837,1267,107,African Cup of Nations,2023,train
+3922838,1267,107,African Cup of Nations,2023,train
+3923880,1267,107,African Cup of Nations,2023,train
+3923881,1267,107,African Cup of Nations,2023,train
+3930158,55,282,UEFA Euro,2024,test
+3930159,55,282,UEFA Euro,2024,test
+3930160,55,282,UEFA Euro,2024,test
+3930161,55,282,UEFA Euro,2024,test
+3930162,55,282,UEFA Euro,2024,test
+3930163,55,282,UEFA Euro,2024,test
+3930164,55,282,UEFA Euro,2024,test
+3930165,55,282,UEFA Euro,2024,test
+3930166,55,282,UEFA Euro,2024,test
+3930167,55,282,UEFA Euro,2024,test
+3930168,55,282,UEFA Euro,2024,test
+3930169,55,282,UEFA Euro,2024,test
+3930170,55,282,UEFA Euro,2024,test
+3930171,55,282,UEFA Euro,2024,test
+3930172,55,282,UEFA Euro,2024,test
+3930173,55,282,UEFA Euro,2024,test
+3930174,55,282,UEFA Euro,2024,test
+3930175,55,282,UEFA Euro,2024,test
+3930176,55,282,UEFA Euro,2024,test
+3930177,55,282,UEFA Euro,2024,test
+3930178,55,282,UEFA Euro,2024,test
+3930179,55,282,UEFA Euro,2024,test
+3930180,55,282,UEFA Euro,2024,test
+3930181,55,282,UEFA Euro,2024,test
+3930182,55,282,UEFA Euro,2024,test
+3930183,55,282,UEFA Euro,2024,test
+3930184,55,282,UEFA Euro,2024,test
+3938637,55,282,UEFA Euro,2024,test
+3938638,55,282,UEFA Euro,2024,test
+3938639,55,282,UEFA Euro,2024,test
+3938640,55,282,UEFA Euro,2024,test
+3938641,55,282,UEFA Euro,2024,test
+3938642,55,282,UEFA Euro,2024,test
+3938643,55,282,UEFA Euro,2024,test
+3938644,55,282,UEFA Euro,2024,test
+3938645,55,282,UEFA Euro,2024,test
+3939969,223,282,Copa America,2024,train
+3939970,223,282,Copa America,2024,train
+3939971,223,282,Copa America,2024,train
+3939972,223,282,Copa America,2024,train
+3939973,223,282,Copa America,2024,train
+3939974,223,282,Copa America,2024,train
+3939975,223,282,Copa America,2024,train
+3939976,223,282,Copa America,2024,train
+3939977,223,282,Copa America,2024,train
+3939978,223,282,Copa America,2024,train
+3939979,223,282,Copa America,2024,train
+3939980,223,282,Copa America,2024,train
+3939981,223,282,Copa America,2024,train
+3939982,223,282,Copa America,2024,train
+3939983,223,282,Copa America,2024,train
+3939984,223,282,Copa America,2024,train
+3939985,223,282,Copa America,2024,calibration
+3939986,223,282,Copa America,2024,train
+3939987,223,282,Copa America,2024,train
+3939988,223,282,Copa America,2024,train
+3939989,223,282,Copa America,2024,train
+3939990,223,282,Copa America,2024,calibration
+3939991,223,282,Copa America,2024,train
+3939992,223,282,Copa America,2024,train
+3940878,55,282,UEFA Euro,2024,test
+3940983,55,282,UEFA Euro,2024,test
+3941017,55,282,UEFA Euro,2024,test
+3941018,55,282,UEFA Euro,2024,test
+3941019,55,282,UEFA Euro,2024,test
+3941020,55,282,UEFA Euro,2024,test
+3941021,55,282,UEFA Euro,2024,test
+3941022,55,282,UEFA Euro,2024,test
+3942226,55,282,UEFA Euro,2024,test
+3942227,55,282,UEFA Euro,2024,test
+3942228,223,282,Copa America,2024,train
+3942229,223,282,Copa America,2024,train
+3942349,55,282,UEFA Euro,2024,test
+3942382,55,282,UEFA Euro,2024,test
+3942415,223,282,Copa America,2024,train
+3942416,223,282,Copa America,2024,train
+3942752,55,282,UEFA Euro,2024,test
+3942785,223,282,Copa America,2024,train
+3942819,55,282,UEFA Euro,2024,test
+3942852,223,282,Copa America,2024,calibration
+3943043,55,282,UEFA Euro,2024,test
+3943076,223,282,Copa America,2024,train
+3943077,223,282,Copa America,2024,train
+3998836,53,315,UEFA Women's Euro,2025,test
+3998837,53,315,UEFA Women's Euro,2025,test
+3998838,53,315,UEFA Women's Euro,2025,test
+3998839,53,315,UEFA Women's Euro,2025,test
+3998840,53,315,UEFA Women's Euro,2025,test
+3998841,53,315,UEFA Women's Euro,2025,test
+3998842,53,315,UEFA Women's Euro,2025,test
+3998843,53,315,UEFA Women's Euro,2025,test
+3998844,53,315,UEFA Women's Euro,2025,test
+3998845,53,315,UEFA Women's Euro,2025,test
+3998846,53,315,UEFA Women's Euro,2025,test
+3998847,53,315,UEFA Women's Euro,2025,test
+3998848,53,315,UEFA Women's Euro,2025,test
+3998849,53,315,UEFA Women's Euro,2025,test
+3998850,53,315,UEFA Women's Euro,2025,test
+3998851,53,315,UEFA Women's Euro,2025,test
+3998852,53,315,UEFA Women's Euro,2025,test
+3998853,53,315,UEFA Women's Euro,2025,test
+3998854,53,315,UEFA Women's Euro,2025,test
+3998855,53,315,UEFA Women's Euro,2025,test
+3998856,53,315,UEFA Women's Euro,2025,test
+3998857,53,315,UEFA Women's Euro,2025,test
+3998858,53,315,UEFA Women's Euro,2025,test
+3998859,53,315,UEFA Women's Euro,2025,test
+4018354,53,315,UEFA Women's Euro,2025,test
+4018355,53,315,UEFA Women's Euro,2025,test
+4018356,53,315,UEFA Women's Euro,2025,test
+4018357,53,315,UEFA Women's Euro,2025,test
+4020005,53,315,UEFA Women's Euro,2025,test
+4020077,53,315,UEFA Women's Euro,2025,test
+4020846,53,315,UEFA Women's Euro,2025,test
