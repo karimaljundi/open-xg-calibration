@@ -128,6 +128,46 @@ python plot_training_size.py --results output/training_size/results.csv --output
 
 The [per-run results](output/training_size/results.csv) include actual shot and goal counts, calibration selection scores, development metrics and per-model intervals. The [ten-seed summary](output/training_size/summary.csv) and [paired size comparisons](output/training_size/size_contrasts.csv) contain the aggregate results. To reconstruct any fit, take rows for its seed up to the stated fitting-match count in the [ranked match manifest](output/training_size/fitting_match_order.csv). The [development manifest](output/training_size/development_matches.csv) lists the common evaluation matches.
 
+## Question 2 · Does competition diversity affect xG calibration?
+
+**At equal fitting-match counts, a narrow competition mix calibrated worse before recalibration, and the fixed calibration pool removed most of that gap.** At 561 matches, La Liga alone raised mean raw ECE by 0.81 percentage points over the broad mix (paired 95% interval 0.59 to 1.00). The men's top five leagues raised it by 0.29 points (0.16 to 0.35). Every raw ECE, intercept and slope contrast excluded zero at every shared budget. After Platt recalibration, no ECE, intercept or slope contrast excluded zero. The largest was La Liga at 224 matches, +0.05 points (−0.04 to +0.09).
+
+| Mix | Fitting matches | Raw ECE | Recalibrated ECE | Raw intercept | Raw slope | Raw log loss |
+|---|---:|---:|---:|---:|---:|---:|
+| La Liga only (1 competition) | 224 | 2.345% | 1.605% | −0.333 | 0.919 | 0.287599 |
+| | 561 | 2.414% | 1.584% | −0.356 | 0.918 | 0.287854 |
+| Top five leagues (5) | 224 | 1.924% | 1.585% | −0.220 | 0.941 | 0.286514 |
+| | 561 | 1.900% | 1.561% | −0.225 | 0.937 | 0.286399 |
+| | 1,122 | 1.864% | 1.553% | −0.218 | 0.937 | 0.286225 |
+| All fitting competitions (17 in pool) | 224 | 1.723% | 1.554% | −0.123 | 0.977 | 0.286129 |
+| | 561 | 1.608% | 1.550% | −0.096 | 0.980 | 0.285874 |
+| | 1,122 | 1.616% | 1.570% | −0.097 | 0.978 | 0.285830 |
+
+**Narrow mixes overpredicted on the development competitions and spread their forecasts too widely.** Negative intercepts and slopes below one mean predicted xG ran high overall and especially at the extremes. Base rate alone does not explain this. La Liga samples did score more often (11.6% of fitting shots vs 10.3% for the broad mix at 561 matches), but the top-five samples matched the broad goal rate (10.5%) and still had an intercept about 0.13 lower. The narrow fits also weighted distance relative to angle differently from the broad fit.
+
+**Recalibration largely masks the mix because Platt is refitted on the shared, broad calibration pool.** For this model, Platt rescales each fit's log odds, a linear function of distance and angle, using the same 495 matches every time. That fixes the overall level and spread but keeps each fit's own balance between distance and angle. The recalibrated predictions therefore differ only slightly across mixes. Platt was selected in all 80 fits. All three mixes also share the same reliability pattern: underprediction around 0.05–0.1 xG and a plateau between 0.1 and 0.2. Recalibration does not remove it. This is a limitation of the two features, not of the competition mix. A narrow-mix penalty would matter more where no broad calibration data are available.
+
+![Development calibration and prediction scores by fitting-match count for three competition mixes, before and after recalibration.](output/competition_mix/competition_mix.svg)
+
+![Reliability of development forecasts at 561 fitting matches, before and after recalibration.](output/competition_mix/reliability_561.svg)
+
+### Study design
+
+The design follows decision 4 below. It keeps the size study's 561 development matches, model, ten seeds, 495-match calibration pool, selection rule, ECE definition and 1,000 paired match-bootstrap draws. Each mix ranks its eligible fitting matches with the size study's per-competition interleaving and takes nested prefixes of 224, 561 and 1,122 matches where the mix can supply them. La Liga contributes 592 fitting matches and the top five leagues (competition IDs 2, 7, 9, 11, 12) contribute 1,650. The broad mix uses all 2,244 with the size study's exact ranking, and the script fails unless it reproduces those 60 size-study results. Each narrow mix is compared with the broad mix only at budgets both can supply. The contrast is the seed-averaged narrow score minus the seed-averaged broad score within each bootstrap draw.
+
+Seed ranges are not comparable across mixes. Ten 561-match samples from La Liga's 592 matches share about 95% of their matches, against 25% for the broad mix. Their narrow seed spread reflects that overlap, not greater stability. The paired intervals cover development-match resampling only.
+
+### Reproduce the experiment
+
+After the training-size study, run:
+
+```sh
+python study_competition_mix.py
+python plot_competition_mix.py --input-dir output/competition_mix
+```
+
+The study takes about 20 seconds on a multi-core machine and is deterministic with any `--jobs` setting. Outputs in `output/competition_mix/` are [per-run results](output/competition_mix/results.csv), the [seed summary](output/competition_mix/summary.csv), [narrow-minus-broad contrasts](output/competition_mix/mix_contrasts.csv), [per-bin reliability](output/competition_mix/reliability.csv) and the [ranked match lists](output/competition_mix/fitting_match_order.csv) for every mix and seed.
+
 ## Study decisions in response to the proposal review
 
 1. **Which tournaments and how many goals?** Hold out every season of the men's UEFA Euro (competition ID 55) and UEFA Women's Euro (ID 53) in the pinned corpus. The scoreline totals include in-match penalties and own goals. The model uses goals from eligible non-penalty Shot events. Across all 164 held-out matches, 4,270 eligible shots produced 398 goals. We checked their UUIDs and outcomes against the pinned event files. The command below reproduces the inventory.
