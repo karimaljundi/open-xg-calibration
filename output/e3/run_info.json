@@ -1,0 +1,90 @@
+{
+  "run_utc": "2026-12-18T07:57:11+00:00",
+  "protocol_sha256": "45706c7d99e35fcddd0f079f5951d63b17b781fe3b5c4a69a6b3ae77cb84ecf4",
+  "script_sha256": "761f4b0d9113cd6826e3ba5c66e957d246ad84c115bcea406d2cf26902264083",
+  "extractor_sha256": "066468adc13ecff5f010a791626c05b0f49cdb619816391c4dde0b0285b786f0",
+  "train_shots": 3207,
+  "train_goals": 310,
+  "calibration_shots": 628,
+  "calibration_goals": 68,
+  "arms": {
+    "G": {
+      "calibrator": "platt",
+      "platt_oof_log_loss": 0.3111700432627906,
+      "isotonic_oof_log_loss": 0.3632014170319173,
+      "isotonic_improvement": -0.0520313737691267,
+      "improvement_se": 0.03212330141190162,
+      "coefficients": {
+        "num__distance_to_goal": -0.463719,
+        "num__shot_angle": 0.416905
+      },
+      "intercept": -2.5117678313330356
+    },
+    "A": {
+      "calibrator": "platt",
+      "platt_oof_log_loss": 0.29708561649671,
+      "isotonic_oof_log_loss": 0.3290872121931235,
+      "isotonic_improvement": -0.03200159569641346,
+      "improvement_se": 0.029110168638513158,
+      "coefficients": {
+        "num__distance_to_goal": -0.769135,
+        "num__shot_angle": 0.576672,
+        "num__first_time": -0.024546,
+        "num__under_pressure": -0.082187,
+        "cat__body_part_foot": 0.650173,
+        "cat__body_part_head": -0.611826,
+        "cat__body_part_other": -0.303744,
+        "cat__shot_type_corner": 1.121275,
+        "cat__shot_type_free_kick": -0.387892,
+        "cat__shot_type_open_play": -0.99878,
+        "cat__technique_half_volley": -0.27782,
+        "cat__technique_normal": 0.309747,
+        "cat__technique_other": 0.045935,
+        "cat__technique_volley": -0.343259,
+        "cat__play_pattern_corner": -0.752743,
+        "cat__play_pattern_counter": 0.435614,
+        "cat__play_pattern_free_kick": -0.222858,
+        "cat__play_pattern_other": 0.189895,
+        "cat__play_pattern_regular": 0.027709,
+        "cat__play_pattern_throw_in": 0.056988
+      },
+      "intercept": -2.1172642049238455
+    },
+    "B": {
+      "calibrator": "platt",
+      "platt_oof_log_loss": 0.28710673893435207,
+      "isotonic_oof_log_loss": 0.3231979557314988,
+      "isotonic_improvement": -0.03609121679714669,
+      "improvement_se": 0.02654650113572983,
+      "coefficients": {
+        "num__distance_to_goal": -0.780453,
+        "num__shot_angle": 0.627462,
+        "num__first_time": -0.090067,
+        "num__under_pressure": 0.020944,
+        "num__defenders_in_cone": -0.095141,
+        "num__nearest_defender": 0.41197,
+        "num__defender_missing": 0.0,
+        "num__keeper_depth": 0.258367,
+        "num__keeper_off_line": 0.009659,
+        "num__keeper_missing": -0.030951,
+        "cat__body_part_foot": 0.70759,
+        "cat__body_part_head": -0.523066,
+        "cat__body_part_other": -0.271083,
+        "cat__shot_type_corner": -0.009609,
+        "cat__shot_type_free_kick": -0.129677,
+        "cat__shot_type_open_play": 0.052728,
+        "cat__technique_half_volley": -0.189363,
+        "cat__technique_normal": 0.330711,
+        "cat__technique_other": -0.091104,
+        "cat__technique_volley": -0.136802,
+        "cat__play_pattern_corner": -0.627961,
+        "cat__play_pattern_counter": 0.311533,
+        "cat__play_pattern_free_kick": -0.124797,
+        "cat__play_pattern_other": 0.190535,
+        "cat__play_pattern_regular": 0.037123,
+        "cat__play_pattern_throw_in": 0.127008
+      },
+      "intercept": -3.372714884034371
+    }
+  }
+}

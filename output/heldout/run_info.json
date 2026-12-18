@@ -1,0 +1,30 @@
+{
+  "run_utc": "2026-12-15T12:26:09+00:00",
+  "git_commit": "2eb4e1c09162e95ce2652113b530942d9ef8e492",
+  "working_tree_dirty": true,
+  "protocol_sha256": "b1f7119e764319878e6c760f3d744ab4cc62cbc8b6c34a1e087a64592c606bed",
+  "script_sha256": "061255cc7979b36fda1fd31c0e099c1602ff8a2788d0507f1ff89c78b06ad4c3",
+  "train_matches": 2805,
+  "train_shots": 70174,
+  "train_goals": 7119,
+  "calibration_matches": 495,
+  "calibration_shots": 12218,
+  "scaler_mean": [
+    19.362475016866753,
+    0.4384458564246343
+  ],
+  "scaler_scale": [
+    8.771890124816952,
+    0.2756227540309192
+  ],
+  "coefficients": [
+    -0.6347190917462352,
+    0.33208623679208155
+  ],
+  "intercept": -2.496839336587468,
+  "calibrator": "platt",
+  "platt_oof_log_loss": 0.2993443148952689,
+  "isotonic_oof_log_loss": 0.30011209076531664,
+  "isotonic_improvement": -0.0007677758700477498,
+  "improvement_se": 0.0013503119755929219
+}
